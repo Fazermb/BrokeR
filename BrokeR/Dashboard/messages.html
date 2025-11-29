@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>BrokeR - Messages</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="stylesheet" href="style.css" />
+   
+</head>
+<body>
+  <div class="dashboard__container">
+    <aside class="sidebar">
+      <div>
+        <div class="sidebar__logo">
+          Broke<span class="logo-highlight">R</span>
+        </div>
+        <nav class="sidebar__nav">
+          <ul class="sidebar__navlist">
+  <li class="sidebar__navitem">
+    <span class="sidebar__icon">🏠</span>
+    <a href="dashboard.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Dashboard</a>
+  </li>
+  <li class="sidebar__navitem">
+    <span class="sidebar__icon">👤</span>
+    <a href="profile.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Profile</a>
+  </li>
+  <li class="sidebar__navitem">
+    <span class="sidebar__icon">🏢</span>
+    <a href="properties.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Properties</a>
+  </li>
+  <li class="sidebar__navitem">
+    <span class="sidebar__icon">📊</span>
+    <a href="leads.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Leads</a>
+  </li>
+  <li class="sidebar__navitem">
+    <span class="sidebar__icon">📅</span>
+    <a href="calendar.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Calendar</a>
+  </li>
+  <li class="sidebar__navitem sidebar__navitem--active">
+    <span class="sidebar__icon">💬</span>
+    <a href="messages.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Messages</a>
+    <span class="sidebar__badge">5</span>
+  </li>
+  <li class="sidebar__navitem">
+    <span class="sidebar__icon">📄</span>
+    <a href="documents.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Documents</a>
+  </li>
+  <li class="sidebar__navitem">
+    <span class="sidebar__icon">💰</span>
+    <a href="commission.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Commission</a>
+  </li>
+  <li class="sidebar__navitem">
+    <span class="sidebar__icon">📈</span>
+    <a href="analytics.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Analytics</a>
+  </li>
+</ul>
+        </nav>
+      </div>
+      <div class="sidebar__profile">
+        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Miguel Jacob" class="sidebar__avatar">
+        <div class="sidebar__profile-details">
+          <div class="sidebar__profile-name">Miguel Jacob</div>
+          <div class="sidebar__profile-role">Licensed Agent</div>
+        </div>
+        <span class="sidebar__profile-settings" title="Settings">⚙️</span>
+      </div>
+    </aside>
+    <main class="main">
+      <div class="messages__container">
+        <aside class="messages__sidebar">
+          <div class="messages__header">
+            Messages <span class="messages__badge">5</span>
+            <button class="messages__new-btn">+ New</button>
+          </div>
+          <input type="text" class="messages__searchbar" placeholder="Search conversations...">
+          <div class="messages__tabs">
+            <span class="messages__tab messages__tab--active" data-tab="all">All (23)</span>
+            <span class="messages__tab" data-tab="unread">Unread (5)</span>
+            <span class="messages__tab" data-tab="archived">Archived (12)</span>
+          </div>
+          <ul class="messages__list">
+            <li class="messages__item messages__item--active" data-user="Maria Cruz">
+              <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Maria Cruz" class="messages__item-avatar">
+              <div class="messages__item-details">
+                <div class="messages__item-name">Maria Cruz</div>
+                <div class="messages__item-desc">Really interested in the property!</div>
+              </div>
+              <span class="messages__item-badge">2</span>
+            </li>
+            <li class="messages__item" data-user="Larry Conde">
+              <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Larry Conde" class="messages__item-avatar">
+              <div class="messages__item-details">
+                <div class="messages__item-name">Larry Conde</div>
+                <div class="messages__item-desc">Requesting documents</div>
+              </div>
+              <span class="messages__item-badge"></span>
+            </li>
+            <li class="messages__item" data-user="Anna Reyes">
+              <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Anna Reyes" class="messages__item-avatar">
+              <div class="messages__item-details">
+                <div class="messages__item-name">Anna Reyes</div>
+                <div class="messages__item-desc">Schedule a viewing?</div>
+              </div>
+              <span class="messages__item-badge"></span>
+            </li>
+            <li class="messages__item" data-user="John Tan">
+              <img src="https://randomuser.me/api/portraits/men/22.jpg" alt="John Tan" class="messages__item-avatar">
+              <div class="messages__item-details">
+                <div class="messages__item-name">John Tan</div>
+                <div class="messages__item-desc">Interested in Ayala Triangle</div>
+              </div>
+              <span class="messages__item-badge"></span>
+            </li>
+            <li class="messages__item" data-user="Cathy Lim">
+              <img src="https://randomuser.me/api/portraits/women/23.jpg" alt="Cathy Lim" class="messages__item-avatar">
+              <div class="messages__item-details">
+                <div class="messages__item-name">Cathy Lim</div>
+                <div class="messages__item-desc">Follow up on offer</div>
+              </div>
+              <span class="messages__item-badge"></span>
+            </li>
+          </ul>
+        </aside>
+        <section class="messages__main">
+          <div class="messages__main-header">
+            <div class="messages__main-header-details">
+              <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Maria Cruz" class="messages__main-header-avatar">
+              <div>
+                <div class="messages__main-header-name">Maria Cruz</div>
+                <div class="messages__main-header-status">Active now</div>
+              </div>
+            </div>
+            <div class="messages__main-header-actions">
+              <button title="Call" style="background:none;border:none;font-size:20px;cursor:pointer;">📞</button>
+              <button title="Video" style="background:none;border:none;font-size:20px;cursor:pointer;">🎥</button>
+              <button title="Archive" style="background:none;border:none;font-size:20px;cursor:pointer;">🗄️</button>
+              <button title="Delete" style="background:none;border:none;font-size:20px;cursor:pointer;">🗑️</button>
+            </div>
+          </div>
+          <div class="messages__chat-area" id="chatArea">
+            <div class="messages__chat-msg">
+              I just finished viewing the photos and the virtual tour of the Luxury Condo at Ayala Triangle. The finishes look incredible.
+              <div class="messages__chat-timestamp">9:30 AM</div>
+            </div>
+            <div class="messages__chat-msg messages__chat-msg--agent">
+              That's fantastic to hear, Maria! It's one of our most exclusive listings. Which specific features stood out to you the most?
+              <div class="messages__chat-timestamp">9:32 AM</div>
+            </div>
+            <div class="messages__chat-msg">
+              Definitely the view, but also the spacious walk-in closet in the master suite. I need to know: What is the current asking price and are the furniture included in the sale?
+              <div class="messages__chat-timestamp">9:35 AM</div>
+            </div>
+            <div class="messages__chat-msg messages__chat-msg--agent">
+              The current asking price is PHP 45,000,000. The sale does include all custom built-in cabinetry, but the staging furniture would be negotiated separately. Would you like to schedule an in-person viewing this week to see the property firsthand?
+              <div class="messages__chat-timestamp">9:37 AM</div>
+            </div>
+            <div class="messages__chat-msg">
+              PHP 45M is within my target. An in-person viewing would be perfect. What is your availability on Wednesday?
+              <div class="messages__chat-timestamp">9:40 AM</div>
+            </div>
+          </div>
+          <form class="messages__chat-input-area" id="chatForm" autocomplete="off">
+            <input type="text" class="messages__chat-input" id="chatInput" placeholder="Type a message..." required>
+            <button type="submit" class="messages__chat-send-btn" title="Send">➤</button>
+          </form>
+        </section>
+        <aside class="messages__contact-info">
+          <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Maria Cruz" class="messages__contact-avatar">
+          <div class="messages__contact-name">Maria Cruz</div>
+        </aside>
+      </div>
+    </main>
+  </div>
+  <script>
+    // Tab switching
+    document.querySelectorAll('.messages__tab').forEach(tab => {
+      tab.addEventListener('click', function() {
+        document.querySelectorAll('.messages__tab').forEach(t => t.classList.remove('messages__tab--active'));
+        this.classList.add('messages__tab--active');
+        // Filtering logic can be added here
+      });
+    });
+
+    // Conversation switching
+    document.querySelectorAll('.messages__item').forEach(item => {
+      item.addEventListener('click', function() {
+        document.querySelectorAll('.messages__item').forEach(i => i.classList.remove('messages__item--active'));
+        this.classList.add('messages__item--active');
+        // Conversation loading logic can be added here
+      });
+    });
+
+    // Chat sending
+    document.getElementById('chatForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const input = document.getElementById('chatInput');
+      const msg = input.value.trim();
+      if (!msg) return;
+      const chatArea = document.getElementById('chatArea');
+      const now = new Date();
+      const hours = now.getHours();
+      const minutes = now.getMinutes().toString().padStart(2, '0');
+      const ampm = hours < 12 ? 'AM' : 'PM';
+      const timeStr = ((hours % 12) || 12) + ':' + minutes + ' ' + ampm;
+      const msgDiv = document.createElement('div');
+      msgDiv.className = 'messages__chat-msg messages__chat-msg--agent';
+      msgDiv.innerHTML = msg + `<div class="messages__chat-timestamp">${timeStr}</div>`;
+      chatArea.appendChild(msgDiv);
+      chatArea.scrollTop = chatArea.scrollHeight;
+      input.value = '';
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Documents | BrokeR</title>
+  <meta name="viewport" content="width=1280, initial-scale=1.0" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css" />
+
+</head>
+<body>
+  <div class="documents-page-container">
+    <!-- SIDEBAR -->
+    <aside class="documents-sidebar">
+      <div>
+        <div class="documents-sidebar__logo">Broke<span class="documents-sidebar__logo-highlight">R</span></div>
+        <nav>
+          <ul class="documents-sidebar__navlist">
+  <li class="documents-sidebar__navitem">
+    <span class="documents-sidebar__icon">🏠</span>
+    <a href="dashboard.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Dashboard</a>
+  </li>
+  <li class="documents-sidebar__navitem">
+    <span class="documents-sidebar__icon">👤</span>
+    <a href="profile.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Profile</a>
+  </li>
+  <li class="documents-sidebar__navitem">
+    <span class="documents-sidebar__icon">🏢</span>
+    <a href="properties.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Properties</a>
+  </li>
+  <li class="documents-sidebar__navitem">
+    <span class="documents-sidebar__icon">📊</span>
+    <a href="leads.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Leads</a>
+  </li>
+  <li class="documents-sidebar__navitem">
+    <span class="documents-sidebar__icon">📅</span>
+    <a href="calendar.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Calendar</a>
+  </li>
+  <li class="documents-sidebar__navitem">
+    <span class="documents-sidebar__icon">💬</span>
+    <a href="messages.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Messages</a>
+    <span class="documents-sidebar__badge">5</span>
+  </li>
+  <li class="documents-sidebar__navitem documents-sidebar__navitem--active">
+    <span class="documents-sidebar__icon">📄</span>
+    <a href="documents.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Documents</a>
+  </li>
+  <li class="documents-sidebar__navitem">
+    <span class="documents-sidebar__icon">💰</span>
+    <a href="commission.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Commission</a>
+  </li>
+  <li class="documents-sidebar__navitem">
+    <span class="documents-sidebar__icon">📈</span>
+    <a href="analytics.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Analytics</a>
+  </li>
+</ul>
+        </nav>
+      </div>
+      <div class="documents-sidebar__profile">
+        <img class="documents-sidebar__avatar" src="https://randomuser.me/api/portraits/men/22.jpg" alt="Miguel Jacob"/>
+        <div class="documents-sidebar__profile-details">
+          <span class="documents-sidebar__profile-name">Miguel Jacob</span>
+          <span class="documents-sidebar__profile-role">Licensed Agent</span>
+        </div>
+        <span class="documents-sidebar__profile-settings" title="Settings">⚙️</span>
+      </div>
+    </aside>
+    <!-- MAIN CONTENT -->
+    <main class="documents-main-content">
+      <div class="documents-main-content__inner">
+        <!-- Header -->
+        <div class="documents-header">
+          <div>
+            <div class="documents-header__title">Documents</div>
+            <div class="documents-header__subtitle">Securely store contracts, PSAs, and legal files</div>
+          </div>
+          <button class="documents-header__upload-btn"><span style="font-size:1.2em;">＋</span> Upload Document</button>
+        </div>
+        <!-- Stats Row -->
+        <div class="documents-stats-row">
+          <div class="documents-stat-card">
+            <div class="documents-stat-card__label">Total Files</div>
+            <div class="documents-stat-card__value">47</div>
+          </div>
+          <div class="documents-stat-card">
+            <div class="documents-stat-card__label">Contracts & Legal</div>
+            <div class="documents-stat-card__value">12</div>
+          </div>
+          <div class="documents-stat-card">
+            <div class="documents-stat-card__label">IDs & Licenses</div>
+            <div class="documents-stat-card__value">8</div>
+          </div>
+          <div class="documents-stat-card">
+            <div class="documents-stat-card__label">Property Docs</div>
+            <div class="documents-stat-card__value">27</div>
+          </div>
+        </div>
+        <!-- Storage Usage Bar -->
+        <div class="documents-storage-bar">
+          <div class="documents-storage-bar__text">Storage Used: 3.2 GB / 10 GB (32%)</div>
+          <div class="documents-storage-bar__progress">
+            <div class="documents-storage-bar__fill"></div>
+          </div>
+        </div>
+        <!-- Search and Filter Bar -->
+        <div class="documents-search-filter-bar">
+          <div class="documents-search-input">
+            <span class="documents-search-input__icon">🔍</span>
+            <input class="documents-search-input__field" type="text" placeholder="Search documents by name, type, property..." id="documentsSearchInput"/>
+          </div>
+          <button class="documents-filter-dropdown">Type <span class="documents-filter-dropdown-arrow">▼</span></button>
+          <button class="documents-filter-dropdown">Date <span class="documents-filter-dropdown-arrow">▼</span></button>
+          <button class="documents-filter-dropdown">Property <span class="documents-filter-dropdown-arrow">▼</span></button>
+          <div class="documents-view-toggle">
+            <button class="documents-view-toggle__btn documents-view-toggle__btn--active" title="Grid View">⊞</button>
+            <button class="documents-view-toggle__btn" title="List View">☰</button>
+          </div>
+        </div>
+        <!-- Tabs -->
+        <div class="documents-tabs">
+          <div class="documents-tabs__tab documents-tabs__tab--active" data-tab="all">All <span class="documents-tabs__count">47</span></div>
+          <div class="documents-tabs__tab" data-tab="contracts">Contracts <span class="documents-tabs__count">12</span></div>
+          <div class="documents-tabs__tab" data-tab="ids">IDs &amp; Licenses <span class="documents-tabs__count">8</span></div>
+          <div class="documents-tabs__tab" data-tab="property">Property Docs <span class="documents-tabs__count">27</span></div>
+          <div class="documents-tabs__tab" data-tab="client">Client Files <span class="documents-tabs__count">15</span></div>
+          <div class="documents-tabs__tab" data-tab="archived">Archived <span class="documents-tabs__count">5</span></div>
+        </div>
+        <!-- Documents Grid -->
+        <div class="documents-grid" id="documentsGrid">
+          <!-- Card 1 -->
+          <div class="documents-card">
+            <div class="documents-card__icon documents-card__icon--pdf">
+              <!-- PDF SVG -->
+              <svg width="64" height="64" viewBox="0 0 64 64" fill="none"><rect width="64" height="64" rx="16" fill="#ef4444"/><text x="50%" y="54%" text-anchor="middle" fill="#fff" font-size="22" font-weight="bold" font-family="Inter, Arial" dy=".3em">PDF</text></svg>
+            </div>
+            <div class="documents-card__filename">Pre-approval Letter.pdf</div>
+            <div class="documents-card__meta">
+              <span class="documents-card__size">2.4 MB</span>
+              <span class="documents-card__date">• Nov 15, 2025</span>
+            </div>
+            <div class="documents-card__property-tag">🏢 Luxury 2BR Condo</div>
+            <div class="documents-card__user">👤 Maria Cruz</div>
+            <div class="documents-card__actions">
+              <button class="documents-card__action-btn documents-card__action-btn--download" title="Download">⬇</button>
+              <button class="documents-card__action-btn documents-card__action-btn--preview" title="Preview">👁</button>
+              <button class="documents-card__action-btn documents-card__action-btn--menu" title="More">⋯</button>
+            </div>
+          </div>
+          <!-- Card 2 -->
+          <div class="documents-card">
+            <div class="documents-card__icon documents-card__icon--pdf">
+              <svg width="64" height="64" viewBox="0 0 64 64" fill="none"><rect width="64" height="64" rx="16" fill="#ef4444"/><text x="50%" y="54%" text-anchor="middle" fill="#fff" font-size="22" font-weight="bold" font-family="Inter, Arial" dy=".3em">PDF</text></svg>
+            </div>
+            <div class="documents-card__filename">Contract_Signed.pdf</div>
+            <div class="documents-card__meta">
+              <span class="documents-card__size">3.8 MB</span>
+              <span class="documents-card__date">• Nov 14, 2025</span>
+            </div>
+            <div class="documents-card__property-tag">🏢 Modern House &amp; Lot</div>
+            <div class="documents-card__user">👤 Carlos Reyes</div>
+            <div class="documents-card__actions">
+              <button class="documents-card__action-btn documents-card__action-btn--download" title="Download">⬇</button>
+              <button class="documents-card__action-btn documents-card__action-btn--preview" title="Preview">👁</button>
+              <button class="documents-card__action-btn documents-card__action-btn--menu" title="More">⋯</button>
+            </div>
+          </div>
+          <!-- Card 3 -->
+          <div class="documents-card">
+            <div class="documents-card__icon documents-card__icon--image">
+              <!-- Image SVG -->
+              <svg width="64" height="64" viewBox="0 0 64 64" fill="none"><rect width="64" height="64" rx="16" fill="#8b5cf6"/><circle cx="22" cy="26" r="8" fill="#fff"/><rect x="16" y="38" width="32" height="10" rx="5" fill="#fff"/></svg>
+            </div>
+            <div class="documents-card__filename">Valid_ID_Front.jpg</div>
+            <div class="documents-card__meta">
+              <span class="documents-card__size">856 KB</span>
+              <span class="documents-card__date">• Nov 12, 2025</span>
+            </div>
+            <div class="documents-card__user">👤 Ana Mendoza</div>
+            <div class="documents-card__actions">
+              <button class="documents-card__action-btn documents-card__action-btn--download" title="Download">⬇</button>
+              <button class="documents-card__action-btn documents-card__action-btn--preview" title="Preview">👁</button>
+              <button class="documents-card__action-btn documents-card__action-btn--menu" title="More">⋯</button>
+            </div>
+          </div>
+          <!-- Card 4 -->
+          <div class="documents-card">
+            <div class="documents-card__icon documents-card__icon--pdf">
+              <svg width="64" height="64" viewBox="0 0 64 64" fill="none"><rect width="64" height="64" rx="16" fill="#ef4444"/><text x="50%" y="54%" text-anchor="middle" fill="#fff" font-size="22" font-weight="bold" font-family="Inter, Arial" dy=".3em">PDF</text></svg>
+            </div>
+            <div class="documents-card__filename">PRC_License.pdf</div>
+            <div class="documents-card__meta">
+              <span class="documents-card__size">1.2 MB</span>
+              <span class="documents-card__date">• Jan 10, 2020</span>
+            </div>
+            <div class="documents-card__property-tag" style="background:none;color:var(--documents-secondary);">Personal Document</div>
+            <div class="documents-card__actions">
+              <button class="documents-card__action-btn documents-card__action-btn--download" title="Download">⬇</button>
+              <button class="documents-card__action-btn documents-card__action-btn--preview" title="Preview">👁</button>
+              <button class="documents-card__action-btn documents-card__action-btn--menu" title="More">⋯</button>
+            </div>
+          </div>
+          <!-- Card 5 -->
+          <div class="documents-card">
+            <div class="documents-card__icon documents-card__icon--pdf">
+              <svg width="64" height="64" viewBox="0 0 64 64" fill="none"><rect width="64" height="64" rx="16" fill="#ef4444"/><text x="50%" y="54%" text-anchor="middle" fill="#fff" font-size="22" font-weight="bold" font-family="Inter, Arial" dy=".3em">PDF</text></svg>
+            </div>
+            <div class="documents-card__filename">Property_Brochure.pdf</div>
+            <div class="documents-card__meta">
+              <span class="documents-card__size">4.5 MB</span>
+              <span class="documents-card__date">• Nov 10, 2025</span>
+            </div>
+            <div class="documents-card__property-tag">🏢 Office Space Ortigas</div>
+            <div class="documents-card__actions">
+              <button class="documents-card__action-btn documents-card__action-btn--download" title="Download">⬇</button>
+              <button class="documents-card__action-btn documents-card__action-btn--preview" title="Preview">👁</button>
+              <button class="documents-card__action-btn documents-card__action-btn--menu" title="More">⋯</button>
+            </div>
+          </div>
+          <!-- Card 6 -->
+          <div class="documents-card">
+            <div class="documents-card__icon documents-card__icon--excel">
+              <!-- Excel SVG -->
+              <svg width="64" height="64" viewBox="0 0 64 64" fill="none"><rect width="64" height="64" rx="16" fill="#10b981"/><text x="50%" y="54%" text-anchor="middle" fill="#fff" font-size="22" font-weight="bold" font-family="Inter, Arial" dy=".3em">XLS</text></svg>
+            </div>
+            <div class="documents-card__filename">Tax_Declaration.xlsx</div>
+            <div class="documents-card__meta">
+              <span class="documents-card__size">245 KB</span>
+              <span class="documents-card__date">• Nov 8, 2025</span>
+            </div>
+            <div class="documents-card__property-tag">🏢 Commercial Building</div>
+            <div class="documents-card__actions">
+              <button class="documents-card__action-btn documents-card__action-btn--download" title="Download">⬇</button>
+              <button class="documents-card__action-btn documents-card__action-btn--preview" title="Preview">👁</button>
+              <button class="documents-card__action-btn documents-card__action-btn--menu" title="More">⋯</button>
+            </div>
+          </div>
+          <!-- Card 7 -->
+          <div class="documents-card">
+            <div class="documents-card__icon documents-card__icon--word">
+              <!-- Word SVG -->
+              <svg width="64" height="64" viewBox="0 0 64 64" fill="none"><rect width="64" height="64" rx="16" fill="#3b82f6"/><text x="50%" y="54%" text-anchor="middle" fill="#fff" font-size="22" font-weight="bold" font-family="Inter, Arial" dy=".3em">DOC</text></svg>
+            </div>
+            <div class="documents-card__filename">Property_Report.docx</div>
+            <div class="documents-card__meta">
+              <span class="documents-card__size">1.8 MB</span>
+              <span class="documents-card__date">• Nov 5, 2025</span>
+            </div>
+            <div class="documents-card__property-tag">🏢 Residential Lot</div>
+            <div class="documents-card__user">👤 Robert Santos</div>
+            <div class="documents-card__actions">
+              <button class="documents-card__action-btn documents-card__action-btn--download" title="Download">⬇</button>
+              <button class="documents-card__action-btn documents-card__action-btn--preview" title="Preview">👁</button>
+              <button class="documents-card__action-btn documents-card__action-btn--menu" title="More">⋯</button>
+            </div>
+          </div>
+          <!-- Card 8 -->
+          <div class="documents-card">
+            <div class="documents-card__icon documents-card__icon--zip">
+              <!-- ZIP SVG -->
+              <svg width="64" height="64" viewBox="0 0 64 64" fill="none"><rect width="64" height="64" rx="16" fill="#6b7280"/><text x="50%" y="54%" text-anchor="middle" fill="#fff" font-size="22" font-weight="bold" font-family="Inter, Arial" dy=".3em">ZIP</text></svg>
+            </div>
+            <div class="documents-card__filename">Client_Documents.zip</div>
+            <div class="documents-card__meta">
+              <span class="documents-card__size">8.2 MB</span>
+              <span class="documents-card__date">• Nov 3, 2025</span>
+            </div>
+            <div class="documents-card__user">👤 Jessica Torres</div>
+            <div class="documents-card__actions">
+              <button class="documents-card__action-btn documents-card__action-btn--download" title="Download">⬇</button>
+              <button class="documents-card__action-btn documents-card__action-btn--preview" title="Preview">👁</button>
+              <button class="documents-card__action-btn documents-card__action-btn--menu" title="More">⋯</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+
+
+  <div class="upload-doc-overlay" id="uploadDocOverlay">
+  <div class="upload-doc-modal">
+    <button class="upload-doc-close-btn" id="uploadDocCloseBtn">&times;</button>
+    <form class="upload-doc-form">
+      <div class="upload-doc-header">
+        <span class="upload-doc-header-icon">📁</span> Upload Document
+      </div>
+      <div class="upload-doc-upload-box">
+        <div class="upload-doc-upload-icon">⬆️</div>
+        <div class="upload-doc-upload-text">Drag and drop files here<br><span class="upload-doc-upload-browse">or click to browse</span></div>
+        <div class="upload-doc-upload-support">Supports: PDF, DOC, DOCX, XLS, XLSX, JPG, PNG, ZIP (Max 50MB)</div>
+      </div>
+      <div class="upload-doc-section">
+        <label class="upload-doc-label">Document Name</label>
+        <input type="text" class="upload-doc-input" placeholder="Enter document name" />
+      </div>
+      <div class="upload-doc-section">
+        <label class="upload-doc-label">Document Type</label>
+        <select class="upload-doc-input">
+          <option>Select document type</option>
+          <option>Contract</option>
+          <option>ID</option>
+          <option>License</option>
+          <option>Tax</option>
+          <option>Brochure</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <div class="upload-doc-section">
+        <label class="upload-doc-label">Related Property (Optional)</label>
+        <select class="upload-doc-input">
+          <option>Select property (optional)</option>
+          <option>Luxury 2BR Condo</option>
+          <option>Modern House & Lot</option>
+          <option>Office Space Ortigas</option>
+        </select>
+      </div>
+      <div class="upload-doc-section">
+        <label class="upload-doc-label">Tags</label>
+        <input type="text" class="upload-doc-input" placeholder="Add tags (press Enter to add)" />
+        <div class="upload-doc-tag-suggestions">
+          <span class="upload-doc-tag">Pre-approval</span>
+          <span class="upload-doc-tag">Contract</span>
+          <span class="upload-doc-tag">License</span>
+          <span class="upload-doc-tag">Tax</span>
+        </div>
+      </div>
+      <div class="upload-doc-section">
+        <label class="upload-doc-label">Description/Notes (Optional)</label>
+        <textarea class="upload-doc-input upload-doc-input--textarea" rows="2" placeholder="Add notes or description about this document..."></textarea>
+      </div>
+      <div class="upload-doc-section">
+        <label class="upload-doc-label">Access Level</label>
+        <div class="upload-doc-radio-list">
+          <label><input type="radio" name="access" checked /> <span>🌐</span> Public (All team members)</label>
+          <label><input type="radio" name="access" /> <span>👥</span> Team Only</label>
+          <label><input type="radio" name="access" /> <span>🔒</span> Private (Only me)</label>
+          <label><input type="radio" name="access" /> <span>⚙️</span> Custom (Select specific users)</label>
+        </div>
+      </div>
+      <div class="upload-doc-section">
+        <label class="upload-doc-label">Upload Options</label>
+        <div class="upload-doc-checkbox-list">
+          <label><input type="checkbox" checked /> Notify team members</label>
+          <label><input type="checkbox" /> Add to favorites</label>
+          <label><input type="checkbox" /> Enable version control</label>
+          <label><input type="checkbox" /> Require e-signature</label>
+        </div>
+      </div>
+      <div class="upload-doc-storage-bar">
+        <div class="upload-doc-storage-text">Storage used</div>
+        <div class="upload-doc-storage-progress">
+          <div class="upload-doc-storage-fill" style="width:25%;"></div>
+        </div>
+        <div class="upload-doc-storage-amount">2.5 GB of 10 GB</div>
+      </div>
+      <div class="upload-doc-recent">Recently uploaded: 3 documents today</div>
+      <div class="upload-doc-modal-actions">
+        <button type="button" class="upload-doc-cancel-btn">Cancel</button>
+        <button type="button" class="upload-doc-add-another-btn">Upload & Add Another</button>
+        <button type="submit" class="upload-doc-save-btn">Upload Document</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+  <script>
+  // Show overlay when Upload Document button is clicked
+  document.querySelector('.documents-header__upload-btn').onclick = function(e) {
+    e.preventDefault();
+    document.getElementById('uploadDocOverlay').classList.add('upload-doc-overlay--active');
+  };
+
+  // Hide overlay when close or cancel is clicked
+  document.getElementById('uploadDocCloseBtn').onclick = function() {
+    document.getElementById('uploadDocOverlay').classList.remove('upload-doc-overlay--active');
+  };
+  document.querySelector('.upload-doc-cancel-btn').onclick = function() {
+    document.getElementById('uploadDocOverlay').classList.remove('upload-doc-overlay--active');
+  };
+
+  // Upload & Add Another button
+  document.querySelector('.upload-doc-add-another-btn').onclick = function() {
+    // Add upload logic here
+    document.getElementById('uploadDocOverlay').classList.remove('upload-doc-overlay--active');
+    // Optionally, reset form and show again
+  };
+
+  // Prevent form submit default
+  document.querySelector('.upload-doc-form').onsubmit = function(e) {
+    e.preventDefault();
+    document.getElementById('uploadDocOverlay').classList.remove('upload-doc-overlay--active');
+    // Add save logic here
+  };
+</script>
+
+</body>
+</html>

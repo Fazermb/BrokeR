@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Properties | BrokeR</title>
+  <meta name="viewport" content="width=1280, initial-scale=1.0" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css" />
+ 
+</head>
+<body>
+  <div class="properties-layout">
+    <!-- SIDEBAR -->
+    <aside class="properties-sidebar">
+      <div>
+        <div class="properties-sidebar__logo">Broke<span class="properties-sidebar__logo-highlight">R</span></div>
+        <nav>
+         <ul class="properties-sidebar__navlist">
+  <li class="properties-sidebar__navitem">
+    <span class="properties-sidebar__icon">🏠</span>
+    <a href="dashboard.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Dashboard</a>
+  </li>
+  <li class="properties-sidebar__navitem">
+    <span class="properties-sidebar__icon">👤</span>
+    <a href="profile.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Profile</a>
+  </li>
+  <li class="properties-sidebar__navitem properties-sidebar__navitem--active">
+    <span class="properties-sidebar__icon">🏢</span>
+    <a href="properties.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Properties</a>
+  </li>
+  <li class="properties-sidebar__navitem">
+    <span class="properties-sidebar__icon">📊</span>
+    <a href="leads.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Leads</a>
+  </li>
+  <li class="properties-sidebar__navitem">
+    <span class="properties-sidebar__icon">📅</span>
+    <a href="calendar.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Calendar</a>
+  </li>
+  <li class="properties-sidebar__navitem">
+    <span class="properties-sidebar__icon">💬</span>
+    <a href="messages.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Messages</a>
+    <span class="properties-sidebar__badge">2</span>
+  </li>
+  <li class="properties-sidebar__navitem">
+    <span class="properties-sidebar__icon">📄</span>
+    <a href="documents.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Documents</a>
+  </li>
+  <li class="properties-sidebar__navitem">
+    <span class="properties-sidebar__icon">💰</span>
+    <a href="commission.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Commission</a>
+  </li>
+  <li class="properties-sidebar__navitem">
+    <span class="properties-sidebar__icon">📈</span>
+    <a href="analytics.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Analytics</a>
+  </li>
+</ul>
+        </nav>
+      </div>
+      <div class="properties-sidebar__profile">
+        <img class="properties-sidebar__avatar" src="https://randomuser.me/api/portraits/men/22.jpg" alt="Miguel Jacob"/>
+        <div class="properties-sidebar__profile-details">
+          <span class="properties-sidebar__profile-name">Miguel Jacob</span>
+          <span class="properties-sidebar__profile-role">Licensed Agent</span>
+        </div>
+        <span class="properties-sidebar__profile-settings" title="Settings">⚙️</span>
+      </div>
+    </aside>
+    <!-- MAIN CONTENT -->
+    <main class="properties-main">
+      <div class="properties-main__inner">
+        <!-- Header -->
+        <div class="properties-header">
+          <div>
+            <div class="properties-header__title">Properties</div>
+            <div class="properties-header__subtitle">Manage your property listings</div>
+          </div>
+          <div class="properties-header__actions">
+            <button class="properties-header__add-btn"><span style="font-size:1.2em;">＋</span> Add Property</button>
+          </div>
+        </div>
+        <!-- Search Bar -->
+        <div class="properties-searchbar-wrap">
+          <span class="properties-searchbar__icon">🔍</span>
+          <input class="properties-searchbar" type="text" placeholder="Search properties, clients, locations..." />
+        </div>
+        <!-- Filter Bar -->
+        <div class="properties-filterbar">
+          <button class="properties-filterbar__dropdown">Location <span class="properties-filterbar__dropdown-arrow">▼</span></button>
+          <button class="properties-filterbar__dropdown">Price Range <span class="properties-filterbar__dropdown-arrow">▼</span></button>
+          <button class="properties-filterbar__dropdown">Property Type <span class="properties-filterbar__dropdown-arrow">▼</span></button>
+          <button class="properties-filterbar__dropdown">More Filters <span class="properties-filterbar__dropdown-arrow">▼</span></button>
+          <div class="properties-filterbar__viewtoggles">
+            <button class="properties-filterbar__toggle-btn properties-filterbar__toggle-btn--active" title="Grid View">⊞</button>
+            <button class="properties-filterbar__toggle-btn" title="List View">☰</button>
+          </div>
+        </div>
+        <!-- Tabs -->
+        <div class="properties-tabs">
+          <div class="properties-tabs__tab properties-tabs__tab--active">All <span class="properties-tabs__count">156</span></div>
+          <div class="properties-tabs__tab">Active <span class="properties-tabs__count">28</span></div>
+          <div class="properties-tabs__tab">Pending <span class="properties-tabs__count">8</span></div>
+          <div class="properties-tabs__tab">Sold <span class="properties-tabs__count">115</span></div>
+          <div class="properties-tabs__tab">Archived <span class="properties-tabs__count">5</span></div>
+        </div>
+        <!-- Property Grid -->
+        <div class="properties-grid">
+          <!-- Card 1 -->
+          <div class="properties-card">
+            <div class="properties-card__img-wrap">
+              <img class="properties-card__img" src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?fit=crop&w=600&q=80" alt="Luxury 2BR Condo"/>
+              <span class="properties-card__badge properties-card__badge--sale">For Sale</span>
+              <span class="properties-card__heart" title="Favorite"><span>12</span> <span>❤️</span></span>
+            </div>
+            <div class="properties-card__body">
+              <div class="properties-card__meta-row">
+                <span class="properties-card__type">For Sale</span>
+                <span class="properties-card__loc">BGC, Taguig</span>
+              </div>
+              <div class="properties-card__title">Luxury 2BR Condo</div>
+              <div class="properties-card__price">₱12,500,000</div>
+              <div class="properties-card__details-row">
+                <span><span class="properties-card__details-icon">🛏️</span>2BR</span>
+                <span><span class="properties-card__details-icon">🛁</span>2BA</span>
+                <span><span class="properties-card__details-icon">📐</span>85 sqm</span>
+              </div>
+              <div class="properties-card__stats-row">
+                <span><span class="properties-card__stat-icon">👁️</span>234 views</span>
+                <span><span class="properties-card__stat-icon">📞</span>12 inquiries</span>
+              </div>
+              <div class="properties-card__footer-row">
+                <span>Listed 3 days ago</span>
+              </div>
+              <div class="properties-card__actions-row">
+                <button class="properties-card__action-btn properties-card__action-btn--edit">Edit</button>
+                <button class="properties-card__action-btn properties-card__action-btn--share">Share</button>
+                <button class="properties-card__action-btn properties-card__action-btn--menu" title="More">⋯</button>
+              </div>
+            </div>
+          </div>
+          <!-- Card 2 -->
+          <div class="properties-card">
+            <div class="properties-card__img-wrap">
+              <img class="properties-card__img" src="https://images.unsplash.com/photo-1507089947368-19c1da9775ae?fit=crop&w=600&q=80" alt="Modern House & Lot"/>
+              <span class="properties-card__badge properties-card__badge--rent">For Rent</span>
+              <span class="properties-card__heart" title="Favorite"><span>8</span> <span>❤️</span></span>
+            </div>
+            <div class="properties-card__body">
+              <div class="properties-card__meta-row">
+                <span class="properties-card__type">For Rent</span>
+                <span class="properties-card__loc">Alabang, Muntinlupa</span>
+              </div>
+              <div class="properties-card__title">Modern House &amp; Lot</div>
+              <div class="properties-card__price">₱85,000/month</div>
+              <div class="properties-card__details-row">
+                <span><span class="properties-card__details-icon">🛏️</span>4BR</span>
+                <span><span class="properties-card__details-icon">🛁</span>3BA</span>
+                <span><span class="properties-card__details-icon">📐</span>150 sqm</span>
+              </div>
+              <div class="properties-card__stats-row">
+                <span><span class="properties-card__stat-icon">👁️</span>189 views</span>
+                <span><span class="properties-card__stat-icon">📞</span>8 inquiries</span>
+              </div>
+              <div class="properties-card__footer-row">
+                <span>Listed 3 days ago</span>
+              </div>
+              <div class="properties-card__actions-row">
+                <button class="properties-card__action-btn properties-card__action-btn--edit">Edit</button>
+                <button class="properties-card__action-btn properties-card__action-btn--share">Share</button>
+                <button class="properties-card__action-btn properties-card__action-btn--menu" title="More">⋯</button>
+              </div>
+            </div>
+          </div>
+          <!-- Card 3 -->
+          <div class="properties-card">
+            <div class="properties-card__img-wrap">
+              <img class="properties-card__img" src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?fit=crop&w=600&q=80" alt="Office Space"/>
+              <span class="properties-card__badge properties-card__badge--pending">Pending</span>
+              <span class="properties-card__heart" title="Favorite"><span>5</span> <span>❤️</span></span>
+            </div>
+            <div class="properties-card__body">
+              <div class="properties-card__meta-row">
+                <span class="properties-card__type">Office</span>
+                <span class="properties-card__loc">Ortigas, Pasig</span>
+              </div>
+              <div class="properties-card__title">Office Space</div>
+              <div class="properties-card__price">₱18,500,000</div>
+              <div class="properties-card__details-row">
+                <span><span class="properties-card__details-icon">🏢</span>Office</span>
+                <span><span class="properties-card__details-icon">📐</span>120 sqm</span>
+              </div>
+              <div class="properties-card__stats-row">
+                <span><span class="properties-card__stat-icon">👁️</span>156 views</span>
+                <span><span class="properties-card__stat-icon">📞</span>5 inquiries</span>
+              </div>
+              <div class="properties-card__footer-row">
+                <span>Listed 1 week ago</span>
+              </div>
+              <div class="properties-card__actions-row">
+                <button class="properties-card__action-btn properties-card__action-btn--edit">Edit</button>
+                <button class="properties-card__action-btn properties-card__action-btn--share">Share</button>
+                <button class="properties-card__action-btn properties-card__action-btn--menu" title="More">⋯</button>
+              </div>
+            </div>
+          </div>
+          <!-- Card 4 -->
+          <div class="properties-card">
+            <div class="properties-card__img-wrap">
+              <img class="properties-card__img" src="https://images.unsplash.com/photo-1464983953574-0892a716854b?fit=crop&w=600&q=80" alt="Beachfront Lot"/>
+              <span class="properties-card__badge properties-card__badge--sale">For Sale</span>
+              <span class="properties-card__heart" title="Favorite"><span>23</span> <span>❤️</span></span>
+            </div>
+            <div class="properties-card__body">
+              <div class="properties-card__meta-row">
+                <span class="properties-card__type">For Sale</span>
+                <span class="properties-card__loc">Cebu City</span>
+              </div>
+              <div class="properties-card__title">Beachfront Lot</div>
+              <div class="properties-card__price">₱25,000,000</div>
+              <div class="properties-card__details-row">
+                <span><span class="properties-card__details-icon">🏝️</span>Lot</span>
+                <span><span class="properties-card__details-icon">📐</span>500 sqm</span>
+              </div>
+              <div class="properties-card__stats-row">
+                <span><span class="properties-card__stat-icon">👁️</span>445 views</span>
+                <span><span class="properties-card__stat-icon">📞</span>23 inquiries</span>
+              </div>
+              <div class="properties-card__footer-row">
+                <span>Listed 2 days ago</span>
+              </div>
+              <div class="properties-card__actions-row">
+                <button class="properties-card__action-btn properties-card__action-btn--edit">Edit</button>
+                <button class="properties-card__action-btn properties-card__action-btn--share">Share</button>
+                <button class="properties-card__action-btn properties-card__action-btn--menu" title="More">⋯</button>
+              </div>
+            </div>
+          </div>
+          <!-- Card 5 -->
+          <div class="properties-card">
+            <div class="properties-card__img-wrap">
+              <img class="properties-card__img" src="https://images.unsplash.com/photo-1523217582562-09d0def993a6?fit=crop&w=600&q=80" alt="Townhouse Unit"/>
+              <span class="properties-card__badge properties-card__badge--rent">For Rent</span>
+              <span class="properties-card__heart" title="Favorite"><span>15</span> <span>❤️</span></span>
+            </div>
+            <div class="properties-card__body">
+              <div class="properties-card__meta-row">
+                <span class="properties-card__type">For Rent</span>
+                <span class="properties-card__loc">Quezon City</span>
+              </div>
+              <div class="properties-card__title">Townhouse Unit</div>
+              <div class="properties-card__price">₱45,000/month</div>
+              <div class="properties-card__details-row">
+                <span><span class="properties-card__details-icon">🛏️</span>3BR</span>
+                <span><span class="properties-card__details-icon">🛁</span>2BA</span>
+                <span><span class="properties-card__details-icon">📐</span>95 sqm</span>
+              </div>
+              <div class="properties-card__stats-row">
+                <span><span class="properties-card__stat-icon">👁️</span>312 views</span>
+                <span><span class="properties-card__stat-icon">📞</span>15 inquiries</span>
+              </div>
+              <div class="properties-card__footer-row">
+                <span>Listed 4 days ago</span>
+              </div>
+              <div class="properties-card__actions-row">
+                <button class="properties-card__action-btn properties-card__action-btn--edit">Edit</button>
+                <button class="properties-card__action-btn properties-card__action-btn--share">Share</button>
+                <button class="properties-card__action-btn properties-card__action-btn--menu" title="More">⋯</button>
+              </div>
+            </div>
+          </div>
+          <!-- Card 6 -->
+          <div class="properties-card">
+            <div class="properties-card__img-wrap">
+              <img class="properties-card__img" src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?fit=crop&w=600&q=80" alt="Commercial Building"/>
+              <span class="properties-card__badge properties-card__badge--sold">Sold</span>
+              <span class="properties-card__heart" title="Favorite"><span>34</span> <span>❤️</span></span>
+            </div>
+            <div class="properties-card__body">
+              <div class="properties-card__meta-row">
+                <span class="properties-card__type">Commercial</span>
+                <span class="properties-card__loc">Makati City</span>
+              </div>
+              <div class="properties-card__title">Commercial Building</div>
+              <div class="properties-card__price">₱150,000,000</div>
+              <div class="properties-card__details-row">
+                <span><span class="properties-card__details-icon">🏢</span>Commercial</span>
+                <span><span class="properties-card__details-icon">📐</span>800 sqm</span>
+              </div>
+              <div class="properties-card__stats-row">
+                <span><span class="properties-card__stat-icon">👁️</span>678 views</span>
+                <span><span class="properties-card__stat-icon">📞</span>34 inquiries</span>
+              </div>
+              <div class="properties-card__footer-row">
+                <span>Sold 2 weeks ago</span>
+              </div>
+              <div class="properties-card__actions-row">
+                <button class="properties-card__action-btn properties-card__action-btn--edit">Edit</button>
+                <button class="properties-card__action-btn properties-card__action-btn--share">Share</button>
+                <button class="properties-card__action-btn properties-card__action-btn--menu" title="More">⋯</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Pagination -->
+        <div class="properties-pagination">
+          <div class="properties-pagination__info">Showing 1-6 of 156 properties</div>
+          <div class="properties-pagination__pages">
+            <button class="properties-pagination__page">&lt;</button>
+            <button class="properties-pagination__page properties-pagination__page--active">1</button>
+            <button class="properties-pagination__page">2</button>
+            <button class="properties-pagination__page">3</button>
+            <span style="color:#718096;">...</span>
+            <button class="properties-pagination__page">26</button>
+            <button class="properties-pagination__page">&gt;</button>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+  <!-- Property Edit Overlay Modal -->
+<div class="property-edit-overlay" id="propertyEditOverlay">
+  <div class="property-edit-modal">
+    <button class="property-edit-close-btn" id="propertyEditCloseBtn">&times;</button>
+    <div class="property-edit-modal-header">
+      <img class="property-edit-modal-img" src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?fit=crop&w=600&q=80" alt="Property"/>
+      <div class="property-edit-modal-header-details">
+        <div class="property-edit-modal-header-title">Edit Property</div>
+        <div class="property-edit-modal-header-subtitle">
+          <div class="property-edit-modal-header-type">Luxury<br>2BR Condo</div>
+          <span class="property-edit-modal-header-badge property-edit-modal-header-badge--sale">For Sale</span>
+          <span class="property-edit-modal-header-heart"><span>12</span> <span>❤️</span></span>
+        </div>
+      </div>
+    </div>
+    <form class="property-edit-form">
+      <div class="property-edit-section">
+        <div class="property-edit-section-heading">Basic Information</div>
+        <div class="property-edit-field">
+          <label class="property-edit-label">Property Title</label>
+          <input type="text" class="property-edit-input" value="Luxury 2BR Condo in Downtown"/>
+        </div>
+        <div class="property-edit-row">
+          <div class="property-edit-field">
+            <label class="property-edit-label">Property Type</label>
+            <select class="property-edit-input">
+              <option>Condominium</option>
+              <option>House & Lot</option>
+              <option>Townhouse</option>
+              <option>Lot</option>
+              <option>Office</option>
+              <option>Commercial</option>
+            </select>
+          </div>
+          <div class="property-edit-field">
+            <label class="property-edit-label">Status</label>
+            <select class="property-edit-input">
+              <option>For Sale</option>
+              <option>For Rent</option>
+              <option>Pending</option>
+              <option>Sold</option>
+              <option>Archived</option>
+            </select>
+          </div>
+        </div>
+        <div class="property-edit-row">
+          <div class="property-edit-field">
+            <label class="property-edit-label">Price</label>
+            <input type="text" class="property-edit-input" value="$750,000"/>
+          </div>
+          <div class="property-edit-field">
+            <label class="property-edit-label">Furnishing</label>
+            <select class="property-edit-input">
+              <option>Fully Furnished</option>
+              <option>Semi Furnished</option>
+              <option>Unfurnished</option>
+            </select>
+          </div>
+        </div>
+      </div>
+      <div class="property-edit-section">
+        <div class="property-edit-section-heading">Property Details</div>
+        <div class="property-edit-row">
+          <div class="property-edit-field">
+            <label class="property-edit-label">Bedrooms</label>
+            <select class="property-edit-input">
+              <option>1</option>
+              <option>2</option>
+              <option>3</option>
+              <option>4</option>
+              <option>5+</option>
+            </select>
+          </div>
+          <div class="property-edit-field">
+            <label class="property-edit-label">Bathrooms</label>
+            <select class="property-edit-input">
+              <option>1</option>
+              <option>2</option>
+              <option>3</option>
+              <option>4+</option>
+            </select>
+          </div>
+        </div>
+        <div class="property-edit-row">
+          <div class="property-edit-field">
+            <label class="property-edit-label">Floor Area (sqm)</label>
+            <input type="text" class="property-edit-input" value="120"/>
+          </div>
+          <div class="property-edit-field">
+            <label class="property-edit-label">Parking Spaces</label>
+            <select class="property-edit-input">
+              <option>0</option>
+              <option>1</option>
+              <option>2</option>
+              <option>3+</option>
+            </select>
+          </div>
+        </div>
+        <div class="property-edit-row">
+          <div class="property-edit-field">
+            <label class="property-edit-label">Floor Level</label>
+            <input type="text" class="property-edit-input" value="15"/>
+          </div>
+          <div class="property-edit-field">
+            <label class="property-edit-label">Year Built</label>
+            <input type="text" class="property-edit-input" value="2020"/>
+          </div>
+        </div>
+      </div>
+      <div class="property-edit-section">
+        <div class="property-edit-section-heading">Location</div>
+        <div class="property-edit-field">
+          <label class="property-edit-label">Full Address</label>
+          <input type="text" class="property-edit-input" value="123 Downtown Avenue, Business District"/>
+        </div>
+        <div class="property-edit-row">
+          <div class="property-edit-field">
+            <label class="property-edit-label">City</label>
+            <input type="text" class="property-edit-input" value="New York"/>
+          </div>
+          <div class="property-edit-field">
+            <label class="property-edit-label">Zip Code</label>
+            <input type="text" class="property-edit-input" value="10001"/>
+          </div>
+        </div>
+      </div>
+      <div class="property-edit-section">
+        <div class="property-edit-section-heading">Property Images</div>
+        <div class="property-edit-images-row">
+          <img class="property-edit-image-thumb" src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?fit=crop&w=600&q=80"/>
+          <img class="property-edit-image-thumb" src="https://images.unsplash.com/photo-1507089947368-19c1da9775ae?fit=crop&w=600&q=80"/>
+          <img class="property-edit-image-thumb" src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?fit=crop&w=600&q=80"/>
+          <div class="property-edit-image-thumb property-edit-image-thumb--add">＋</div>
+        </div>
+      </div>
+      <div class="property-edit-section">
+        <div class="property-edit-section-heading">Key Amenities</div>
+        <div class="property-edit-amenities-row">
+          <label><input type="checkbox" checked/> Pool</label>
+          <label><input type="checkbox" checked/> Parking</label>
+          <label><input type="checkbox"/> Playground</label>
+          <label><input type="checkbox" checked/> Gym</label>
+          <label><input type="checkbox" checked/> Security</label>
+          <label><input type="checkbox" checked/> Balcony</label>
+        </div>
+      </div>
+      <div class="property-edit-section">
+        <div class="property-edit-section-heading">Description</div>
+        <textarea class="property-edit-input property-edit-input--textarea" rows="3">Luxurious 2-bedroom condominium located in the heart of downtown. Features amenities, stunning city views, and premium finishes throughout. Perfect for professionals seeking urban convenience.</textarea>
+      </div>
+      <div class="property-edit-section">
+        <div class="property-edit-section-heading">Quick Settings</div>
+        <div class="property-edit-quick-row">
+          <label><input type="checkbox" checked/> Show on website</label>
+          <label><input type="checkbox" checked/> Featured</label>
+          <label><input type="checkbox"/> Hot Deal</label>
+        </div>
+      </div>
+      <div class="property-edit-modal-actions">
+        <button type="button" class="property-edit-delete-btn">Delete</button>
+        <button type="button" class="property-edit-cancel-btn">Cancel</button>
+        <button type="submit" class="property-edit-save-btn">Save Changes</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+
+<div class="add-property-overlay" id="addPropertyOverlay">
+  <div class="add-property-modal">
+    <button class="add-property-close-btn" id="addPropertyCloseBtn">&times;</button>
+    <form class="add-property-form">
+      <div class="add-property-header">Add New Property</div>
+      <div class="add-property-section">
+        <label class="add-property-label" for="addPropertyTitle">
+          <span style="color:#ff6b47;margin-right:7px;">🏠</span>Property Title
+        </label>
+        <input type="text" id="addPropertyTitle" class="add-property-input" placeholder="Enter property title (e.g., Modern 3BR House in Makati)" />
+      </div>
+      <div class="add-property-row">
+        <div class="add-property-field">
+          <label class="add-property-label" for="addPropertyType">
+            <span style="color:#ff6b47;margin-right:7px;">🏢</span>Property Type
+          </label>
+          <select id="addPropertyType" class="add-property-input">
+            <option>Select property type</option>
+            <option>Condominium</option>
+            <option>House & Lot</option>
+            <option>Townhouse</option>
+            <option>Lot</option>
+            <option>Office</option>
+            <option>Commercial</option>
+          </select>
+        </div>
+        <div class="add-property-field">
+          <label class="add-property-label" for="addPropertyStatus">
+            <span style="color:#ff6b47;margin-right:7px;">🏷️</span>Status
+          </label>
+          <select id="addPropertyStatus" class="add-property-input">
+            <option>Select status</option>
+            <option>For Sale</option>
+            <option>For Rent</option>
+            <option>Pending</option>
+            <option>Sold</option>
+            <option>Archived</option>
+          </select>
+        </div>
+      </div>
+      <div class="add-property-section">
+        <label class="add-property-label" for="addPropertyPrice">
+          <span style="color:#ff6b47;margin-right:7px;">🏳️</span>Price
+        </label>
+        <input type="text" id="addPropertyPrice" class="add-property-input" placeholder="₱ 0" />
+      </div>
+      <div class="add-property-section">
+        <label class="add-property-label" for="addPropertyAddress">
+          <span style="color:#ff6b47;margin-right:7px;">📍</span>Location/Address
+        </label>
+        <input type="text" id="addPropertyAddress" class="add-property-input" placeholder="Enter full address" />
+      </div>
+      <div class="add-property-section">
+        <label class="add-property-label" for="addPropertyCity">
+          <span style="color:#ff6b47;margin-right:7px;">🏙️</span>City
+        </label>
+        <input type="text" id="addPropertyCity" class="add-property-input" placeholder="Enter city" />
+      </div>
+      <div class="add-property-row">
+        <div class="add-property-field">
+          <label class="add-property-label" for="addPropertyBedrooms">
+            <span style="color:#ff6b47;margin-right:7px;">🛏️</span>Bedrooms
+          </label>
+          <input type="number" id="addPropertyBedrooms" class="add-property-input" min="0" placeholder="0" />
+        </div>
+        <div class="add-property-field">
+          <label class="add-property-label" for="addPropertyBathrooms">
+            <span style="color:#ff6b47;margin-right:7px;">🛁</span>Bathrooms
+          </label>
+          <input type="number" id="addPropertyBathrooms" class="add-property-input" min="0" placeholder="0" />
+        </div>
+        <div class="add-property-field">
+          <label class="add-property-label" for="addPropertySqm">
+            <span style="color:#ff6b47;margin-right:7px;">📏</span>Square Meters
+          </label>
+          <input type="number" id="addPropertySqm" class="add-property-input" min="0" placeholder="0" />
+        </div>
+      </div>
+      <div class="add-property-section">
+        <label class="add-property-label">
+          <span style="color:#ff6b47;margin-right:7px;">📷</span>Property Images
+        </label>
+        <div class="add-property-image-upload">
+          <div class="add-property-image-upload-box">
+            <div class="add-property-image-upload-icon">⬆️</div>
+            <div class="add-property-image-upload-text">
+              Drag and drop images here, or <span class="add-property-image-upload-browse">browse</span>
+            </div>
+            <div class="add-property-image-upload-support">
+              Support: JPG, PNG, WEBP (Max 10MB each)
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="add-property-section">
+        <label class="add-property-label" for="addPropertyDesc">
+          <span style="color:#ff6b47;margin-right:7px;">📝</span>Description
+        </label>
+        <textarea id="addPropertyDesc" class="add-property-input add-property-input--textarea" rows="3" placeholder="Describe the property features, amenities, and highlights..."></textarea>
+      </div>
+      <div class="add-property-modal-actions">
+        <button type="button" class="add-property-cancel-btn">Cancel</button>
+        <button type="submit" class="add-property-save-btn">Add Property</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+
+<div class="share-property-overlay" id="sharePropertyOverlay">
+  <div class="share-property-modal">
+    <button class="share-property-close-btn" id="sharePropertyCloseBtn">&times;</button>
+    <div class="share-property-header">Share Property</div>
+    <div class="share-property-card">
+      <img class="share-property-card-img" src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?fit=crop&w=600&q=80" alt="Luxury 2BR Condo"/>
+      <div class="share-property-card-details">
+        <div class="share-property-card-title">Luxury 2BR Condo</div>
+        <div class="share-property-card-meta">
+          <span class="share-property-card-loc">📍 BGC, Taguig</span>
+          <span class="share-property-card-price">₱12,500,000</span>
+        </div>
+        <div class="share-property-card-info">2BR • 2BA • 85 sqm</div>
+      </div>
+    </div>
+    <form class="share-property-form">
+      <div class="share-property-section">
+        <div class="share-property-section-title">Share via Social Media</div>
+        <div class="share-property-social-row">
+          <button type="button" class="share-property-social-btn"><span>🔵</span> Facebook</button>
+          <button type="button" class="share-property-social-btn"><span>⚪</span> Twitter</button>
+        </div>
+        <div class="share-property-social-row">
+          <button type="button" class="share-property-social-btn"><span>🟢</span> WhatsApp</button>
+          <button type="button" class="share-property-social-btn"><span>🔵</span> LinkedIn</button>
+        </div>
+        <div class="share-property-social-row">
+          <button type="button" class="share-property-social-btn"><span>✉️</span> Email</button>
+          <button type="button" class="share-property-social-btn"><span>🔵</span> Messenger</button>
+        </div>
+      </div>
+      <div class="share-property-section">
+        <div class="share-property-section-title">Copy Link</div>
+        <div class="share-property-copy-row">
+          <input type="text" class="share-property-copy-input" value="https://broker-ph.com/properties/luxury-2br-condo" readonly />
+          <button type="button" class="share-property-copy-btn">Copy</button>
+        </div>
+      </div>
+      <div class="share-property-section">
+        <div class="share-property-section-title">QR Code</div>
+        <!-- Placeholder for QR code, can be implemented later -->
+      </div>
+      <div class="share-property-section">
+        <div class="share-property-section-title">Send to Client</div>
+        <select class="share-property-send-select">
+          <option>Select client or enter email</option>
+        </select>
+        <label class="share-property-checkbox-row">
+          <input type="checkbox" /> Include my contact information
+        </label>
+        <button type="button" class="share-property-send-btn">Send</button>
+      </div>
+      <div class="share-property-section">
+        <div class="share-property-section-title">Include in Share</div>
+        <div class="share-property-checkbox-list">
+          <label><input type="checkbox" checked /> Property details</label>
+          <label><input type="checkbox" checked /> Images gallery</label>
+          <label><input type="checkbox" checked /> Agent contact info</label>
+          <label><input type="checkbox" /> Include virtual tour link</label>
+          <label><input type="checkbox" /> Include floor plan</label>
+        </div>
+      </div>
+      <div class="share-property-footer-row">
+        <span class="share-property-shared-count">🔗 Shared 5 times</span>
+        <button type="button" class="share-property-done-btn">Done</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+  // Show overlay when any edit button is clicked
+  document.querySelectorAll('.properties-card__action-btn--edit').forEach(function(btn) {
+    btn.addEventListener('click', function(e) {
+      e.preventDefault();
+      document.getElementById('propertyEditOverlay').classList.add('property-edit-overlay--active');
+    });
+  });
+
+  // Hide overlay when close, cancel, or delete is clicked
+  document.getElementById('propertyEditCloseBtn').onclick = function() {
+    document.getElementById('propertyEditOverlay').classList.remove('property-edit-overlay--active');
+  };
+  document.querySelector('.property-edit-cancel-btn').onclick = function() {
+    document.getElementById('propertyEditOverlay').classList.remove('property-edit-overlay--active');
+  };
+  document.querySelector('.property-edit-delete-btn').onclick = function() {
+    document.getElementById('propertyEditOverlay').classList.remove('property-edit-overlay--active');
+    // Add delete logic here
+  };
+
+  // Optional: Prevent form submit default
+  document.querySelector('.property-edit-form').onsubmit = function(e) {
+    e.preventDefault();
+    document.getElementById('propertyEditOverlay').classList.remove('property-edit-overlay--active');
+    // Add save logic here
+  };
+</script>
+
+
+<script>
+  // Show overlay when Add Property button is clicked
+  document.querySelector('.properties-header__add-btn').onclick = function(e) {
+    e.preventDefault();
+    document.getElementById('addPropertyOverlay').classList.add('add-property-overlay--active');
+  };
+
+  // Hide overlay when close or cancel is clicked
+  document.getElementById('addPropertyCloseBtn').onclick = function() {
+    document.getElementById('addPropertyOverlay').classList.remove('add-property-overlay--active');
+  };
+  document.querySelector('.add-property-cancel-btn').onclick = function() {
+    document.getElementById('addPropertyOverlay').classList.remove('add-property-overlay--active');
+  };
+
+  // Prevent form submit default
+  document.querySelector('.add-property-form').onsubmit = function(e) {
+    e.preventDefault();
+    document.getElementById('addPropertyOverlay').classList.remove('add-property-overlay--active');
+    // Add save logic here
+  };
+</script>
+
+<script>
+  // Show overlay when any share button is clicked
+  document.querySelectorAll('.properties-card__action-btn--share').forEach(function(btn) {
+    btn.addEventListener('click', function(e) {
+      e.preventDefault();
+      document.getElementById('sharePropertyOverlay').classList.add('share-property-overlay--active');
+    });
+  });
+
+  // Hide overlay when close or done is clicked
+  document.getElementById('sharePropertyCloseBtn').onclick = function() {
+    document.getElementById('sharePropertyOverlay').classList.remove('share-property-overlay--active');
+  };
+  document.querySelector('.share-property-done-btn').onclick = function() {
+    document.getElementById('sharePropertyOverlay').classList.remove('share-property-overlay--active');
+  };
+
+  // Copy link button
+  document.querySelector('.share-property-copy-btn').onclick = function() {
+    var input = document.querySelector('.share-property-copy-input');
+    input.select();
+    document.execCommand('copy');
+    this.textContent = 'Copied!';
+    setTimeout(() => { this.textContent = 'Copy'; }, 1200);
+  };
+
+  // Prevent form submit default
+  document.querySelector('.share-property-form').onsubmit = function(e) {
+    e.preventDefault();
+  };
+</script>
+
+</body>
+</html>

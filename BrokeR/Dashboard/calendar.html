@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Calendar | BrokeR</title>
+  <meta name="viewport" content="width=1280, initial-scale=1.0" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css" />
+  
+</head>
+<body>
+  <div class="calendar-page-container">
+    <!-- SIDEBAR -->
+    <aside class="calendar-sidebar">
+      <div>
+        <div class="calendar-sidebar__logo">Broke<span class="calendar-sidebar__logo-highlight">R</span></div>
+        <nav>
+          <ul class="calendar-sidebar__navlist">
+  <li class="calendar-sidebar__navitem">
+    <span class="calendar-sidebar__icon">🏠</span>
+    <a href="dashboard.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Dashboard</a>
+  </li>
+  <li class="calendar-sidebar__navitem">
+    <span class="calendar-sidebar__icon">👤</span>
+    <a href="profile.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Profile</a>
+  </li>
+  <li class="calendar-sidebar__navitem">
+    <span class="calendar-sidebar__icon">🏢</span>
+    <a href="properties.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Properties</a>
+  </li>
+  <li class="calendar-sidebar__navitem">
+    <span class="calendar-sidebar__icon">📊</span>
+    <a href="leads.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Leads</a>
+  </li>
+  <li class="calendar-sidebar__navitem calendar-sidebar__navitem--active">
+    <span class="calendar-sidebar__icon">📅</span>
+    <a href="calendar.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Calendar</a>
+  </li>
+  <li class="calendar-sidebar__navitem">
+    <span class="calendar-sidebar__icon">💬</span>
+    <a href="messages.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Messages</a>
+    <span class="calendar-sidebar__badge">5</span>
+  </li>
+  <li class="calendar-sidebar__navitem">
+    <span class="calendar-sidebar__icon">📄</span>
+    <a href="documents.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Documents</a>
+  </li>
+  <li class="calendar-sidebar__navitem">
+    <span class="calendar-sidebar__icon">💰</span>
+    <a href="commission.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Commission</a>
+  </li>
+  <li class="calendar-sidebar__navitem">
+    <span class="calendar-sidebar__icon">📈</span>
+    <a href="analytics.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Analytics</a>
+  </li>
+</ul>
+        </nav>
+      </div>
+      <div class="calendar-sidebar__profile">
+        <img class="calendar-sidebar__avatar" src="https://randomuser.me/api/portraits/men/22.jpg" alt="Miguel Jacob"/>
+        <div class="calendar-sidebar__profile-details">
+          <span class="calendar-sidebar__profile-name">Miguel Jacob</span>
+          <span class="calendar-sidebar__profile-role">Licensed Agent</span>
+        </div>
+        <span class="calendar-sidebar__profile-settings" title="Settings">⚙️</span>
+      </div>
+    </aside>
+    <!-- MAIN CONTENT -->
+    <main class="calendar-main-content">
+      <div class="calendar-main-content__inner">
+        <!-- Header -->
+        <div class="calendar-header">
+          <div class="calendar-header__left">
+            <div class="calendar-header__title">Calendar</div>
+            <div class="calendar-header__subtitle">Manage your viewings and appointments</div>
+          </div>
+          <button class="calendar-header__schedule-btn"><span style="font-size:1.2em;">＋</span> Schedule Viewing</button>
+        </div>
+        <!-- Controls Row -->
+        <div class="calendar-controls">
+          <div class="calendar-controls__nav">
+            <button class="calendar-controls__prev-btn" id="calendarPrevBtn">&lt;</button>
+            <button class="calendar-controls__today-btn" id="calendarTodayBtn">Today</button>
+            <button class="calendar-controls__next-btn" id="calendarNextBtn">&gt;</button>
+          </div>
+          <div class="calendar-controls__month-year" id="calendarMonthYear">November 2025</div>
+          <div class="calendar-controls__view-tabs">
+            <button class="calendar-controls__view-tab calendar-controls__view-tab--active" id="calendarViewMonthBtn">Month</button>
+            <button class="calendar-controls__view-tab" id="calendarViewWeekBtn">Week</button>
+            <button class="calendar-controls__view-tab" id="calendarViewDayBtn">Day</button>
+            <button class="calendar-controls__view-tab" id="calendarViewAgendaBtn">Agenda</button>
+          </div>
+        </div>
+        <!-- Search and Actions Row -->
+        <div class="calendar-search-actions">
+          <div class="calendar-search-bar">
+            <span class="calendar-search-bar__icon">🔍</span>
+            <input class="calendar-search-bar__input" type="text" placeholder="Search events, clients, properties..." id="calendarSearchInput"/>
+          </div>
+          <div class="calendar-action-buttons">
+            <button class="calendar-filter-btn"><span>🔎</span> Filter <span>▼</span></button>
+            <button class="calendar-export-btn"><span>⬇️</span> Export <span>▼</span></button>
+            <button class="calendar-view-grid-btn calendar-view-grid-btn--active" title="Grid View">⊞</button>
+            <button class="calendar-view-list-btn" title="List View">☰</button>
+          </div>
+        </div>
+        <!-- Stats Row -->
+        <div class="calendar-stats-row">
+          <div class="calendar-stat-card">
+            <div class="calendar-stat-card__label">Today</div>
+            <div class="calendar-stat-card__value calendar-stat-card__value--orange">3</div>
+          </div>
+          <div class="calendar-stat-card">
+            <div class="calendar-stat-card__label">This Week</div>
+            <div class="calendar-stat-card__value">12</div>
+          </div>
+          <div class="calendar-stat-card">
+            <div class="calendar-stat-card__label">This Month</div>
+            <div class="calendar-stat-card__value">47</div>
+          </div>
+          <div class="calendar-stat-card">
+            <div class="calendar-stat-card__label">Completed</div>
+            <div class="calendar-stat-card__value calendar-stat-card__value--green">89%</div>
+            <div class="calendar-stat-card__progress-bar-bg">
+              <div class="calendar-stat-card__progress-bar-fill"></div>
+            </div>
+          </div>
+          <div class="calendar-stat-card">
+            <div class="calendar-stat-card__label">Cancelled</div>
+            <div class="calendar-stat-card__value">3</div>
+          </div>
+        </div>
+        <!-- Calendar Grid -->
+        <div class="calendar-grid">
+          <div class="calendar-grid__header">
+            <div class="calendar-grid__day-name">Sun</div>
+            <div class="calendar-grid__day-name">Mon</div>
+            <div class="calendar-grid__day-name">Tue</div>
+            <div class="calendar-grid__day-name">Wed</div>
+            <div class="calendar-grid__day-name">Thu</div>
+            <div class="calendar-grid__day-name">Fri</div>
+            <div class="calendar-grid__day-name">Sat</div>
+          </div>
+          <div class="calendar-grid__body">
+            <!-- Week 1: 27(prev), 28(prev), 29(prev), 30(prev), 31(prev), 1, 2 -->
+            <div class="calendar-grid__cell"><span class="calendar-grid__date-number calendar-grid__date-number--other-month">27</span></div>
+            <div class="calendar-grid__cell"><span class="calendar-grid__date-number calendar-grid__date-number--other-month">28</span></div>
+            <div class="calendar-grid__cell"><span class="calendar-grid__date-number calendar-grid__date-number--other-month">29</span></div>
+            <div class="calendar-grid__cell"><span class="calendar-grid__date-number calendar-grid__date-number--other-month">30</span></div>
+            <div class="calendar-grid__cell"><span class="calendar-grid__date-number calendar-grid__date-number--other-month">31</span></div>
+            <div class="calendar-grid__cell"><span class="calendar-grid__date-number">1</span></div>
+            <div class="calendar-grid__cell"><span class="calendar-grid__date-number">2</span></div>
+            <!-- Week 2: 3, 4, 5, 6, 7, 8, 9 -->
+            <div class="calendar-grid__cell"><span class="calendar-grid__date-number">3</span></div>
+            <div class="calendar-grid__cell">
+              <span class="calendar-grid__date-number">4</span>
+              <div class="calendar-event calendar-event--viewing">
+                <div class="calendar-event__time">🏢 9:00 AM Property Viewing</div>
+                <div class="calendar-event__title">Luxury 2BR Condo</div>
+                <div class="calendar-event__client">Maria Cruz</div>
+              </div>
+            </div>
+            <div class="calendar-grid__cell"><span class="calendar-grid__date-number">5</span></div>
+            <div class="calendar-grid__cell">
+              <span class="calendar-grid__date-number">6</span>
+              <div class="calendar-event calendar-event--meeting">
+                <div class="calendar-event__time">👥 8:00 PM Client Meeting</div>
+                <div class="calendar-event__title">Investment Discussion</div>
+                <div class="calendar-event__client">John Santos</div>
+              </div>
+            </div>
+            <div class="calendar-grid__cell"><span class="calendar-grid__date-number">7</span></div>
+            <div class="calendar-grid__cell"><span class="calendar-grid__date-number">8</span></div>
+            <div class="calendar-grid__cell"><span class="calendar-grid__date-number">9</span></div>
+            <!-- Week 3: 10, 11, 12, 13, 14, 15, 16 -->
+            <div class="calendar-grid__cell"><span class="calendar-grid__date-number">10</span></div>
+            <div class="calendar-grid__cell">
+              <span class="calendar-grid__date-number">11</span>
+              <div class="calendar-event calendar-event--site-visit">
+                <div class="calendar-event__time">🏢 9:00 AM Site Visit</div>
+                <div class="calendar-event__title">Preselling Townhouse</div>
+                <div class="calendar-event__client">Ana Reyes</div>
+              </div>
+              <div class="calendar-event calendar-event--call">
+                <div class="calendar-event__time">📞 3:00 PM Phone Call</div>
+                <div class="calendar-event__title">Follow-up Discussion</div>
+                <div class="calendar-event__client">Robert Chan</div>
+              </div>
+            </div>
+            <div class="calendar-grid__cell"><span class="calendar-grid__date-number">12</span></div>
+            <div class="calendar-grid__cell"><span class="calendar-grid__date-number">13</span></div>
+            <div class="calendar-grid__cell">
+              <span class="calendar-grid__date-number">14</span>
+              <div class="calendar-event calendar-event--open-house">
+                <div class="calendar-event__time">🏠 10:00 AM Open House</div>
+                <div class="calendar-event__title">Modern Studio Unit</div>
+                <div class="calendar-event__client">Multiple Clients</div>
+              </div>
+            </div>
+            <div class="calendar-grid__cell"><span class="calendar-grid__date-number">15</span></div>
+            <div class="calendar-grid__cell"><span class="calendar-grid__date-number">16</span></div>
+            <!-- Week 4: 17, 18(with badge), 19, 20, 21, 22, 23 -->
+            <div class="calendar-grid__cell"><span class="calendar-grid__date-number">17</span></div>
+            <div class="calendar-grid__cell" id="calendarCell18">
+              <span class="calendar-grid__badge">18</span>
+              <!-- Hidden events, shown on hover or click -->
+              <div class="calendar-event calendar-event--viewing" style="display:none;">
+                <div class="calendar-event__time">🏢 9:30 AM Property Viewing</div>
+                <div class="calendar-event__title">Luxury 2BR Condo</div>
+                <div class="calendar-event__client">Ana Cruz</div>
+              </div>
+              <div class="calendar-event calendar-event--meeting" style="display:none;">
+                <div class="calendar-event__time">👥 3:00 PM Client Meeting</div>
+                <div class="calendar-event__title">Contract Review</div>
+                <div class="calendar-event__client">Jose Tan</div>
+              </div>
+              <div class="calendar-event calendar-event--doc-sign" style="display:none;">
+                <div class="calendar-event__time">📄 4:00 PM Document Signing</div>
+                <div class="calendar-event__title">Sales Contract</div>
+                <div class="calendar-event__client">David Wong</div>
+              </div>
+              <span class="calendar-more-link" style="display:none;">+1 more</span>
+            </div>
+            <div class="calendar-grid__cell"><span class="calendar-grid__date-number">19</span></div>
+            <div class="calendar-grid__cell">
+              <span class="calendar-grid__date-number">20</span>
+              <div class="calendar-event calendar-event--site-visit">
+                <div class="calendar-event__time">🏠 11:00 AM Site Visit</div>
+                <div class="calendar-event__title">House &amp; Lot Package</div>
+                <div class="calendar-event__client">Garcia Family</div>
+              </div>
+            </div>
+            <div class="calendar-grid__cell"><span class="calendar-grid__date-number">21</span></div>
+            <div class="calendar-grid__cell"><span class="calendar-grid__date-number">22</span></div>
+            <div class="calendar-grid__cell"><span class="calendar-grid__date-number">23</span></div>
+            <!-- Week 5: 24, 25, 26, 27, 28, 29, 30 -->
+            <div class="calendar-grid__cell"><span class="calendar-grid__date-number">24</span></div>
+            <div class="calendar-grid__cell"><span class="calendar-grid__date-number">25</span></div>
+            <div class="calendar-grid__cell"><span class="calendar-grid__date-number">26</span></div>
+            <div class="calendar-grid__cell"><span class="calendar-grid__date-number">27</span></div>
+            <div class="calendar-grid__cell"><span class="calendar-grid__date-number">28</span></div>
+            <div class="calendar-grid__cell"><span class="calendar-grid__date-number">29</span></div>
+            <div class="calendar-grid__cell"><span class="calendar-grid__date-number">30</span></div>
+            <!-- Week 6: 1(next), 2(next), 3(next), 4(next) -->
+            <div class="calendar-grid__cell"><span class="calendar-grid__date-number calendar-grid__date-number--other-month">1</span></div>
+            <div class="calendar-grid__cell"><span class="calendar-grid__date-number calendar-grid__date-number--other-month">2</span></div>
+            <div class="calendar-grid__cell"><span class="calendar-grid__date-number calendar-grid__date-number--other-month">3</span></div>
+            <div class="calendar-grid__cell"><span class="calendar-grid__date-number calendar-grid__date-number--other-month">4</span></div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+
+  <div class="schedule-viewing-overlay" id="scheduleViewingOverlay">
+  <div class="schedule-viewing-modal">
+    <button class="schedule-viewing-close-btn" id="scheduleViewingCloseBtn">&times;</button>
+    <form class="schedule-viewing-form">
+      <div class="schedule-viewing-header">Schedule Property Viewing</div>
+      <div class="schedule-viewing-section">
+        <div class="schedule-viewing-section-title">Client Information</div>
+        <div class="schedule-viewing-row">
+          <div class="schedule-viewing-field">
+            <label class="schedule-viewing-label"><span style="color:#ff6b47;">👤</span> Client Name <span class="schedule-viewing-required">*</span></label>
+            <input type="text" class="schedule-viewing-input" placeholder="Enter client's full name" required />
+          </div>
+          <div class="schedule-viewing-field">
+            <label class="schedule-viewing-label"><span style="color:#ff6b47;">📞</span> Phone Number <span class="schedule-viewing-required">*</span></label>
+            <input type="text" class="schedule-viewing-input" placeholder="+63 XXX XXX XXXX" required />
+          </div>
+        </div>
+        <div class="schedule-viewing-row">
+          <div class="schedule-viewing-field">
+            <label class="schedule-viewing-label"><span style="color:#ff6b47;">✉️</span> Email Address <span class="schedule-viewing-required">*</span></label>
+            <input type="email" class="schedule-viewing-input" placeholder="email@example.com" required />
+          </div>
+        </div>
+      </div>
+      <div class="schedule-viewing-section">
+        <div class="schedule-viewing-section-title">Property Details</div>
+        <div class="schedule-viewing-field">
+          <label class="schedule-viewing-label"><span style="color:#ff6b47;">🏠</span> Select Property <span class="schedule-viewing-required">*</span></label>
+          <select class="schedule-viewing-input">
+            <option>Search and select property...</option>
+            <option>Luxury 2BR Condo</option>
+            <option>Modern House & Lot</option>
+            <option>Office Space Ortigas</option>
+          </select>
+        </div>
+        <div class="schedule-viewing-field">
+          <label class="schedule-viewing-label"><span style="color:#ff6b47;">📍</span> Property Address</label>
+          <input type="text" class="schedule-viewing-input" value="123 Ayala Avenue, Makati City, Metro Manila" />
+        </div>
+      </div>
+      <div class="schedule-viewing-section">
+        <div class="schedule-viewing-section-title">Viewing Schedule</div>
+        <div class="schedule-viewing-row">
+          <div class="schedule-viewing-field">
+            <label class="schedule-viewing-label"><span style="color:#ff6b47;">📅</span> Viewing Date <span class="schedule-viewing-required">*</span></label>
+            <input type="date" class="schedule-viewing-input" required />
+          </div>
+          <div class="schedule-viewing-field">
+            <label class="schedule-viewing-label"><span style="color:#ff6b47;">⏰</span> Viewing Time <span class="schedule-viewing-required">*</span></label>
+            <select class="schedule-viewing-input" required>
+              <option>Select time</option>
+              <option>9:00 AM</option>
+              <option>10:00 AM</option>
+              <option>11:00 AM</option>
+              <option>1:00 PM</option>
+              <option>2:00 PM</option>
+              <option>3:00 PM</option>
+              <option>4:00 PM</option>
+            </select>
+          </div>
+          <div class="schedule-viewing-field">
+            <label class="schedule-viewing-label"><span style="color:#ff6b47;">⏳</span> Duration</label>
+            <select class="schedule-viewing-input">
+              <option>1 hour</option>
+              <option>30 minutes</option>
+              <option>2 hours</option>
+            </select>
+          </div>
+        </div>
+      </div>
+      <div class="schedule-viewing-section">
+        <div class="schedule-viewing-section-title">Additional Details</div>
+        <div class="schedule-viewing-row">
+          <div class="schedule-viewing-field">
+            <label class="schedule-viewing-label"><span style="color:#ff6b47;">🧑‍💼</span> Assigned Agent</label>
+            <select class="schedule-viewing-input">
+              <option>Assign to me (John Doe)</option>
+              <option>Other agent</option>
+            </select>
+          </div>
+          <div class="schedule-viewing-field">
+            <label class="schedule-viewing-label"><span style="color:#ff6b47;">👥</span> Number of Attendees</label>
+            <input type="number" class="schedule-viewing-input" placeholder="How many people will attend?" min="1" />
+          </div>
+        </div>
+        <div class="schedule-viewing-row">
+          <div class="schedule-viewing-field">
+            <label class="schedule-viewing-label"><span style="color:#ff6b47;">🎥</span> Meeting Type</label>
+            <div class="schedule-viewing-radio-row">
+              <label><input type="radio" name="meetingType" checked /> In-Person Visit</label>
+              <label><input type="radio" name="meetingType" /> Virtual Tour</label>
+              <label><input type="radio" name="meetingType" /> Video Call</label>
+            </div>
+          </div>
+        </div>
+        <div class="schedule-viewing-field">
+          <label class="schedule-viewing-label"><span style="color:#ff6b47;">💬</span> Special Requests/Notes</label>
+          <textarea class="schedule-viewing-input schedule-viewing-input--textarea" rows="2" placeholder="Any special requirements or questions about the property?"></textarea>
+        </div>
+      </div>
+      <div class="schedule-viewing-section">
+        <div class="schedule-viewing-section-title">Reminders</div>
+        <div class="schedule-viewing-checkbox-list">
+          <label><input type="checkbox" /> Send email reminder 24 hours before</label>
+          <label><input type="checkbox" /> Send SMS reminder 2 hours before</label>
+          <label><input type="checkbox" /> Add to Google Calendar</label>
+        </div>
+      </div>
+      <div class="schedule-viewing-modal-actions">
+        <button type="button" class="schedule-viewing-cancel-btn">Cancel</button>
+        <button type="submit" class="schedule-viewing-save-btn"><span style="font-size:1.2em;vertical-align:middle;">📅</span> Schedule Viewing</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+  <script>
+    // Calendar view tab switching
+    document.getElementById('calendarViewMonthBtn').onclick = function() {
+      setActiveViewTab(this);
+    };
+    document.getElementById('calendarViewWeekBtn').onclick = function() {
+      setActiveViewTab(this);
+    };
+    document.getElementById('calendarViewDayBtn').onclick = function() {
+      setActiveViewTab(this);
+    };
+    document.getElementById('calendarViewAgendaBtn').onclick = function() {
+      setActiveViewTab(this);
+    };
+    function setActiveViewTab(btn) {
+      document.querySelectorAll('.calendar-controls__view-tab').forEach(tab => tab.classList.remove('calendar-controls__view-tab--active'));
+      btn.classList.add('calendar-controls__view-tab--active');
+    }
+
+    // Calendar navigation (dummy, does not change grid)
+    document.getElementById('calendarPrevBtn').onclick = function() {
+      document.getElementById('calendarMonthYear').textContent = 'October 2025';
+    };
+    document.getElementById('calendarNextBtn').onclick = function() {
+      document.getElementById('calendarMonthYear').textContent = 'December 2025';
+    };
+    document.getElementById('calendarTodayBtn').onclick = function() {
+      document.getElementById('calendarMonthYear').textContent = 'November 2025';
+    };
+
+    // Show events for Nov 18 on hover/click
+    const cell18 = document.getElementById('calendarCell18');
+    cell18.addEventListener('mouseenter', function() {
+      cell18.querySelectorAll('.calendar-event').forEach(ev => ev.style.display = 'block');
+      cell18.querySelector('.calendar-more-link').style.display = 'inline-block';
+    });
+    cell18.addEventListener('mouseleave', function() {
+      cell18.querySelectorAll('.calendar-event').forEach(ev => ev.style.display = 'none');
+      cell18.querySelector('.calendar-more-link').style.display = 'none';
+    });
+
+    // Search filter (dummy, does not filter actual events)
+    document.getElementById('calendarSearchInput').oninput = function() {
+      // For demo, no actual filtering
+    };
+  </script>
+
+  <script>
+  // Show overlay when Schedule Viewing button is clicked
+  document.querySelector('.calendar-header__schedule-btn').onclick = function(e) {
+    e.preventDefault();
+    document.getElementById('scheduleViewingOverlay').classList.add('schedule-viewing-overlay--active');
+  };
+
+  // Hide overlay when close or cancel is clicked
+  document.getElementById('scheduleViewingCloseBtn').onclick = function() {
+    document.getElementById('scheduleViewingOverlay').classList.remove('schedule-viewing-overlay--active');
+  };
+  document.querySelector('.schedule-viewing-cancel-btn').onclick = function() {
+    document.getElementById('scheduleViewingOverlay').classList.remove('schedule-viewing-overlay--active');
+  };
+
+  // Prevent form submit default
+  document.querySelector('.schedule-viewing-form').onsubmit = function(e) {
+    e.preventDefault();
+    document.getElementById('scheduleViewingOverlay').classList.remove('schedule-viewing-overlay--active');
+    // Add save logic here
+  };
+</script>
+
+</body>
+</html>

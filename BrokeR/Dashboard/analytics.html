@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Analytics | BrokeR Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css" />
+  
+</head>
+<body>
+  <div class="analytics-page-container">
+    <!-- SIDEBAR -->
+    <aside class="analytics-sidebar">
+      <div>
+        <div class="analytics-sidebar__logo">Broke<span class="analytics-sidebar__logo-highlight">R</span></div>
+        <nav>
+          <ul class="analytics-sidebar__navlist">
+  <li class="analytics-sidebar__navitem">
+    <span class="analytics-sidebar__icon">🏠</span>
+    <a href="dashboard.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Dashboard</a>
+  </li>
+  <li class="analytics-sidebar__navitem">
+    <span class="analytics-sidebar__icon">👤</span>
+    <a href="profile.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Profile</a>
+  </li>
+  <li class="analytics-sidebar__navitem">
+    <span class="analytics-sidebar__icon">🏢</span>
+    <a href="properties.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Properties</a>
+  </li>
+  <li class="analytics-sidebar__navitem">
+    <span class="analytics-sidebar__icon">🧑‍💼</span>
+    <a href="leads.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Leads</a>
+  </li>
+  <li class="analytics-sidebar__navitem">
+    <span class="analytics-sidebar__icon">📅</span>
+    <a href="calendar.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Calendar</a>
+  </li>
+  <li class="analytics-sidebar__navitem">
+    <span class="analytics-sidebar__icon">💬</span>
+    <a href="messages.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Messages</a>
+    <span class="analytics-sidebar__badge">5</span>
+  </li>
+  <li class="analytics-sidebar__navitem">
+    <span class="analytics-sidebar__icon">📄</span>
+    <a href="documents.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Documents</a>
+  </li>
+  <li class="analytics-sidebar__navitem">
+    <span class="analytics-sidebar__icon">💰</span>
+    <a href="commission.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Commission</a>
+  </li>
+  <li class="analytics-sidebar__navitem analytics-sidebar__navitem--active">
+    <span class="analytics-sidebar__icon">📊</span>
+    <a href="analytics.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Analytics</a>
+  </li>
+</ul>
+        </nav>
+      </div>
+      <div class="analytics-sidebar__profile-card">
+        <img class="analytics-sidebar__profile-avatar" src="https://randomuser.me/api/portraits/men/22.jpg" alt="Miguel Jacob"/>
+        <div class="analytics-sidebar__profile-details">
+          <span class="analytics-sidebar__profile-name">Miguel Jacob</span>
+          <span class="analytics-sidebar__profile-role">Licensed Agent</span>
+        </div>
+        <span class="analytics-sidebar__settings" title="Settings">⚙️</span>
+      </div>
+    </aside>
+    <!-- MAIN CONTENT -->
+    <main class="analytics-main-content">
+      <div class="analytics-main-content__inner">
+        <!-- Header -->
+        <div class="analytics-header">
+          <div class="analytics-header__title-section">
+            <div class="analytics-header__title">Analytics</div>
+            <div class="analytics-header__subtitle">Track key performance insights and business growth</div>
+          </div>
+          <button class="analytics-header__export-btn" id="analyticsExportBtn"><span>⬇</span> Export Report</button>
+        </div>
+        <!-- Stats Row -->
+        <div class="analytics-stats-row">
+          <div class="analytics-stat-card">
+            <span class="analytics-stat-card__icon">👥</span>
+            <span class="analytics-stat-card__change analytics-stat-card__change--positive">↑ 12.5%</span>
+            <div class="analytics-stat-card__value">1,245</div>
+            <div class="analytics-stat-card__label">Total Leads Generated</div>
+          </div>
+          <div class="analytics-stat-card">
+            <span class="analytics-stat-card__icon">🏢</span>
+            <span class="analytics-stat-card__change analytics-stat-card__change--positive">↑ 8.3%</span>
+            <div class="analytics-stat-card__value">320</div>
+            <div class="analytics-stat-card__label">Properties Listed</div>
+          </div>
+          <div class="analytics-stat-card">
+            <span class="analytics-stat-card__icon">🤝</span>
+            <span class="analytics-stat-card__change analytics-stat-card__change--positive">↑ 15.2%</span>
+            <div class="analytics-stat-card__value">148</div>
+            <div class="analytics-stat-card__label">Successful Closings</div>
+          </div>
+          <div class="analytics-stat-card">
+            <span class="analytics-stat-card__icon">📊</span>
+            <span class="analytics-stat-card__change analytics-stat-card__change--negative">↓ 2.1%</span>
+            <div class="analytics-stat-card__value">12.5%</div>
+            <div class="analytics-stat-card__label">Conversion Rate</div>
+          </div>
+          <div class="analytics-stat-card">
+            <span class="analytics-stat-card__icon">👤</span>
+            <span class="analytics-stat-card__change analytics-stat-card__change--positive">↑ 5.7%</span>
+            <div class="analytics-stat-card__value">42</div>
+            <div class="analytics-stat-card__label">Active Agents</div>
+          </div>
+        </div>
+        <!-- Performance Trends Chart Section -->
+        <div class="analytics-performance-section">
+          <div class="analytics-performance-header">
+            <div class="analytics-performance-title">Performance Trends Over Time</div>
+            <div class="analytics-performance-filters">
+              <button class="analytics-filter-dropdown">All Time <span class="analytics-filter-dropdown-arrow">▼</span></button>
+              <button class="analytics-filter-dropdown">Leads <span class="analytics-filter-dropdown-arrow">▼</span></button>
+              <button class="analytics-filter-dropdown">All Property Types <span class="analytics-filter-dropdown-arrow">▼</span></button>
+            </div>
+          </div>
+          <div class="analytics-performance-chart">
+            <canvas class="analytics-chart__canvas" id="analyticsLineChart"></canvas>
+          </div>
+        </div>
+        <!-- Two Column Section -->
+        <div class="analytics-two-column-section">
+          <!-- Lead Source Breakdown -->
+          <div class="analytics-lead-source-card">
+            <div class="analytics-lead-source__title">Lead Source Breakdown</div>
+            <div class="analytics-pie-chart-row">
+              <div class="analytics-pie-chart" id="analyticsPieChart"></div>
+              <div class="analytics-pie-chart__legend" id="analyticsPieLegend"></div>
+            </div>
+          </div>
+          <!-- Top Performing Agents -->
+          <div class="analytics-top-agents-card">
+            <div class="analytics-top-agents__title">Top Performing Agents</div>
+            <table class="analytics-top-agents-table">
+              <thead class="analytics-agents-table__header">
+                <tr>
+                  <th>Agent Name</th>
+                  <th>Total Sales</th>
+                  <th>Closing Rate</th>
+                  <th>Ranking</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="analytics-agents-table__row">
+                  <td class="analytics-agents-table__cell">
+                    <img class="analytics-agents-table__avatar" src="https://randomuser.me/api/portraits/women/44.jpg" alt="Maria Santos">
+                    Maria Santos
+                  </td>
+                  <td class="analytics-agents-table__cell"><strong>₱45.2M</strong></td>
+                  <td class="analytics-agents-table__cell">85%</td>
+                  <td class="analytics-agents-table__cell"><span class="analytics-ranking-badge analytics-ranking-badge--top3">#1</span></td>
+                </tr>
+                <tr class="analytics-agents-table__row">
+                  <td class="analytics-agents-table__cell">
+                    <img class="analytics-agents-table__avatar" src="https://randomuser.me/api/portraits/men/36.jpg" alt="Juan dela Cruz">
+                    Juan dela Cruz
+                  </td>
+                  <td class="analytics-agents-table__cell"><strong>₱38.7M</strong></td>
+                  <td class="analytics-agents-table__cell">78%</td>
+                  <td class="analytics-agents-table__cell"><span class="analytics-ranking-badge analytics-ranking-badge--top3">#2</span></td>
+                </tr>
+                <tr class="analytics-agents-table__row">
+                  <td class="analytics-agents-table__cell">
+                    <img class="analytics-agents-table__avatar" src="https://randomuser.me/api/portraits/women/68.jpg" alt="Ana Rodriguez">
+                    Ana Rodriguez
+                  </td>
+                  <td class="analytics-agents-table__cell"><strong>₱32.1M</strong></td>
+                  <td class="analytics-agents-table__cell">72%</td>
+                  <td class="analytics-agents-table__cell"><span class="analytics-ranking-badge analytics-ranking-badge--top3">#3</span></td>
+                </tr>
+                <tr class="analytics-agents-table__row">
+                  <td class="analytics-agents-table__cell">
+                    <img class="analytics-agents-table__avatar" src="https://randomuser.me/api/portraits/men/22.jpg" alt="Carlos Reyes">
+                    Carlos Reyes
+                  </td>
+                  <td class="analytics-agents-table__cell"><strong>₱28.9M</strong></td>
+                  <td class="analytics-agents-table__cell">69%</td>
+                  <td class="analytics-agents-table__cell"><span class="analytics-ranking-badge analytics-ranking-badge--other">#4</span></td>
+                </tr>
+                <tr class="analytics-agents-table__row">
+                  <td class="analytics-agents-table__cell">
+                    <img class="analytics-agents-table__avatar" src="https://randomuser.me/api/portraits/women/12.jpg" alt="Sofia Garcia">
+                    Sofia Garcia
+                  </td>
+                  <td class="analytics-agents-table__cell"><strong>₱25.3M</strong></td>
+                  <td class="analytics-agents-table__cell">65%</td>
+                  <td class="analytics-agents-table__cell"><span class="analytics-ranking-badge analytics-ranking-badge--other">#5</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <!-- Bottom Section -->
+        <div class="analytics-bottom-section">
+          <!-- Most In-demand Property Types -->
+          <div class="analytics-property-types-card">
+            <div class="analytics-property-types__title">Most In-demand Property Types</div>
+            <div class="analytics-bar-chart" id="analyticsPropertyBarChart"></div>
+          </div>
+          <!-- Monthly Sales Summary -->
+          <div class="analytics-sales-summary-card">
+            <div class="analytics-sales-summary__title">Monthly Sales Summary</div>
+            <div class="analytics-bar-chart" id="analyticsSalesBarChart"></div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+
+  <div class="export-report-overlay" id="exportReportOverlay">
+  <div class="export-report-modal">
+    <button class="export-report-close-btn" id="exportReportCloseBtn">&times;</button>
+    <form class="export-report-form">
+      <div class="export-report-header">
+        <span class="export-report-header-icon">📄</span> Export Report
+      </div>
+      <div class="export-report-section">
+        <label class="export-report-label">Select Report Type</label>
+        <div class="export-report-type-list">
+          <button type="button" class="export-report-type-btn export-report-type-btn--active">Analytics Overview</button>
+          <button type="button" class="export-report-type-btn">Commission Report</button>
+          <button type="button" class="export-report-type-btn">Property Performance</button>
+          <button type="button" class="export-report-type-btn">Leads Summary</button>
+          <button type="button" class="export-report-type-btn">Complete Report (All data)</button>
+        </div>
+      </div>
+      <div class="export-report-section">
+        <label class="export-report-label">Time Period</label>
+        <select class="export-report-input">
+          <option>Last 30 Days</option>
+          <option>This Month</option>
+          <option>Last Month</option>
+          <option>Last Quarter</option>
+          <option>Custom Range</option>
+        </select>
+      </div>
+      <div class="export-report-section">
+        <label class="export-report-label">File Format</label>
+        <div class="export-report-format-list">
+          <button type="button" class="export-report-format-btn export-report-format-btn--active">PDF Document<br><span class="export-report-format-desc">Recommended for viewing</span></button>
+          <button type="button" class="export-report-format-btn">Excel Spreadsheet<br><span class="export-report-format-desc">.xlsx</span></button>
+          <button type="button" class="export-report-format-btn">CSV File<br><span class="export-report-format-desc">.csv</span></button>
+          <button type="button" class="export-report-format-btn">Email Report<br><span class="export-report-format-desc">Send directly</span></button>
+        </div>
+      </div>
+      <div class="export-report-section">
+        <label class="export-report-label">Include in Report</label>
+        <div class="export-report-checkbox-list">
+          <label><input type="checkbox" checked /> Summary Statistics</label>
+          <label><input type="checkbox" checked /> Performance Charts</label>
+          <label><input type="checkbox" /> Detailed Transactions</label>
+          <label><input type="checkbox" /> Client Information</label>
+          <label><input type="checkbox" /> Agent Breakdown</label>
+          <label><input type="checkbox" /> Property Details</label>
+        </div>
+      </div>
+      <div class="export-report-section">
+        <label class="export-report-label">Additional Settings</label>
+        <input type="text" class="export-report-input" value="Analytics_Report_Nov_2025" placeholder="Report Name" />
+        <label class="export-report-checkbox-row">
+          <input type="checkbox" /> Send copy to email
+        </label>
+        <input type="email" class="export-report-input" placeholder="your-email@example.com" />
+      </div>
+      <div class="export-report-section">
+        <label class="export-report-label">Report Preview</label>
+        <div class="export-report-preview-box">
+          <div class="export-report-preview-file">
+            <span class="export-report-preview-file-icon">📄</span>
+            <span class="export-report-preview-file-name">Analytics_Report_Nov_2025.pdf</span>
+            <span class="export-report-preview-file-size">Estimated size: 2.3 MB</span>
+          </div>
+          <div class="export-report-preview-desc">
+            Contains: Summary Statistics, Performance Charts • Last 30 Days • PDF Format
+          </div>
+        </div>
+      </div>
+      <div class="export-report-footer">
+        <span class="export-report-footer-note">Reports may take a few moments to generate depending on the date range selected</span>
+        <div class="export-report-footer-actions">
+          <button type="button" class="export-report-cancel-btn">Cancel</button>
+          <button type="button" class="export-report-preview-btn">Preview</button>
+          <button type="submit" class="export-report-save-btn">Export Report</button>
+        </div>
+      </div>
+    </form>
+  </div>
+</div>
+
+
+  <script>
+    // Performance Trends Line Chart Data
+    const performanceData = [
+      { month: 'Jan', value: 95 },
+      { month: 'Feb', value: 98 },
+      { month: 'Mar', value: 88 },
+      { month: 'Apr', value: 105 },
+      { month: 'May', value: 118 },
+      { month: 'Jun', value: 125 },
+      { month: 'Jul', value: 132 },
+      { month: 'Aug', value: 138 },
+      { month: 'Sep', value: 140 },
+      { month: 'Oct', value: 142 },
+      { month: 'Nov', value: 145 },
+      { month: 'Dec', value: 148 }
+    ];
+    // Lead Source Pie Chart Data
+    const leadSourceData = [
+      { label: 'Social Media', value: 35, color: '#ff6b47' },
+      { label: 'Referrals', value: 28, color: '#10b981' },
+      { label: 'Website', value: 20, color: '#3b82f6' },
+      { label: 'Walk-in', value: 12, color: '#8b5cf6' },
+      { label: 'Paid Ads', value: 5, color: '#ef4444' }
+    ];
+    // Property Types Bar Chart Data
+    const propertyTypesData = [
+      { type: 'Condos', value: 140 },
+      { type: 'Houses', value: 120 },
+      { type: 'Townhouses', value: 95 },
+      { type: 'Lots', value: 70 },
+      { type: 'Commercial', value: 45 }
+    ];
+    // Sales Summary Bar Chart Data
+    const salesSummaryData = [
+      { month: 'Jan', value: 11 },
+      { month: 'Feb', value: 14 },
+      { month: 'Mar', value: 17 },
+      { month: 'Apr', value: 19 },
+      { month: 'May', value: 21 },
+      { month: 'Jun', value: 23 }
+    ];
+
+    // Line Chart Rendering
+    function renderLineChart() {
+      const canvas = document.getElementById('analyticsLineChart');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      const w = canvas.width = canvas.offsetWidth;
+      const h = canvas.height = canvas.offsetHeight;
+      ctx.clearRect(0, 0, w, h);
+      // Padding
+      const padL = 50, padR = 20, padT = 30, padB = 40;
+      // Y axis
+      const yLabels = [0, 50, 100, 150];
+      ctx.font = "12px Inter, Arial";
+      ctx.fillStyle = "#718096";
+      ctx.textAlign = "right";
+      ctx.textBaseline = "middle";
+      for (let i = 0; i < yLabels.length; i++) {
+        const y = padT + ((h - padT - padB) * (1 - yLabels[i] / 150));
+        ctx.fillText(yLabels[i], padL - 10, y);
+        ctx.strokeStyle = "#e5e7eb";
+        ctx.beginPath();
+        ctx.moveTo(padL, y);
+        ctx.lineTo(w - padR, y);
+        ctx.stroke();
+      }
+      // X axis
+      ctx.textAlign = "center";
+      ctx.textBaseline = "top";
+      const xStep = (w - padL - padR) / (performanceData.length - 1);
+      for (let i = 0; i < performanceData.length; i++) {
+        const x = padL + xStep * i;
+        ctx.fillStyle = "#718096";
+        ctx.fillText(performanceData[i].month, x, h - padB + 10);
+      }
+      // Area fill
+      ctx.beginPath();
+      for (let i = 0; i < performanceData.length; i++) {
+        const x = padL + xStep * i;
+        const y = padT + ((h - padT - padB) * (1 - performanceData[i].value / 150));
+        if (i === 0) ctx.moveTo(x, y);
+        else ctx.lineTo(x, y);
+      }
+      ctx.lineTo(w - padR, h - padB);
+      ctx.lineTo(padL, h - padB);
+      ctx.closePath();
+      ctx.fillStyle = "rgba(255,107,71,0.10)";
+      ctx.fill();
+      // Line
+      ctx.beginPath();
+      for (let i = 0; i < performanceData.length; i++) {
+        const x = padL + xStep * i;
+        const y = padT + ((h - padT - padB) * (1 - performanceData[i].value / 150));
+        if (i === 0) ctx.moveTo(x, y);
+        else ctx.bezierCurveTo(
+          x - xStep / 2, padT + ((h - padT - padB) * (1 - performanceData[i - 1].value / 150)),
+          x - xStep / 2, y,
+          x, y
+        );
+      }
+      ctx.strokeStyle = "#ff6b47";
+      ctx.lineWidth = 3;
+      ctx.stroke();
+      // Data points
+      for (let i = 0; i < performanceData.length; i++) {
+        const x = padL + xStep * i;
+        const y = padT + ((h - padT - padB) * (1 - performanceData[i].value / 150));
+        ctx.beginPath();
+        ctx.arc(x, y, 5, 0, 2 * Math.PI);
+        ctx.fillStyle = "#ff6b47";
+        ctx.fill();
+        ctx.strokeStyle = "#fff";
+        ctx.lineWidth = 2;
+        ctx.stroke();
+      }
+    }
+
+    // Pie Chart Rendering
+    function renderPieChart() {
+      const pie = document.getElementById('analyticsPieChart');
+      if (!pie) return;
+      pie.innerHTML = '';
+      const w = pie.offsetWidth, h = pie.offsetHeight, r = Math.min(w, h) / 2 - 8;
+      const svgNS = "http://www.w3.org/2000/svg";
+      const svg = document.createElementNS(svgNS, "svg");
+      svg.setAttribute("width", w);
+      svg.setAttribute("height", h);
+      let total = leadSourceData.reduce((sum, d) => sum + d.value, 0);
+      let angle = -Math.PI / 2;
+      for (let i = 0; i < leadSourceData.length; i++) {
+        const d = leadSourceData[i];
+        const slice = (d.value / total) * 2 * Math.PI;
+        const x1 = w / 2 + r * Math.cos(angle);
+        const y1 = h / 2 + r * Math.sin(angle);
+        angle += slice;
+        const x2 = w / 2 + r * Math.cos(angle);
+        const y2 = h / 2 + r * Math.sin(angle);
+        const largeArc = slice > Math.PI ? 1 : 0;
+        const pathData = [
+          `M ${w / 2} ${h / 2}`,
+          `L ${x1} ${y1}`,
+          `A ${r} ${r} 0 ${largeArc} 1 ${x2} ${y2}`,
+          `Z`
+        ].join(' ');
+        const path = document.createElementNS(svgNS, "path");
+        path.setAttribute("d", pathData);
+        path.setAttribute("fill", d.color);
+        svg.appendChild(path);
+      }
+      pie.appendChild(svg);
+      // Legend
+      const legend = document.getElementById('analyticsPieLegend');
+      legend.innerHTML = '';
+      leadSourceData.forEach(d => {
+        const item = document.createElement('div');
+        item.className = 'analytics-legend-item';
+        const color = document.createElement('span');
+        color.className = 'analytics-legend-color';
+        color.style.background = d.color;
+        item.appendChild(color);
+        const label = document.createElement('span');
+        label.className = 'analytics-legend-label';
+        label.textContent = d.label;
+        item.appendChild(label);
+        const value = document.createElement('span');
+        value.className = 'analytics-legend-value';
+        value.textContent = d.value + '%';
+        item.appendChild(value);
+        legend.appendChild(item);
+      });
+    }
+
+    // Property Types Bar Chart Rendering
+    function renderPropertyBarChart() {
+      const chart = document.getElementById('analyticsPropertyBarChart');
+      if (!chart) return;
+      chart.innerHTML = '';
+      const h = chart.offsetHeight;
+      // Y axis
+      const yLabels = [0, 50, 100, 150];
+      const yAxis = document.createElement('div');
+      yAxis.className = 'analytics-bar-chart__y-axis';
+      yLabels.forEach(lbl => {
+        const label = document.createElement('span');
+        label.textContent = lbl;
+        yAxis.appendChild(label);
+      });
+      chart.appendChild(yAxis);
+      // Bars
+      propertyTypesData.forEach(d => {
+        const bar = document.createElement('div');
+        bar.className = 'analytics-bar-chart__bar';
+        bar.style.height = (d.value / 150 * h) + 'px';
+        bar.innerHTML = `<span class="analytics-bar-chart__value">${d.value}</span>`;
+        const label = document.createElement('div');
+        label.className = 'analytics-bar-chart__label';
+        label.textContent = d.type;
+        bar.appendChild(label);
+        chart.appendChild(bar);
+      });
+    }
+
+    // Sales Summary Bar Chart Rendering
+    function renderSalesBarChart() {
+      const chart = document.getElementById('analyticsSalesBarChart');
+      if (!chart) return;
+      chart.innerHTML = '';
+      const h = chart.offsetHeight;
+      // Y axis
+      const yLabels = [0, 10, 20];
+      const yAxis = document.createElement('div');
+      yAxis.className = 'analytics-bar-chart__y-axis';
+      yLabels.forEach(lbl => {
+        const label = document.createElement('span');
+        label.textContent = lbl;
+        yAxis.appendChild(label);
+      });
+      chart.appendChild(yAxis);
+      // Bars
+      salesSummaryData.forEach(d => {
+        const bar = document.createElement('div');
+        bar.className = 'analytics-bar-chart__bar analytics-bar-chart__bar--green';
+        bar.style.height = (d.value / 23 * h) + 'px';
+        bar.innerHTML = `<span class="analytics-bar-chart__value">${d.value}</span>`;
+        const label = document.createElement('div');
+        label.className = 'analytics-bar-chart__label';
+        label.textContent = d.month;
+        bar.appendChild(label);
+        chart.appendChild(bar);
+      });
+    }
+
+    // Responsive chart rendering
+    function renderAllCharts() {
+      renderLineChart();
+      renderPieChart();
+      renderPropertyBarChart();
+      renderSalesBarChart();
+    }
+    window.addEventListener('resize', renderAllCharts);
+    window.addEventListener('DOMContentLoaded', renderAllCharts);
+
+    // Export Report Button
+    document.getElementById('analyticsExportBtn').onclick = function() {
+      alert('Report exported!');
+    };
+  </script>
+
+  <script>
+  // Show overlay when Export Report button is clicked
+  document.getElementById('analyticsExportBtn').onclick = function(e) {
+    e.preventDefault();
+    document.getElementById('exportReportOverlay').classList.add('export-report-overlay--active');
+  };
+
+  // Hide overlay when close or cancel is clicked
+  document.getElementById('exportReportCloseBtn').onclick = function() {
+    document.getElementById('exportReportOverlay').classList.remove('export-report-overlay--active');
+  };
+  document.querySelector('.export-report-cancel-btn').onclick = function() {
+    document.getElementById('exportReportOverlay').classList.remove('export-report-overlay--active');
+  };
+
+  // Prevent form submit default
+  document.querySelector('.export-report-form').onsubmit = function(e) {
+    e.preventDefault();
+    document.getElementById('exportReportOverlay').classList.remove('export-report-overlay--active');
+    // Add export logic here
+  };
+</script>
+
+</body>
+</html>

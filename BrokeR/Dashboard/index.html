@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BrokeR PH - Real Estate Broker Platform</title>
+    <link rel="stylesheet" href="style2.css">
+    <link rel="stylesheet" href="landing.css">
+</head>
+<body>
+    <!-- Landing Page -->
+    <div id="landing-page">
+        <!-- Fixed Header -->
+        <header style="position: fixed; top: 0; left: 0; right: 0; z-index: 50; background-color: rgba(10, 14, 26, 0.95); backdrop-filter: blur(8px); border-bottom: 1px solid #1a1f2e;">
+            <div style="max-width: 1280px; margin: 0 auto; padding: 0 2rem; height: 80px; display: flex; align-items: center; justify-content: space-between;">
+                <!-- Logo -->
+                <div style="display: flex; align-items: center; gap: 0.25rem;">
+                   <img src="logo.png" width="14%" height="8%">
+                </div>
+                
+                <!-- Navigation -->
+                <nav style="display: flex; align-items: center; gap: 2rem;">
+                    <a href="#features" style="color: #9ca3af; text-decoration: none; transition: color 0.2s;">Features</a>
+                    <a href="#pricing" style="color: #9ca3af; text-decoration: none; transition: color 0.2s;">Pricing</a>
+                    <button onclick="scrollToForm()" class="btn btn-primary-login">Log In</button>
+                </nav>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section style="padding-top: 8rem; padding-bottom: 5rem; padding-left: 2rem; padding-right: 2rem; position: relative; overflow: hidden;">
+            <!-- Background -->
+            <div style="position: absolute; inset: 0; z-index: 0;">
+                <div style="position: absolute; inset: 0; background: linear-gradient(to right, #0a0e1a, rgba(10, 14, 26, 0.95), rgba(10, 14, 26, 0.8)); z-index: 10;"></div>
+                <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1920" alt="City skyline" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.3;">
+            </div>
+
+            <div style="max-width: 1280px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; position: relative; z-index: 20;">
+                <!-- Left Column -->
+                <div style="display: flex; flex-direction: column; justify-content: center;">
+                    <h1 style="color: white; margin-bottom: 1.5rem; font-size: 52px; font-weight: 800; line-height: 1.1;">
+                        Close More Deals.<br>
+                        Track Every Peso.
+                    </h1>
+                    <p style="color: rgba(255,255,255,0.9); margin-bottom: 1rem; font-size: 24px; font-weight: 600;">
+                        The Platform for Licensed Philippine Brokers.
+                    </p>
+                    <p style="color: #9ca3af; margin-bottom: 2rem; font-size: 18px; line-height: 1.6;">
+                        Centralize client communication, manage listings, and automate commissions with the all-in-one tool built for the modern Filipino real estate professional.
+                    </p>
+                    <div>
+                        <button onclick="showSignup()" class="btn btn-primary" style="padding: 1.5rem 2rem; font-size: 18px;">
+                            Start Closing Today
+                            <span style="margin-left: 0.5rem;">→</span>
+                        </button>
+                    </div>
+
+                    <!-- Trust Indicators -->
+                    <div style="margin-top: 3rem; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem;">
+                        <div>
+                            <div style="color: #ff6b35; margin-bottom: 0.25rem; font-size: 32px; font-weight: 700;">5,000+</div>
+                            <div style="color: #9ca3af; font-size: 14px;">Active Brokers</div>
+                        </div>
+                        <div>
+                            <div style="color: #ff6b35; margin-bottom: 0.25rem; font-size: 32px; font-weight: 700;">₱2.5B</div>
+                            <div style="color: #9ca3af; font-size: 14px;">Tracked Revenue</div>
+                        </div>
+                        <div>
+                            <div style="color: #ff6b35; margin-bottom: 0.25rem; font-size: 32px; font-weight: 700;">15K+</div>
+                            <div style="color: #9ca3af; font-size: 14px;">Closed Deals</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column - Auth Form -->
+                <div style="display: flex; align-items: center; justify-content: center;">
+                    <div id="auth-form" class="card" style="width: 100%; max-width: 28rem;">
+                        <!-- Login Form -->
+                        <div id="login-form">
+                            <h2 style="color: white; margin-bottom: 0.5rem; font-size: 28px; font-weight: 700;">Welcome Back</h2>
+                            <p style="color: #9ca3af; margin-bottom: 1.5rem;">Log in to access your dashboard</p>
+                            
+                            <form onsubmit="login(event)" style="display: flex; flex-direction: column; gap: 1rem;">
+                                <div>
+                                    <label class="label">Email or License ID</label>
+                                    <input type="text" class="input" placeholder="juan.delacruz@email.com" required>
+                                </div>
+                                
+                                <div>
+                                    <label class="label">Password</label>
+                                    <input type="password" class="input" placeholder="Enter your password" required>
+                                </div>
+                                
+                                <div style="display: flex; align-items: center; justify-content: space-between;">
+                                    <label style="display: flex; align-items: center; gap: 0.5rem; font-size: 14px; color: #9ca3af; cursor: pointer;">
+                                        <input type="checkbox" style="border-radius: 0.25rem;">
+                                        Remember me
+                                    </label>
+                                    <a href="#" style="font-size: 14px; color: #ff6b35; text-decoration: none;">Forgot Password?</a>
+                                </div>
+                                
+                                <button type="submit" class="btn btn-primary" style="width: 100%; padding: 1.5rem;">Log In</button>
+                            </form>
+                            
+                            <div style="margin-top: 1.5rem; text-align: center;">
+                                <span style="color: #9ca3af;">New Broker? </span>
+                                <button onclick="showSignup()" style="color: #ff6b35; background: none; border: none; cursor: pointer; font-weight: 500;">Create an Account</button>
+                            </div>
+                        </div>
+
+                        <!-- Signup Form -->
+                        <div id="signup-form" class="hidden">
+                            <h2 style="color: white; margin-bottom: 0.5rem; font-size: 28px; font-weight: 700;">Create Account</h2>
+                            <p style="color: #9ca3af; margin-bottom: 1.5rem;">Join thousands of successful brokers</p>
+                            
+                            <form onsubmit="login(event)" style="display: flex; flex-direction: column; gap: 1rem;">
+                                <div>
+                                    <label class="label">Full Name</label>
+                                    <input type="text" class="input" placeholder="Juan Dela Cruz" required>
+                                </div>
+                                
+                                <div>
+                                    <label class="label">Email Address</label>
+                                    <input type="email" class="input" placeholder="juan.delacruz@email.com" required>
+                                </div>
+                                
+                                <div>
+                                    <label class="label">PRC License Number</label>
+                                    <input type="text" class="input" placeholder="PRC-LIC-2015-045821" required>
+                                </div>
+                                
+                                <div>
+                                    <label class="label">Password</label>
+                                    <input type="password" class="input" placeholder="Create a strong password" required>
+                                </div>
+                                
+                                <div>
+                                    <label class="label">Confirm Password</label>
+                                    <input type="password" class="input" placeholder="Re-enter your password" required>
+                                </div>
+                                
+                                <label style="display: flex; align-items: start; gap: 0.5rem; font-size: 14px; color: #9ca3af; cursor: pointer;">
+                                    <input type="checkbox" style="border-radius: 0.25rem; margin-top: 0.25rem;" required>
+                                    <span>I agree to the Terms of Service and Privacy Policy</span>
+                                </label>
+                                
+                                <button type="submit" class="btn btn-primary" style="width: 100%; padding: 1.5rem;">Create Account</button>
+                            </form>
+                            
+                            <div style="margin-top: 1.5rem; text-align: center;">
+                                <span style="color: #9ca3af;">Already have an account? </span>
+                                <button onclick="showLogin()" style="color: #ff6b35; background: none; border: none; cursor: pointer; font-weight: 500;">Log In</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" style="padding: 5rem 2rem; background-color: #0f1420;">
+            <div style="max-width: 1280px; margin: 0 auto;">
+                <div style="text-align: center; margin-bottom: 4rem;">
+                    <h2 style="color: white; margin-bottom: 1rem; font-size: 42px; font-weight: 700;">Everything You Need to Succeed</h2>
+                    <p style="color: #9ca3af; font-size: 18px; max-width: 42rem; margin: 0 auto;">
+                        Built specifically for Philippine real estate professionals, Broke R<sup style="color: #ff6b35;">PH</sup> combines powerful tools with an intuitive interface.
+                    </p>
+                </div>
+
+                <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; margin-bottom: 3rem;">
+                    <!-- Feature 1 -->
+                    <div class="card" style="transition: border-color 0.2s;">
+                        <div style="width: 64px; height: 64px; background-color: rgba(255, 107, 53, 0.2); border-radius: 0.75rem; display: flex; align-items: center; justify-content: center; margin-bottom: 1.5rem;">
+                            <span style="font-size: 32px;">💰</span>
+                        </div>
+                        <h3 style="color: white; margin-bottom: 0.75rem; font-size: 24px; font-weight: 600;">Commission Tracking</h3>
+                        <p style="color: #9ca3af; margin-bottom: 1.5rem; line-height: 1.6;">
+                            Transparently track year-to-date earnings, automate commission splits, and manage payouts with real-time reporting.
+                        </p>
+                        <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.5rem;">
+                            <li style="display: flex; align-items: center; gap: 0.5rem; color: #9ca3af; font-size: 14px;">
+                                <div style="width: 6px; height: 6px; background-color: #ff6b35; border-radius: 50%;"></div>
+                                Real-time commission calculations
+                            </li>
+                            <li style="display: flex; align-items: center; gap: 0.5rem; color: #9ca3af; font-size: 14px;">
+                                <div style="width: 6px; height: 6px; background-color: #ff6b35; border-radius: 50%;"></div>
+                                Automated split tracking
+                            </li>
+                            <li style="display: flex; align-items: center; gap: 0.5rem; color: #9ca3af; font-size: 14px;">
+                                <div style="width: 6px; height: 6px; background-color: #ff6b35; border-radius: 50%;"></div>
+                                Exportable financial reports
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Feature 2 -->
+                    <div class="card">
+                        <div style="width: 64px; height: 64px; background-color: rgba(96, 165, 250, 0.2); border-radius: 0.75rem; display: flex; align-items: center; justify-content: center; margin-bottom: 1.5rem;">
+                            <span style="font-size: 32px;">👥</span>
+                        </div>
+                        <h3 style="color: white; margin-bottom: 0.75rem; font-size: 24px; font-weight: 600;">Integrated CRM</h3>
+                        <p style="color: #9ca3af; margin-bottom: 1.5rem; line-height: 1.6;">
+                            Manage leads, schedule property viewings, and chat with clients all in one centralized hub.
+                        </p>
+                        <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.5rem;">
+                            <li style="display: flex; align-items: center; gap: 0.5rem; color: #9ca3af; font-size: 14px;">
+                                <div style="width: 6px; height: 6px; background-color: #60a5fa; border-radius: 50%;"></div>
+                                Lead management & tracking
+                            </li>
+                            <li style="display: flex; align-items: center; gap: 0.5rem; color: #9ca3af; font-size: 14px;">
+                                <div style="width: 6px; height: 6px; background-color: #60a5fa; border-radius: 50%;"></div>
+                                Integrated messaging system
+                            </li>
+                            <li style="display: flex; align-items: center; gap: 0.5rem; color: #9ca3af; font-size: 14px;">
+                                <div style="width: 6px; height: 6px; background-color: #60a5fa; border-radius: 50%;"></div>
+                                Activity timeline & notes
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Feature 3 -->
+                    <div class="card">
+                        <div style="width: 64px; height: 64px; background-color: rgba(74, 222, 128, 0.2); border-radius: 0.75rem; display: flex; align-items: center; justify-content: center; margin-bottom: 1.5rem;">
+                            <span style="font-size: 32px;">🛡️</span>
+                        </div>
+                        <h3 style="color: white; margin-bottom: 0.75rem; font-size: 24px; font-weight: 600;">Compliance & Profile</h3>
+                        <p style="color: #9ca3af; margin-bottom: 1.5rem; line-height: 1.6;">
+                            Maintain your licensed profile with automated compliance tracking and verified client ratings.
+                        </p>
+                        <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.5rem;">
+                            <li style="display: flex; align-items: center; gap: 0.5rem; color: #9ca3af; font-size: 14px;">
+                                <div style="width: 6px; height: 6px; background-color: #4ade80; border-radius: 50%;"></div>
+                                PRC license verification
+                            </li>
+                            <li style="display: flex; align-items: center; gap: 0.5rem; color: #9ca3af; font-size: 14px;">
+                                <div style="width: 6px; height: 6px; background-color: #4ade80; border-radius: 50%;"></div>
+                                Client review management
+                            </li>
+                            <li style="display: flex; align-items: center; gap: 0.5rem; color: #9ca3af; font-size: 14px;">
+                                <div style="width: 6px; height: 6px; background-color: #4ade80; border-radius: 50%;"></div>
+                                Document vault & security
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Additional Features -->
+                <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem;">
+                    <div class="card">
+                        <div style="color: #ff6b35; margin-bottom: 0.5rem; font-size: 20px; font-weight: 700;">Listings Hub</div>
+                        <p style="color: #9ca3af; font-size: 14px;">Manage all property listings with advanced filtering</p>
+                    </div>
+                    <div class="card">
+                        <div style="color: #ff6b35; margin-bottom: 0.5rem; font-size: 20px; font-weight: 700;">Viewing Calendar</div>
+                        <p style="color: #9ca3af; font-size: 14px;">Schedule and track property viewings efficiently</p>
+                    </div>
+                    <div class="card">
+                        <div style="color: #ff6b35; margin-bottom: 0.5rem; font-size: 20px; font-weight: 700;">Analytics</div>
+                        <p style="color: #9ca3af; font-size: 14px;">Data-driven insights on performance metrics</p>
+                    </div>
+                    <div class="card">
+                        <div style="color: #ff6b35; margin-bottom: 0.5rem; font-size: 20px; font-weight: 700;">Mobile Ready</div>
+                        <p style="color: #9ca3af; font-size: 14px;">Access your dashboard anywhere, anytime</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section id="pricing" style="padding: 5rem 2rem; background-color: #0a0e1a;">
+            <div style="max-width: 1280px; margin: 0 auto;">
+                <div style="text-align: center; margin-bottom: 4rem;">
+                    <h2 style="color: white; margin-bottom: 1rem; font-size: 42px; font-weight: 700;">Simple, Transparent Pricing</h2>
+                    <p style="color: #9ca3af; font-size: 18px;">Choose the plan that fits your business</p>
+                </div>
+
+                <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; max-width: 80rem; margin: 0 auto;">
+                    <!-- Starter Plan -->
+                    <div class="card">
+                        <div style="margin-bottom: 1.5rem;">
+                            <h3 style="color: white; margin-bottom: 0.5rem; font-size: 24px; font-weight: 600;">Starter</h3>
+                            <div style="display: flex; align-items: baseline; gap: 0.25rem;">
+                                <span style="color: #ff6b35; font-size: 42px; font-weight: 700;">₱999</span>
+                                <span style="color: #9ca3af;">/month</span>
+                            </div>
+                        </div>
+                        <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.75rem; margin-bottom: 2rem;">
+                            <li style="display: flex; align-items: start; gap: 0.5rem; color: #9ca3af;">
+                                <span style="color: #ff6b35;">✓</span>
+                                <span>Up to 50 clients</span>
+                            </li>
+                            <li style="display: flex; align-items: start; gap: 0.5rem; color: #9ca3af;">
+                                <span style="color: #ff6b35;">✓</span>
+                                <span>Basic CRM features</span>
+                            </li>
+                            <li style="display: flex; align-items: start; gap: 0.5rem; color: #9ca3af;">
+                                <span style="color: #ff6b35;">✓</span>
+                                <span>Commission tracking</span>
+                            </li>
+                            <li style="display: flex; align-items: start; gap: 0.5rem; color: #9ca3af;">
+                                <span style="color: #ff6b35;">✓</span>
+                                <span>2GB document storage</span>
+                            </li>
+                        </ul>
+                        <button class="btn btn-secondary" style="width: 100%;">Get Started</button>
+                    </div>
+
+                    <!-- Professional Plan -->
+                    <div style="background: linear-gradient(to bottom, #ff6b35, #e55a2b); border: none; border-radius: 0.75rem; padding: 1.5rem; position: relative;">
+                        <div style="position: absolute; top: -1rem; left: 50%; transform: translateX(-50%); background-color: white; color: #ff6b35; padding: 0.25rem 1rem; border-radius: 9999px; font-size: 14px; font-weight: 500;">
+                            Most Popular
+                        </div>
+                        <div style="margin-bottom: 1.5rem;">
+                            <h3 style="color: white; margin-bottom: 0.5rem; font-size: 24px; font-weight: 600;">Professional</h3>
+                            <div style="display: flex; align-items: baseline; gap: 0.25rem;">
+                                <span style="color: white; font-size: 42px; font-weight: 700;">₱2,499</span>
+                                <span style="color: rgba(255,255,255,0.8);">/month</span>
+                            </div>
+                        </div>
+                        <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.75rem; margin-bottom: 2rem;">
+                            <li style="display: flex; align-items: start; gap: 0.5rem; color: rgba(255,255,255,0.9);">
+                                <span style="color: white;">✓</span>
+                                <span>Unlimited clients</span>
+                            </li>
+                            <li style="display: flex; align-items: start; gap: 0.5rem; color: rgba(255,255,255,0.9);">
+                                <span style="color: white;">✓</span>
+                                <span>Advanced CRM & analytics</span>
+                            </li>
+                            <li style="display: flex; align-items: start; gap: 0.5rem; color: rgba(255,255,255,0.9);">
+                                <span style="color: white;">✓</span>
+                                <span>Automated workflows</span>
+                            </li>
+                            <li style="display: flex; align-items: start; gap: 0.5rem; color: rgba(255,255,255,0.9);">
+                                <span style="color: white;">✓</span>
+                                <span>25GB document storage</span>
+                            </li>
+                            <li style="display: flex; align-items: start; gap: 0.5rem; color: rgba(255,255,255,0.9);">
+                                <span style="color: white;">✓</span>
+                                <span>Priority support</span>
+                            </li>
+                        </ul>
+                        <button style="width: 100%; padding: 0.75rem 1.5rem; background-color: white; color: #ff6b35; border: none; border-radius: 0.5rem; font-weight: 500; cursor: pointer;">Get Started</button>
+                    </div>
+
+                    <!-- Enterprise Plan -->
+                    <div class="card">
+                        <div style="margin-bottom: 1.5rem;">
+                            <h3 style="color: white; margin-bottom: 0.5rem; font-size: 24px; font-weight: 600;">Enterprise</h3>
+                            <div style="display: flex; align-items: baseline; gap: 0.25rem;">
+                                <span style="color: #ff6b35; font-size: 42px; font-weight: 700;">Custom</span>
+                            </div>
+                        </div>
+                        <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.75rem; margin-bottom: 2rem;">
+                            <li style="display: flex; align-items: start; gap: 0.5rem; color: #9ca3af;">
+                                <span style="color: #ff6b35;">✓</span>
+                                <span>Everything in Professional</span>
+                            </li>
+                            <li style="display: flex; align-items: start; gap: 0.5rem; color: #9ca3af;">
+                                <span style="color: #ff6b35;">✓</span>
+                                <span>Custom integrations</span>
+                            </li>
+                            <li style="display: flex; align-items: start; gap: 0.5rem; color: #9ca3af;">
+                                <span style="color: #ff6b35;">✓</span>
+                                <span>Dedicated account manager</span>
+                            </li>
+                            <li style="display: flex; align-items: start; gap: 0.5rem; color: #9ca3af;">
+                                <span style="color: #ff6b35;">✓</span>
+                                <span>Unlimited storage</span>
+                            </li>
+                        </ul>
+                        <button class="btn btn-secondary" style="width: 100%;">Contact Sales</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer style="padding: 3rem 2rem; background-color: #0f1420; border-top: 1px solid #1a1f2e;">
+            <div style="max-width: 1280px; margin: 0 auto;">
+                <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 3rem; margin-bottom: 2rem;">
+                    <!-- Logo & Description -->
+                    <div>
+                        <div style="display: flex; align-items: center; gap: 0.25rem; margin-bottom: 1rem;">
+                            <span style="color: white; letter-spacing: -0.02em; font-size: 24px; font-weight: 800;">BrokeR</span>
+                            <span style="color: #ff6b35; font-size: 24px; font-weight: 800;">R</span>
+                            <span style="color: #ff6b35; font-size: 12px; vertical-align: super;">PH</span>
+                        </div>
+                        <p style="color: #9ca3af; font-size: 14px; margin-bottom: 1rem;">
+                            Empowering Filipino real estate professionals with cutting-edge technology.
+                        </p>
+                        <div style="display: flex; gap: 0.75rem;">
+                            <a href="#" style="width: 36px; height: 36px; background-color: #1a1f2e; border-radius: 0.5rem; display: flex; align-items: center; justify-content: center; transition: background-color 0.2s;">📘</a>
+                            <a href="#" style="width: 36px; height: 36px; background-color: #1a1f2e; border-radius: 0.5rem; display: flex; align-items: center; justify-content: center; transition: background-color 0.2s;">🐦</a>
+                            <a href="#" style="width: 36px; height: 36px; background-color: #1a1f2e; border-radius: 0.5rem; display: flex; align-items: center; justify-content: center; transition: background-color 0.2s;">💼</a>
+                            <a href="#" style="width: 36px; height: 36px; background-color: #1a1f2e; border-radius: 0.5rem; display: flex; align-items: center; justify-content: center; transition: background-color 0.2s;">📷</a>
+                        </div>
+                    </div>
+
+                    <!-- Product -->
+                    <div>
+                        <h4 style="color: white; margin-bottom: 1rem; font-size: 16px; font-weight: 600;">Product</h4>
+                        <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.5rem;">
+                            <li><a href="#" style="color: #9ca3af; font-size: 14px; text-decoration: none;">Features</a></li>
+                            <li><a href="#" style="color: #9ca3af; font-size: 14px; text-decoration: none;">Pricing</a></li>
+                            <li><a href="#" style="color: #9ca3af; font-size: 14px; text-decoration: none;">Updates</a></li>
+                            <li><a href="#" style="color: #9ca3af; font-size: 14px; text-decoration: none;">Beta Program</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Company -->
+                    <div>
+                        <h4 style="color: white; margin-bottom: 1rem; font-size: 16px; font-weight: 600;">Company</h4>
+                        <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.5rem;">
+                            <li><a href="#" style="color: #9ca3af; font-size: 14px; text-decoration: none;">About Us</a></li>
+                            <li><a href="#" style="color: #9ca3af; font-size: 14px; text-decoration: none;">Careers</a></li>
+                            <li><a href="#" style="color: #9ca3af; font-size: 14px; text-decoration: none;">Blog</a></li>
+                            <li><a href="#" style="color: #9ca3af; font-size: 14px; text-decoration: none;">Contact</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Legal -->
+                    <div>
+                        <h4 style="color: white; margin-bottom: 1rem; font-size: 16px; font-weight: 600;">Legal</h4>
+                        <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.5rem;">
+                            <li><a href="#" style="color: #9ca3af; font-size: 14px; text-decoration: none;">Terms of Service</a></li>
+                            <li><a href="#" style="color: #9ca3af; font-size: 14px; text-decoration: none;">Privacy Policy</a></li>
+                            <li><a href="#" style="color: #9ca3af; font-size: 14px; text-decoration: none;">Cookie Policy</a></li>
+                            <li><a href="#" style="color: #9ca3af; font-size: 14px; text-decoration: none;">Compliance</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div style="padding-top: 2rem; border-top: 1px solid #1a1f2e; display: flex; align-items: center; justify-content: space-between;">
+                    <p style="color: #9ca3af; font-size: 14px;">
+                        © 2025 BrokeR<sup style="color: #ff6b35;">PH</sup>. All rights reserved.
+                    </p>
+                    <p style="color: #9ca3af; font-size: 14px;">
+                        Made with ❤️ for Filipino Real Estate Professionals
+                    </p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Dashboard App (Hidden initially) -->
+    <div id="dashboard-app" class="hidden" style="display: flex; height: 100vh; overflow: hidden;">
+        <!-- Will be populated by dashboard.js -->
+    </div>
+<script>
+    // Show signup form
+    function showSignup() {
+        document.getElementById('login-form').classList.add('hidden');
+        document.getElementById('signup-form').classList.remove('hidden');
+    }
+    // Show login form
+    function showLogin() {
+        document.getElementById('signup-form').classList.add('hidden');
+        document.getElementById('login-form').classList.remove('hidden');
+    }
+    // Scroll to auth form
+    function scrollToForm() {
+        document.getElementById('auth-form').scrollIntoView({ behavior: 'smooth' });
+    }
+    // Handle login (simulate authentication)
+    function login(event) {
+        event.preventDefault();
+        // Redirect to dashboard.html
+        window.location.href = "dashboard.html";
+    }
+</script>
+</body>
+</html>

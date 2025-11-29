@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1280, initial-scale=1.0" />
+  <title>Real Estate Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="dashboard__container">
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div>
+        <div class="sidebar__logo">Broke<span class="logo-highlight">R</span></div>
+        <nav class="sidebar__nav">
+          <ul class="sidebar__navlist">
+  <li class="sidebar__navitem sidebar__navitem--active">
+    <span class="sidebar__icon">🏠</span>
+    <a href="dashboard.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Dashboard</a>
+  </li>
+  <li class="sidebar__navitem">
+    <span class="sidebar__icon">👤</span>
+    <a href="profile.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Profile</a>
+  </li>
+  <li class="sidebar__navitem">
+    <span class="sidebar__icon">🏢</span>
+    <a href="properties.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Properties</a>
+  </li>
+  <li class="sidebar__navitem">
+    <span class="sidebar__icon">📊</span>
+    <a href="leads.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Leads</a>
+  </li>
+  <li class="sidebar__navitem">
+    <span class="sidebar__icon">📅</span>
+    <a href="calendar.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Calendar</a>
+  </li>
+  <li class="sidebar__navitem">
+    <span class="sidebar__icon">💬</span>
+    <a href="messages.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Messages</a>
+    <span class="sidebar__badge">2</span>
+  </li>
+  <li class="sidebar__navitem">
+    <span class="sidebar__icon">📄</span>
+    <a href="documents.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Documents</a>
+  </li>
+  <li class="sidebar__navitem">
+    <span class="sidebar__icon">💰</span>
+    <a href="commission.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Commission</a>
+  </li>
+  <li class="sidebar__navitem">
+    <span class="sidebar__icon">📈</span>
+    <a href="analytics.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Analytics</a>
+  </li>
+</ul>
+        </nav>
+      </div>
+      <!-- Profile Card -->
+      <div class="sidebar__profile">
+        <img class="sidebar__avatar" src="https://randomuser.me/api/portraits/men/22.jpg" alt="Miguel Jacob"/>
+        <div class="sidebar__profile-details">
+          <span class="sidebar__profile-name">Miguel Jacob</span>
+          <span class="sidebar__profile-role">Licensed Agent</span>
+        </div>
+        <span class="sidebar__profile-settings" title="Settings">⚙️</span>
+      </div>
+    </aside>
+    <!-- MAIN DASHBOARD -->
+    <div class="main">
+      <div class="main__inner">
+        <!-- HEADER -->
+        <div class="main__header">
+          <div>
+            <div class="main__header-title">Dashboard</div>
+            <div class="main__header-desc">Welcome back, Miguel! Here's your real estate activity overview.</div>
+          </div>
+          <div class="main__header__actions">
+            <div class="main__header-search-wrap">
+              <input class="searchbar" type="text" placeholder="Search properties, clients..." />
+              <span class="main__header-search-icon">🔍</span>
+            </div>
+            <button class="main__header-bell-btn" aria-label="Notifications">
+              <span>🔔</span>
+              <span class="main__header-bell-dot"></span>
+            </button>
+          </div>
+        </div>
+        <!-- STAT CARDS -->
+        <div class="stats-row">
+          <div class="stat-card">
+            <div class="stat-icon success">💲</div>
+            <div class="stat-body">
+              <div class="stat-label">Total Commission</div>
+              <div class="stat-value">₱485,250</div>
+              <div class="stat-desc success">↑ 17.5% from last month</div>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon blue">🏠</div>
+            <div class="stat-body">
+              <div class="stat-label">Active Listings</div>
+              <div class="stat-value">28</div>
+              <div class="stat-link">5 new this week</div>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon orange">👥</div>
+            <div class="stat-body">
+              <div class="stat-label">Active Leads</div>
+              <div class="stat-value">42</div>
+              <div class="stat-desc orange">8 new leads</div>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon purple">✔️</div>
+            <div class="stat-body">
+              <div class="stat-label">Closed Deals</div>
+              <div class="stat-value">12</div>
+              <div class="stat-desc purple">This month</div>
+            </div>
+          </div>
+        </div>
+        <!-- CHART + ACTIONS -->
+        <div class="panel-row">
+          <div class="panel panel--wide">
+            <div style="display: flex;">
+              <div class="panel__title">Commission Trend</div>
+              <div class="panel__tabs">
+                <button class="panel__tabbtn panel__tabbtn--active">1M</button>
+                <button class="panel__tabbtn">1Y</button>
+                <button class="panel__tabbtn">All</button>
+              </div>
+            </div>
+            <div class="trendchart__wrapper">
+              <!-- Replace below with an actual chart (e.g. SVG or ChartJS); here is a placeholder as in screenshot -->
+              <img class="trendchart__img" src="https://assets-global.website-files.com/63d170669d0e888485e8b527/6524c6e609d2e18b42e286d8_dashboard-commission-trend.svg" alt="Commission Chart (placeholder)" />
+            </div>
+          </div>
+          <div class="panel panel--actions">
+            <div class="panel__title">Quick Actions</div>
+            <div class="quick-actions-list">
+              <button class="quick-action-btn quick-action-btn--add">+ Add Property</button>
+              <button class="quick-action-btn quick-action-btn--schedule">📅 Schedule Viewing</button>
+              <button class="quick-action-btn quick-action-btn--plain">💬 Send Message</button>
+              <button class="quick-action-btn quick-action-btn--plain">📊 Generate Report</button>
+            </div>
+          </div>
+        </div>
+        <!-- Recent Leads and Upcoming Viewings -->
+        <div class="leads-viewings-row">
+          <div class="leads-card">
+            <div class="leads-header">
+              <div class="leads-title">Recent Leads</div>
+              <a href="#" class="leads-viewall">View All</a>
+            </div>
+            <div class="leadlist">
+              <div class="lead">
+                <img class="lead__avatar" src="https://randomuser.me/api/portraits/women/29.jpg" alt="Maria Cruz" />
+                <div class="lead__details">
+                  <div class="lead__name">Maria Cruz</div>
+                  <div class="lead__desc">2BR Condo in BGC</div>
+                </div>
+                <span class="lead__badge lead__badge--hot">Hot</span>
+              </div>
+              <div class="lead">
+                <img class="lead__avatar" src="https://randomuser.me/api/portraits/men/31.jpg" alt="Carlos Reyes" />
+                <div class="lead__details">
+                  <div class="lead__name">Carlos Reyes</div>
+                  <div class="lead__desc">House &amp; Lot in Alabang</div>
+                </div>
+                <span class="lead__badge lead__badge--warm">Warm</span>
+              </div>
+              <div class="lead">
+                <img class="lead__avatar" src="https://randomuser.me/api/portraits/women/65.jpg" alt="Ana Mendoza" />
+                <div class="lead__details">
+                  <div class="lead__name">Ana Mendoza</div>
+                  <div class="lead__desc">Commercial Space QC</div>
+                </div>
+                <span class="lead__badge lead__badge--new">New</span>
+              </div>
+              <div class="lead">
+                <img class="lead__avatar" src="https://randomuser.me/api/portraits/men/36.jpg" alt="Jose Tan" />
+                <div class="lead__details">
+                  <div class="lead__name">Jose Tan</div>
+                  <div class="lead__desc">Townhouse in Marikina</div>
+                </div>
+                <span class="lead__badge lead__badge--warm">Warm</span>
+              </div>
+            </div>
+          </div>
+          <div class="viewings-card">
+            <div class="viewings-header">
+              <div class="viewings-title">Upcoming Viewings</div>
+              <a href="#" class="viewings-cal">Calendar</a>
+            </div>
+            <div class="viewings-list">
+              <div class="viewing">
+                <div class="viewing__date">15</div>
+                <div class="viewing__details">
+                  <div class="viewing__place">Luxury Condo Unit</div>
+                  <div class="viewing__address">McKinley Hill, Taguig</div>
+                  <div class="viewing__time">🕐 2:00 PM - 3:00 PM</div>
+                </div>
+                <span class="viewing__chevron">›</span>
+              </div>
+              <div class="viewing">
+                <div class="viewing__date">16</div>
+                <div class="viewing__details">
+                  <div class="viewing__place">Modern House &amp; Lot</div>
+                  <div class="viewing__address">BF Homes, Parañaque</div>
+                  <div class="viewing__time">🕐 10:00 AM - 11:00 AM</div>
+                </div>
+                <span class="viewing__chevron">›</span>
+              </div>
+              <div class="viewing">
+                <div class="viewing__date">18</div>
+                <div class="viewing__details">
+                  <div class="viewing__place">Commercial Office Space</div>
+                  <div class="viewing__address">Ortigas Center, Pasig</div>
+                  <div class="viewing__time">🕐 1:30 PM - 3:00 PM</div>
+                </div>
+                <span class="viewing__chevron">›</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Properties List -->
+        <div class="properties-card">
+          <div class="properties-header">
+            <div class="properties-title">Active Properties</div>
+            <button class="properties-addbtn">+ Add Property</button>
+          </div>
+          <div class="properties-list">
+            <div class="property-card">
+              <div class="property-card__img-wrap">
+                <img class="property-card__img" src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?fit=crop&w=600&q=80" alt="Luxury 2BR Condo"/>
+                <span class="property-card__badge property-card__badge--sale">For Sale</span>
+              </div>
+              <div class="property-card__body">
+                <div class="property-card__price">₱12.5M</div>
+                <div class="property-card__title">Luxury 2BR Condo</div>
+                <div class="property-card__desc">🛏 2 Beds &nbsp;|&nbsp; 🛁 2 Baths &nbsp;|&nbsp; 📐 85 sqm</div>
+                <div class="property-card__loc">BGC, Taguig</div>
+                <div class="property-card__footer">
+                  <span class="property-card__inquiries">12 Inquiries</span>
+                  <button class="property-card__details-link">View Details</button>
+                </div>
+              </div>
+            </div>
+            <div class="property-card">
+              <div class="property-card__img-wrap">
+                <img class="property-card__img" src="https://images.unsplash.com/photo-1507089947368-19c1da9775ae?fit=crop&w=600&q=80" alt="Modern House & Lot"/>
+                <span class="property-card__badge property-card__badge--rent">For Rent</span>
+              </div>
+              <div class="property-card__body">
+                <div class="property-card__price">₱85K/mo</div>
+                <div class="property-card__title">Modern House &amp; Lot</div>
+                <div class="property-card__desc">🛏 4 Beds &nbsp;|&nbsp; 🛁 3 Baths &nbsp;|&nbsp; 📐 250 sqm</div>
+                <div class="property-card__loc">Alabang, Muntinlupa</div>
+                <div class="property-card__footer">
+                  <span class="property-card__inquiries">8 Inquiries</span>
+                  <button class="property-card__details-link">View Details</button>
+                </div>
+              </div>
+            </div>
+            <div class="property-card">
+              <div class="property-card__img-wrap">
+                <img class="property-card__img" src="https://images.unsplash.com/photo-1464983953574-0892a716854b?fit=crop&w=600&q=80" alt="Office Space"/>
+                <span class="property-card__badge property-card__badge--com">Commercial</span>
+              </div>
+              <div class="property-card__body">
+                <div class="property-card__price">₱18.5M</div>
+                <div class="property-card__title">Office Space</div>
+                <div class="property-card__desc">🛏 - &nbsp;|&nbsp; 🛁 - &nbsp;|&nbsp; 📐 180 sqm</div>
+                <div class="property-card__loc">Ortigas, Pasig</div>
+                <div class="property-card__footer">
+                  <span class="property-card__inquiries">5 Inquiries</span>
+                  <button class="property-card__details-link">View Details</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Recent Activity -->
+        <div class="activity-card">
+          <div class="activity-header">
+            <div class="activity-title">Recent Activity</div>
+            <a href="#" class="activity-viewall">View All</a>
+          </div>
+          <div class="activity-list">
+            <div class="activity">
+              <span class="activity__icon activity__icon--success">✔️</span>
+              <div class="activity__body">
+                <div class="activity__title">Deal Closed: Luxury 2BR Condo</div>
+                <div class="activity__desc">Commission: ₱375,000 &bull; BGC, Taguig</div>
+              </div>
+              <span class="activity__time">2 hours ago</span>
+            </div>
+            <div class="activity">
+              <span class="activity__icon activity__icon--blue">📅</span>
+              <div class="activity__body">
+                <div class="activity__title">Viewing Scheduled</div>
+                <div class="activity__desc">Modern House &amp; Lot with Maria Cruz &bull; Nov 16, 10:00 AM</div>
+              </div>
+              <span class="activity__time">5 hours ago</span>
+            </div>
+            <div class="activity">
+              <span class="activity__icon activity__icon--orange">👥</span>
+              <div class="activity__body">
+                <div class="activity__title">New Lead Assigned</div>
+                <div class="activity__desc">Sarah Chen &bull; Looking for 2BR Condo</div>
+              </div>
+              <span class="activity__time">1 day ago</span>
+            </div>
+          </div>
+        </div>
+      </div> <!-- /main__inner -->
+    </div>
+  </div>
+</body>
+</html>

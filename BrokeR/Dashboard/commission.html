@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Commission | BrokeR Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css" />
+
+</head>
+<body>
+  <div class="dashboard__container">
+    <aside class="sidebar">
+      <div>
+        <div class="sidebar__logo">
+          Broke<span class="logo-highlight">R</span>
+        </div>
+        <nav class="sidebar__nav">
+          <ul class="sidebar__navlist">
+  <li class="sidebar__navitem">
+    <span class="sidebar__icon">🏠</span>
+    <a href="dashboard.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Dashboard</a>
+  </li>
+  <li class="sidebar__navitem">
+    <span class="sidebar__icon">👤</span>
+    <a href="profile.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Profile</a>
+  </li>
+  <li class="sidebar__navitem">
+    <span class="sidebar__icon">🏢</span>
+    <a href="properties.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Properties</a>
+  </li>
+  <li class="sidebar__navitem">
+    <span class="sidebar__icon">📊</span>
+    <a href="leads.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Leads</a>
+  </li>
+  <li class="sidebar__navitem">
+    <span class="sidebar__icon">📅</span>
+    <a href="calendar.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Calendar</a>
+  </li>
+  <li class="sidebar__navitem">
+    <span class="sidebar__icon">💬</span>
+    <a href="messages.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Messages</a>
+    <span class="sidebar__badge">2</span>
+  </li>
+  <li class="sidebar__navitem">
+    <span class="sidebar__icon">📄</span>
+    <a href="documents.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Documents</a>
+  </li>
+  <li class="sidebar__navitem sidebar__navitem--active">
+    <span class="sidebar__icon">💰</span>
+    <a href="commission.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Commission</a>
+  </li>
+  <li class="sidebar__navitem">
+    <span class="sidebar__icon">📊</span>
+    <a href="analytics.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Analytics</a>
+  </li>
+</ul>
+        </nav>
+      </div>
+      <div class="sidebar__profile">
+        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Miguel Jacob" class="sidebar__avatar">
+        <div class="sidebar__profile-details">
+          <div class="sidebar__profile-name">Miguel Jacob</div>
+          <div class="sidebar__profile-role">Licensed Agent</div>
+        </div>
+        <span class="sidebar__profile-settings" title="Settings">⚙️</span>
+      </div>
+    </aside>
+    <main class="main">
+      <div class="main__inner">
+        <div class="main__header">
+          <div>
+            <div class="main__header-title">Commission</div>
+            <div class="main__header-desc">Track your earnings and manage payouts</div>
+          </div>
+        </div>
+        <div class="stats-row">
+          <div class="stat-card">
+            <div class="stat-icon success">💰</div>
+            <div class="stat-body">
+              <div class="stat-label">Total Earnings</div>
+              <div class="stat-value">₱2,580,000</div>
+              <div class="stat-desc success">↑ 23% growth</div>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon orange">⏳</div>
+            <div class="stat-body">
+              <div class="stat-label">Pending Commission</div>
+              <div class="stat-value">₱485,250</div>
+              <div class="stat-desc orange">8 deals</div>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon blue">✅</div>
+            <div class="stat-body">
+              <div class="stat-label">Paid Out</div>
+              <div class="stat-value">₱2,094,750</div>
+              <div class="stat-desc blue">✔ All paid</div>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon purple">📅</div>
+            <div class="stat-body">
+              <div class="stat-label">This Month</div>
+              <div class="stat-value">₱385,000</div>
+              <div class="stat-desc purple">↑ 15% vs Oct</div>
+            </div>
+          </div>
+        </div>
+        <div class="panel">
+          <div class="panel__title">
+            Commission Earnings Over Time
+            <div class="panel__tabs">
+              <button class="panel__tabbtn panel__tabbtn--active" data-range="6M">6M</button>
+              <button class="panel__tabbtn" data-range="1Y">1Y</button>
+              <button class="panel__tabbtn" data-range="All">All</button>
+            </div>
+          </div>
+          <div class="panel__filters">
+            <select id="filter-time">
+              <option>All Time</option>
+              <option>This Month</option>
+              <option>Last Month</option>
+            </select>
+            <select id="filter-status">
+              <option>All Status</option>
+              <option>Paid</option>
+              <option>Pending</option>
+              <option>Overdue</option>
+            </select>
+            <select id="filter-type">
+              <option>Property Type</option>
+              <option>Sale</option>
+              <option>Lease</option>
+              <option>Rent</option>
+            </select>
+            <input type="text" id="search-transactions" placeholder="Search transactions...">
+          </div>
+          <div class="trendchart__wrapper">
+            <canvas id="trendchart" class="trendchart__canvas"></canvas>
+          </div>
+        </div>
+        <div class="transactions-card">
+          <div class="transactions-header">
+            <div class="transactions-title">Recent Transactions</div>
+            <a href="#" class="transactions-viewall">View All →</a>
+          </div>
+          <table class="transactions-table">
+            <thead>
+              <tr>
+                <th>Date</th>
+                <th>Property</th>
+                <th>Client</th>
+                <th>Type</th>
+                <th>Amount</th>
+                <th>Rate</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="transactions-tbody">
+              <!-- Transactions will be rendered by JS -->
+            </tbody>
+          </table>
+          <div class="pagination" id="pagination">
+            <!-- Pagination buttons rendered by JS -->
+          </div>
+          <div style="color: var(--secondary); font-size: 13px; margin-top: 6px;">
+            Showing <span id="showing-count">1-4</span> of 156 transactions
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script>
+    // Chart Data
+    const chartData = {
+      labels: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov'],
+      values: [120000, 150000, 200000, 250000, 300000, 350000, 380000, 410000, 430000, 420000, 350000]
+    };
+
+    // Simple Line Chart Rendering
+    function drawTrendChart(canvas, labels, values) {
+      const ctx = canvas.getContext('2d');
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      // Responsive
+      const w = canvas.width = canvas.offsetWidth;
+      const h = canvas.height = canvas.offsetHeight;
+      // Padding
+      const padL = 50, padR = 20, padT = 30, padB = 40;
+      // Axis
+      ctx.strokeStyle = "#ececec";
+      ctx.lineWidth = 1;
+      ctx.beginPath();
+      ctx.moveTo(padL, padT);
+      ctx.lineTo(padL, h - padB);
+      ctx.lineTo(w - padR, h - padB);
+      ctx.stroke();
+      // Y axis labels
+      const maxVal = Math.max(...values);
+      const minVal = Math.min(...values);
+      const steps = 5;
+      ctx.fillStyle = "#718096";
+      ctx.font = "13px Inter, Arial";
+      for (let i = 0; i <= steps; i++) {
+        const y = padT + ((h - padT - padB) * (1 - i / steps));
+        const val = Math.round(minVal + (maxVal - minVal) * i / steps);
+        ctx.fillText(val.toLocaleString(), 5, y + 4);
+        ctx.beginPath();
+        ctx.moveTo(padL - 4, y);
+        ctx.lineTo(w - padR, y);
+        ctx.strokeStyle = "#f2f3f8";
+        ctx.stroke();
+      }
+      // X axis labels
+      const n = labels.length;
+      for (let i = 0; i < n; i++) {
+        const x = padL + ((w - padL - padR) * i / (n - 1));
+        ctx.fillStyle = "#718096";
+        ctx.fillText(labels[i], x - 10, h - padB + 20);
+      }
+      // Line
+      ctx.beginPath();
+      for (let i = 0; i < n; i++) {
+        const x = padL + ((w - padL - padR) * i / (n - 1));
+        const y = padT + ((h - padT - padB) * (1 - (values[i] - minVal) / (maxVal - minVal)));
+        if (i === 0) ctx.moveTo(x, y);
+        else ctx.lineTo(x, y);
+      }
+      ctx.strokeStyle = "#ff6b47";
+      ctx.lineWidth = 2;
+      ctx.stroke();
+      // Points
+      for (let i = 0; i < n; i++) {
+        const x = padL + ((w - padL - padR) * i / (n - 1));
+        const y = padT + ((h - padT - padB) * (1 - (values[i] - minVal) / (maxVal - minVal)));
+        ctx.beginPath();
+        ctx.arc(x, y, 4, 0, 2 * Math.PI);
+        ctx.fillStyle = "#ff6b47";
+        ctx.fill();
+        ctx.strokeStyle = "#fff";
+        ctx.lineWidth = 1;
+        ctx.stroke();
+      }
+      // Fill under line
+      ctx.beginPath();
+      for (let i = 0; i < n; i++) {
+        const x = padL + ((w - padL - padR) * i / (n - 1));
+        const y = padT + ((h - padT - padB) * (1 - (values[i] - minVal) / (maxVal - minVal)));
+    
+        if (i === 0) ctx.moveTo(x, y);
+        else ctx.lineTo(x, y);
+      }
+      ctx.lineTo(w - padR, h - padB);
+      ctx.lineTo(padL, h - padB);
+      ctx.closePath();
+      ctx.fillStyle = "rgba(255,107,71,0.13)";
+      ctx.fill();
+    }
+
+    // Initial Chart Render
+    function renderChart() {
+      const canvas = document.getElementById('trendchart');
+      drawTrendChart(canvas, chartData.labels, chartData.values);
+    }
+    window.addEventListener('resize', renderChart);
+    window.addEventListener('DOMContentLoaded', renderChart);
+
+    // Transactions Data
+    const transactions = [
+      {
+        date: 'Nov 15, 2025',
+        property: 'Luxury 2BR Condo<br><span style="color:var(--secondary);font-size:12px;">BGC, Taguig</span>',
+        client: 'Maria Cruz',
+        type: 'sale',
+        amount: '₱12.5M<br><span style="color:#ff6b47;font-weight:700;">₱375,000</span>',
+        rate: '3%',
+        status: 'paid'
+      },
+      {
+        date: 'Nov 12, 2025',
+        property: 'Modern House & Lot<br><span style="color:var(--secondary);font-size:12px;">Alabang, Muntinlupa</span>',
+        client: 'Carlos R.',
+        type: 'lease',
+        amount: '₱85K/mo<br><span style="color:#10b981;font-weight:700;">₱85,000</span>',
+        rate: '1 month',
+        status: 'pending'
+      },
+      {
+        date: 'Nov 10, 2025',
+        property: 'Office Space<br><span style="color:var(--secondary);font-size:12px;">Ortigas, Pasig</span>',
+        client: 'Ana Mendoza',
+        type: 'sale',
+        amount: '₱18.5M<br><span style="color:#ff6b47;font-weight:700;">₱462,500</span>',
+        rate: '2.5%',
+        status: 'paid'
+      },
+      {
+        date: 'Nov 8, 2025',
+        property: 'Townhouse Unit<br><span style="color:var(--secondary);font-size:12px;">Quezon City</span>',
+        client: 'Jose Tan',
+        type: 'rent',
+        amount: '₱45K/mo<br><span style="color:#f59e0b;font-weight:700;">₱45,000</span>',
+        rate: '1 month',
+        status: 'overdue'
+      }
+    ];
+    const totalTransactions = 156;
+    const pageSize = 4;
+    let currentPage = 1;
+
+    function renderTransactions(page = 1) {
+      const tbody = document.getElementById('transactions-tbody');
+      tbody.innerHTML = '';
+      const start = (page - 1) * pageSize;
+      const end = Math.min(start + pageSize, transactions.length);
+      for (let i = start; i < end; i++) {
+        const t = transactions[i];
+        tbody.innerHTML += `
+          <tr>
+            <td>${t.date}</td>
+            <td>${t.property}</td>
+            <td>${t.client}</td>
+            <td><span class="type-badge ${t.type}">${t.type.toUpperCase()}</span></td>
+            <td>${t.amount}</td>
+            <td>${t.rate}</td>
+            <td>
+              <span class="status-badge ${t.status}">
+                ${t.status === 'paid' ? '✔ Paid' : t.status === 'pending' ? '⏳ Pending' : '⚠ Overdue'}
+              </span>
+            </td>
+          </tr>
+        `;
+      }
+      document.getElementById('showing-count').textContent = `${start + 1}-${end}`;
+      renderPagination(page);
+    }
+
+    function renderPagination(page) {
+      const pagination = document.getElementById('pagination');
+      pagination.innerHTML = '';
+      const totalPages = Math.ceil(transactions.length / pageSize);
+      for (let i = 1; i <= totalPages; i++) {
+        if (i === 1 || i === totalPages || Math.abs(i - page) <= 1) {
+          pagination.innerHTML += `<button class="pagination-btn${i === page ? ' active' : ''}" onclick="gotoPage(${i})">${i}</button>`;
+        } else if (i === page - 2 || i === page + 2) {
+          pagination.innerHTML += `<span style="color:var(--secondary);font-size:15px;">…</span>`;
+        }
+      }
+    }
+
+    window.gotoPage = function(page) {
+      currentPage = page;
+      renderTransactions(page);
+    };
+
+    window.addEventListener('DOMContentLoaded', () => {
+      renderTransactions(currentPage);
+    });
+
+    // Tabs for chart range
+    document.querySelectorAll('.panel__tabbtn').forEach(btn => {
+      btn.addEventListener('click', function() {
+        document.querySelectorAll('.panel__tabbtn').forEach(b => b.classList.remove('panel__tabbtn--active'));
+        this.classList.add('panel__tabbtn--active');
+        // For demo, chart data stays the same
+        renderChart();
+      });
+    });
+  </script>
+</body>
+</html>

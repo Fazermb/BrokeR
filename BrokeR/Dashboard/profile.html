@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Agent Profile</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet"/>
+</head>
+<body class="profile-bg">
+  <div class="profile-layout">
+    <!-- SIDEBAR - IDENTICAL TO DASHBOARD -->
+    <aside class="sidebar">
+      <div>
+        <div class="sidebar__logo">Broke<span class="logo-highlight">R</span></div>
+        <nav class="sidebar__nav">
+          <ul class="sidebar__navlist">
+  <li class="sidebar__navitem">
+    <span class="sidebar__icon">🏠</span>
+    <a href="dashboard.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Dashboard</a>
+  </li>
+  <li class="sidebar__navitem sidebar__navitem--active">
+    <span class="sidebar__icon">👤</span>
+    <a href="profile.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Profile</a>
+  </li>
+  <li class="sidebar__navitem">
+    <span class="sidebar__icon">🏢</span>
+    <a href="properties.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Properties</a>
+  </li>
+  <li class="sidebar__navitem">
+    <span class="sidebar__icon">📊</span>
+    <a href="leads.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Leads</a>
+  </li>
+  <li class="sidebar__navitem">
+    <span class="sidebar__icon">📅</span>
+    <a href="calendar.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Calendar</a>
+  </li>
+  <li class="sidebar__navitem">
+    <span class="sidebar__icon">💬</span>
+    <a href="messages.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Messages</a>
+    <span class="sidebar__badge">2</span>
+  </li>
+  <li class="sidebar__navitem">
+    <span class="sidebar__icon">📄</span>
+    <a href="documents.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Documents</a>
+  </li>
+  <li class="sidebar__navitem">
+    <span class="sidebar__icon">💰</span>
+    <a href="commission.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Commission</a>
+  </li>
+  <li class="sidebar__navitem">
+    <span class="sidebar__icon">📈</span>
+    <a href="analytics.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Analytics</a>
+  </li>
+</ul>
+        </nav>
+      </div>
+      <div class="sidebar__profile">
+        <img class="sidebar__avatar" src="https://randomuser.me/api/portraits/men/22.jpg" alt="Miguel Jacob" />
+        <div class="sidebar__profile-details">
+          <span class="sidebar__profile-name">Miguel Jacob</span>
+          <span class="sidebar__profile-role">Licensed Agent</span>
+        </div>
+        <span class="sidebar__profile-settings" title="Settings">⚙️</span>
+      </div>
+    </aside>
+
+
+
+    <!-- MAIN -->
+    <main class="profile-main">
+      <header class="profile-header">
+        <div>
+          <div class="profile-header__title">Agent Profile</div>
+          <div class="profile-header__subtitle">Manage your professional information and credentials</div>
+        </div>
+        <button class="profile-header__edit-btn">✏️ Edit Profile</button>
+      </header>
+      <div class="profile-flex-row profile-flex-row--top">
+        <!-- Profile Card -->
+        <section class="profile-card">
+          <div class="profile-card__avatar-wrap">
+            <img class="profile-card__avatar" src="https://randomuser.me/api/portraits/men/22.jpg" alt="Miguel Jacob" />
+          </div>
+          <div class="profile-card__name">Miguel Jacob</div>
+          <div class="profile-card__role">Licensed Real Estate Agent</div>
+          <div class="profile-card__stars">
+            <span class="profile-stars__orange">★★★★★</span>
+            <span class="profile-card__rating-num">4.8</span>
+            <span class="profile-card__review-count">(127 reviews)</span>
+          </div>
+          <div class="profile-card__section">
+            <div class="profile-card__section-header">📄 License Details</div>
+            <div class="profile-card__section-list">
+              <div><strong>PRC License:</strong> 12345678</div>
+              <div><strong>Valid Until:</strong> Dec 2025</div>
+              <div><strong>Member Since:</strong> Jan 2020</div>
+            </div>
+          </div>
+          <div class="profile-card__section">
+            <div class="profile-card__section-header">📞 Contact Information</div>
+            <div class="profile-card__section-list">
+              <div>miguel.jacob@broker.ph</div>
+              <div>+63 917 123 4567</div>
+              <div>Cebu City, Philippines</div>
+            </div>
+          </div>
+          <div class="profile-card__section">
+            <div class="profile-card__section-header">🎯 Specializations</div>
+            <div class="profile-card__badges">
+              <span class="profile-card__badge">Condo Investing</span>
+              <span class="profile-card__badge">Luxury Real Estate</span>
+            </div>
+          </div>
+          <div class="profile-card__section">
+            <div class="profile-card__section-header">About Me</div>
+            <div class="profile-card__aboutme">Licensed broker with 5+ years' experience in luxury and commercial real estate. Specializing in BGC and Makati properties. Fluent in English, Tagalog, and Mandarin. Certified property coach.</div>
+            <div class="profile-card__actions">
+              <button class="profile-card__action-btn profile-card__action-btn--orange">Edit Profile</button>
+              <button class="profile-card__action-btn">Share</button>
+            </div>
+          </div>
+        </section>
+        <!-- Performance Overview -->
+        <section class="profile-overview">
+          <div class="profile-overview__stats">
+            <div class="profile-stat-box">
+              <div class="profile-stat-box__value">₱2.5B</div>
+              <div class="profile-stat-box__label">Total Sales</div>
+              <div class="profile-stat-box__change profile-stat-box__change--up">↑ 45%</div>
+            </div>
+            <div class="profile-stat-box">
+              <div class="profile-stat-box__value">156</div>
+              <div class="profile-stat-box__label">Properties Sold</div>
+              <div class="profile-stat-box__change profile-stat-box__change--up">↑ 8%</div>
+            </div>
+            <div class="profile-stat-box">
+              <div class="profile-stat-box__value">28</div>
+              <div class="profile-stat-box__label">Client Satisfaction</div>
+              <div class="profile-stat-box__change profile-stat-box__change--up">↑ 12%</div>
+            </div>
+          </div>
+          <div class="profile-overview__satisfaction">
+            <span>Client Satisfaction</span>
+            <span class="profile-overview__satisfaction-avg">4.8/5.0</span>
+          </div>
+          <div class="profile-overview__progress-bar-bg">
+            <div class="profile-overview__progress-bar-fill"></div>
+          </div>
+          <div class="profile-overview__metrics">
+            <div class="profile-overview__metric">
+              <span class="profile-overview__metric-icon">⚡</span>Under 2 hours avg
+            </div>
+            <div class="profile-overview__metric">
+              <span class="profile-overview__metric-icon">💬</span>85% of clients commented
+            </div>
+          </div>
+        </section>
+      </div>
+      <section class="profile-sales-charts">
+        <div class="profile-sales-performance">
+          <div class="profile-sales-performance__header">
+            <span class="profile-sales-performance__title">Sales Performance</span>
+            <span class="profile-sales-performance__tabs">
+              <button class="profile-tab-btn">6M</button>
+              <button class="profile-tab-btn profile-tab-btn--active">1Y</button>
+              <button class="profile-tab-btn">All</button>
+            </span>
+          </div>
+          <img class="profile-sales-performance__chart" src="https://assets-global.website-files.com/63d170669d0e888485e8b527/6524c6e609d2e18b42e286d8_dashboard-commission-trend.svg" alt="Performance Chart" />
+        </div>
+      </section>
+      <div class="profile-flex-row">
+        <div class="profile-chart-half">
+          <div class="profile-chart-half__header">Property Types Sold</div>
+          <div class="profile-donut-chart">
+            <img src="https://i.imgur.com/5k7lvKU.png" width="220" height="220" alt="Donut chart" />
+            <div class="profile-donut-legend">
+              <div><span class="profile-donut-dot profile-donut-dot--orange"></span>Condos <span class="profile-donut-legend__value">38.5%</span></div>
+              <div><span class="profile-donut-dot profile-donut-dot--blue"></span>Houses <span class="profile-donut-legend__value">28.8%</span></div>
+              <div><span class="profile-donut-dot profile-donut-dot--green"></span>Lots <span class="profile-donut-legend__value">14.6%</span></div>
+              <div><span class="profile-donut-dot profile-donut-dot--purple"></span>Commercial <span class="profile-donut-legend__value">18.1%</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="profile-chart-half">
+          <div class="profile-chart-half__header">Transaction Categories</div>
+          <div class="profile-bar-chart">
+            <div class="profile-bar-row"><span class="profile-bar-title">Sales</span><span class="profile-bar-bar profile-bar-bar--orange" style="width:80%"></span><span class="profile-bar-value">80</span></div>
+            <div class="profile-bar-row"><span class="profile-bar-title">Leases</span><span class="profile-bar-bar profile-bar-bar--blue" style="width:45%"></span><span class="profile-bar-value">45</span></div>
+            <div class="profile-bar-row"><span class="profile-bar-title">Rentals</span><span class="profile-bar-bar profile-bar-bar--green" style="width:20%"></span><span class="profile-bar-value">20</span></div>
+            <div class="profile-bar-xaxis"><span>0</span><span>20</span><span>40</span><span>60</span><span>80</span></div>
+          </div>
+        </div>
+      </div>
+      <section class="profile-table-section">
+        <div class="profile-table-header">
+          <span class="profile-table-title">Recent Transactions</span>
+          <a href="#" class="profile-table-viewall">View All &gt;</a>
+        </div>
+        <table class="profile-table">
+          <thead>
+            <tr>
+              <th>Property</th>
+              <th>Client</th>
+              <th>Type</th>
+              <th>Amount</th>
+              <th>Date</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                Luxury 2BR Condo<div class="profile-table-subtitle">BGC, Taguig</div>
+              </td>
+              <td>John R.</td>
+              <td><span class="profile-badge profile-badge--blue">Sale</span></td>
+              <td>₱12.5M</td>
+              <td>2d ago</td>
+              <td><span class="profile-badge profile-badge--green">Closed</span></td>
+            </tr>
+            <tr>
+              <td>
+                Modern House<div class="profile-table-subtitle">Alabang</div>
+              </td>
+              <td>Sarah C.</td>
+              <td><span class="profile-badge profile-badge--green">Lease</span></td>
+              <td>₱85K/mo</td>
+              <td>5d ago</td>
+              <td><span class="profile-badge profile-badge--green">Closed</span></td>
+            </tr>
+            <tr>
+              <td>
+                Office Space<div class="profile-table-subtitle">Ortigas</div>
+              </td>
+              <td>Corp XYZ</td>
+              <td><span class="profile-badge profile-badge--blue">Sale</span></td>
+              <td>₱18.5M</td>
+              <td>1w ago</td>
+              <td><span class="profile-badge profile-badge--green">Closed</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+      <section class="profile-rating-section">
+        <div class="profile-rating-summary">
+          <div class="profile-rating-summary__number">4.8</div>
+          <div class="profile-rating-summary__stars">★★★★★</div>
+          <div class="profile-rating-summary__reviews">327 reviews</div>
+        </div>
+        <div class="profile-rating-dist">
+          <div class="profile-rating-dist__row"><span class="profile-rating-dist__label">5 stars</span><span class="profile-rating-dist__bar-bg"><span class="profile-rating-dist__bar profile-rating-dist__bar--orange" style="width:85%"></span></span><span class="profile-rating-dist__value">85%</span></div>
+          <div class="profile-rating-dist__row"><span class="profile-rating-dist__label">4 stars</span><span class="profile-rating-dist__bar-bg"><span class="profile-rating-dist__bar profile-rating-dist__bar--orange" style="width:10%"></span></span><span class="profile-rating-dist__value">10%</span></div>
+          <div class="profile-rating-dist__row"><span class="profile-rating-dist__label">3 stars</span><span class="profile-rating-dist__bar-bg"><span class="profile-rating-dist__bar profile-rating-dist__bar--orange" style="width:3%"></span></span><span class="profile-rating-dist__value">3%</span></div>
+          <div class="profile-rating-dist__row"><span class="profile-rating-dist__label">2 stars</span><span class="profile-rating-dist__bar-bg"><span class="profile-rating-dist__bar profile-rating-dist__bar--orange" style="width:1%"></span></span><span class="profile-rating-dist__value">1%</span></div>
+          <div class="profile-rating-dist__row"><span class="profile-rating-dist__label">1 star</span><span class="profile-rating-dist__bar-bg"><span class="profile-rating-dist__bar profile-rating-dist__bar--orange" style="width:1%"></span></span><span class="profile-rating-dist__value">1%</span></div>
+        </div>
+      </section>
+      <section class="profile-review-list">
+        <div class="profile-review-card">
+          <div class="profile-review-card__stars">★★★★★</div>
+          <div class="profile-review-card__header">
+            <span class="profile-review-card__name">Maria Santos</span>
+            <span class="profile-review-card__date">3 days ago</span>
+          </div>
+          <div class="profile-review-card__text">Miguel was exceptional! Very professional and helped us find our dream condo. Highly recommend!</div>
+          <div class="profile-review-card__helpful">👍 Helpful (12)</div>
+        </div>
+        <div class="profile-review-card">
+          <div class="profile-review-card__stars">★★★★★</div>
+          <div class="profile-review-card__header">
+            <span class="profile-review-card__name">Carlos Rodriguez</span>
+            <span class="profile-review-card__date">1 week ago</span>
+          </div>
+          <div class="profile-review-card__text">Great service and very knowledgeable about the market. Made the whole process smooth and easy!</div>
+          <div class="profile-review-card__helpful">👍 Helpful (18)</div>
+        </div>
+        <div class="profile-review-list__more">
+          <button class="profile-card__action-btn">Load More Reviews</button>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+
+<!-- Add this at the end of your <body> in profile.html -->
+<div class="profile-edit-overlay" tabindex="-1">
+  <div class="profile-edit-modal" role="dialog" aria-modal="true">
+    <div class="profile-edit-header">
+      <div class="profile-edit-avatar-section">
+        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Avatar" class="profile-edit-avatar" />
+        <div class="profile-edit-name">Miguel Jacob Artillero</div>
+        <a href="#" class="profile-edit-security-link">Security Settings</a>
+      </div>
+      <button class="profile-edit-close-btn" aria-label="Close">&times;</button>
+    </div>
+    <form class="profile-edit-form" autocomplete="off" novalidate>
+      <!-- Contact Information -->
+      <div class="profile-edit-section">
+        <div class="profile-edit-field">
+          <label class="profile-edit-label" for="profile-edit-email">
+            Email Address <span class="profile-edit-required">*</span>
+          </label>
+          <div class="profile-edit-input-wrapper">
+            <span class="profile-edit-input-icon" aria-hidden="true">✉️</span>
+            <input
+              type="email"
+              id="profile-edit-email"
+              name="email"
+              class="profile-edit-input profile-edit-input--with-icon"
+              placeholder="juan.delacruz@email.com"
+              required
+              autocomplete="off"
+            />
+          </div>
+          <div class="profile-edit-help-text profile-edit-help-text--error"></div>
+        </div>
+        <div class="profile-edit-field">
+          <label class="profile-edit-label" for="profile-edit-phone">
+            Phone Number <span class="profile-edit-required">*</span>
+          </label>
+          <div class="profile-edit-phone-group">
+            <div class="profile-edit-input-wrapper profile-edit-country-code">
+              <span class="profile-edit-input-icon" aria-hidden="true">📞</span>
+              <select id="profile-edit-country" class="profile-edit-input profile-edit-select profile-edit-input--with-icon" required>
+                <option value="+63">+63</option>
+                <option value="+1">+1</option>
+                <option value="+44">+44</option>
+                <option value="+61">+61</option>
+              </select>
+            </div>
+            <div class="profile-edit-input-wrapper profile-edit-phone-input">
+              <input
+                type="tel"
+                id="profile-edit-phone"
+                name="phone"
+                class="profile-edit-input"
+                placeholder="917 123 4567"
+                required
+                autocomplete="off"
+              />
+            </div>
+          </div>
+          <div class="profile-edit-help-text profile-edit-help-text--error"></div>
+        </div>
+      </div>
+      <!-- Professional Information -->
+      <div class="profile-edit-section">
+        <div class="profile-edit-section-heading">Professional Information</div>
+        <div class="profile-edit-field">
+          <label class="profile-edit-label" for="profile-edit-prc">
+            PRC License Number <span class="profile-edit-required">*</span>
+          </label>
+          <div class="profile-edit-input-wrapper">
+            <span class="profile-edit-input-icon" aria-hidden="true">🔒</span>
+            <input
+              type="text"
+              id="profile-edit-prc"
+              name="prc"
+              class="profile-edit-input profile-edit-input--with-icon"
+              placeholder="12345678"
+              required
+              autocomplete="off"
+              maxlength="8"
+              pattern="^\d{8}$"
+            />
+          </div>
+          <div class="profile-edit-help-text">Your Professional Regulation Commission license number</div>
+          <div class="profile-edit-help-text profile-edit-help-text--error"></div>
+        </div>
+        <div class="profile-edit-field">
+          <label class="profile-edit-label" for="profile-edit-company">
+            Brokerage/Company
+          </label>
+          <div class="profile-edit-input-wrapper">
+            <span class="profile-edit-input-icon" aria-hidden="true">🏢</span>
+            <input
+              type="text"
+              id="profile-edit-company"
+              name="company"
+              class="profile-edit-input profile-edit-input--with-icon"
+              placeholder="ABC Realty Inc."
+              autocomplete="off"
+            />
+          </div>
+        </div>
+        <div class="profile-edit-field">
+          <label class="profile-edit-label" for="profile-edit-specialization">
+            Primary Specialization <span class="profile-edit-required">*</span>
+          </label>
+          <div class="profile-edit-input-wrapper profile-edit-select-wrapper">
+            <span class="profile-edit-input-icon" aria-hidden="true">🎯</span>
+            <select
+              id="profile-edit-specialization"
+              name="specialization"
+              class="profile-edit-input profile-edit-select profile-edit-input--with-icon"
+              required
+            >
+              <option value="" disabled selected>Select specialization</option>
+              <option value="Residential">Residential</option>
+              <option value="Commercial">Commercial</option>
+              <option value="Luxury Properties">Luxury Properties</option>
+              <option value="Condominiums">Condominiums</option>
+              <option value="Industrial">Industrial</option>
+              <option value="Land">Land</option>
+            </select>
+            <span class="profile-edit-select-arrow" aria-hidden="true">▼</span>
+          </div>
+          <div class="profile-edit-help-text profile-edit-help-text--error"></div>
+        </div>
+        <div class="profile-edit-field">
+          <label class="profile-edit-label" for="profile-edit-location">
+            Primary Location <span class="profile-edit-required">*</span>
+          </label>
+          <div class="profile-edit-input-wrapper profile-edit-select-wrapper">
+            <span class="profile-edit-input-icon" aria-hidden="true">📍</span>
+            <select
+              id="profile-edit-location"
+              name="location"
+              class="profile-edit-input profile-edit-select profile-edit-input--with-icon"
+              required
+            >
+              <option value="" disabled selected>Select location</option>
+              <option value="Cebu City">Cebu City</option>
+              <option value="Manila">Manila</option>
+              <option value="BGC">BGC</option>
+              <option value="Makati">Makati</option>
+              <option value="Davao">Davao</option>
+              <option value="Quezon City">Quezon City</option>
+            </select>
+            <span class="profile-edit-select-arrow" aria-hidden="true">▼</span>
+          </div>
+          <div class="profile-edit-help-text profile-edit-help-text--error"></div>
+        </div>
+      </div>
+      <div class="profile-edit-footer">
+        <button type="button" class="profile-edit-btn profile-edit-btn--exit">Exit</button>
+        <button type="submit" class="profile-edit-btn profile-edit-btn--save">Save Changes</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- Toast Notification (Optional) -->
+<div class="profile-edit-toast" style="display:none"></div>
+
+
+
+
+<!-- Add this at the end of your <body> in profile.html, after the profile-edit-overlay -->
+<div class="profile-edit-security-overlay" tabindex="-1">
+  <div class="profile-edit-security-modal" role="dialog" aria-modal="true">
+    <div class="profile-edit-security-header">
+      <div class="profile-edit-security-avatar-section">
+        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Avatar" class="profile-edit-security-avatar" />
+        <div class="profile-edit-security-name">Miguel Jacob Artillero</div>
+        <div class="profile-edit-security-title">Security Settings</div>
+      </div>
+      <button class="profile-edit-security-close-btn" aria-label="Close">&times;</button>
+    </div>
+    <form class="profile-edit-security-form" autocomplete="off" novalidate>
+      <div class="profile-edit-security-section-heading">Account Security</div>
+      <div class="profile-edit-security-field">
+        <label class="profile-edit-security-label" for="profile-edit-security-password">
+          Password <span class="profile-edit-security-required">*</span>
+        </label>
+        <div class="profile-edit-security-input-wrapper">
+          <span class="profile-edit-security-input-icon" aria-hidden="true">🔒</span>
+          <input
+            type="password"
+            id="profile-edit-security-password"
+            name="password"
+            class="profile-edit-security-input profile-edit-security-input--with-icon"
+            placeholder="Enter new password"
+            required
+            autocomplete="new-password"
+          />
+          <button type="button" class="profile-edit-security-eye-btn" tabindex="-1" aria-label="Show Password">👁️</button>
+        </div>
+        <div class="profile-edit-security-strength-row">
+          <div class="profile-edit-security-strength-bar"></div>
+          <span class="profile-edit-security-strength-label">Weak</span>
+        </div>
+        <ul class="profile-edit-security-password-rules">
+          <li class="profile-edit-security-rule">At least 8 characters</li>
+          <li class="profile-edit-security-rule">Contains uppercase letter</li>
+          <li class="profile-edit-security-rule">Contains number</li>
+          <li class="profile-edit-security-rule">Contains special character</li>
+        </ul>
+        <div class="profile-edit-security-help-text profile-edit-security-help-text--error"></div>
+      </div>
+      <div class="profile-edit-security-field">
+        <label class="profile-edit-security-label" for="profile-edit-security-confirm">
+          Confirm Password <span class="profile-edit-security-required">*</span>
+        </label>
+        <div class="profile-edit-security-input-wrapper">
+          <span class="profile-edit-security-input-icon" aria-hidden="true">🔒</span>
+          <input
+            type="password"
+            id="profile-edit-security-confirm"
+            name="confirm"
+            class="profile-edit-security-input profile-edit-security-input--with-icon"
+            placeholder="Confirm new password"
+            required
+            autocomplete="new-password"
+          />
+        </div>
+        <div class="profile-edit-security-help-text profile-edit-security-help-text--error"></div>
+      </div>
+      <div class="profile-edit-security-footer">
+        <button type="button" class="profile-edit-security-btn profile-edit-security-btn--back">Back</button>
+        <button type="submit" class="profile-edit-security-btn profile-edit-security-btn--confirm">Confirm</button>
+      </div>
+    </form>
+  </div>
+</div>
+<!-- Toast for security modal (optional, reuse main toast) -->
+
+
+
+
+<!-- JavaScript: Add inside <script> tag at end of body -->
+<script>
+// Modal state
+const overlay = document.querySelector('.profile-edit-overlay');
+const modal = document.querySelector('.profile-edit-modal');
+const closeBtn = document.querySelector('.profile-edit-close-btn');
+const exitBtn = document.querySelector('.profile-edit-btn--exit');
+const form = document.querySelector('.profile-edit-form');
+const toast = document.querySelector('.profile-edit-toast');
+const securityLink = document.querySelector('.profile-edit-security-link');
+
+// Show modal function
+function openProfileEditModal() {
+  overlay.classList.add('profile-edit-overlay--active');
+  overlay.style.display = 'flex';
+  setTimeout(() => overlay.focus(), 10);
+  // Focus first input
+  const firstInput = form.querySelector('input, select');
+  if (firstInput) firstInput.focus();
+}
+// Hide modal function
+function closeProfileEditModal() {
+  overlay.classList.remove('profile-edit-overlay--active');
+  setTimeout(() => { overlay.style.display = 'none'; }, 200);
+  form.reset();
+  clearErrors();
+}
+// Show toast
+function showToast(msg, type='success') {
+  toast.textContent = msg;
+  toast.className = 'profile-edit-toast' + (type === 'error' ? ' profile-edit-toast--error' : '');
+  toast.style.display = 'block';
+  toast.style.opacity = '1';
+  setTimeout(() => {
+    toast.style.opacity = '0';
+    setTimeout(() => { toast.style.display = 'none'; }, 400);
+  }, 3000);
+}
+// Clear error messages
+function clearErrors() {
+  form.querySelectorAll('.profile-edit-help-text--error').forEach(e => {
+    e.style.display = 'none';
+  });
+  form.querySelectorAll('.profile-edit-input, .profile-edit-select').forEach(e => {
+    e.classList.remove('profile-edit-input--error', 'profile-edit-input--success');
+  });
+}
+// Validation
+function validateField(field) {
+  let valid = true;
+  let errorMsg = '';
+  if (field.hasAttribute('required') && !field.value.trim()) {
+    valid = false;
+    errorMsg = 'This field is required';
+  }
+  if (field.type === 'email' && field.value) {
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!emailRegex.test(field.value)) {
+      valid = false;
+      errorMsg = 'Please enter a valid email';
+    }
+  }
+  if (field.name === 'phone' && field.value) {
+    const phoneRegex = /^\d{3} \d{3} \d{4}$/;
+    if (!phoneRegex.test(field.value)) {
+      valid = false;
+      errorMsg = 'Please enter a valid phone number';
+    }
+  }
+  if (field.name === 'prc' && field.value) {
+    if (!/^\d{8}$/.test(field.value)) {
+      valid = false;
+      errorMsg = 'PRC License must be 8 digits';
+    }
+  }
+  // Show error
+  const helpText = field.closest('.profile-edit-field').querySelector('.profile-edit-help-text--error');
+  if (helpText) {
+    if (!valid) {
+      helpText.textContent = errorMsg;
+      helpText.style.display = 'block';
+      field.classList.add('profile-edit-input--error');
+      field.classList.remove('profile-edit-input--success');
+    } else {
+      helpText.style.display = 'none';
+      field.classList.remove('profile-edit-input--error');
+      field.classList.add('profile-edit-input--success');
+    }
+  }
+  return valid;
+}
+// Validate all fields
+function validateForm() {
+  let valid = true;
+  form.querySelectorAll('input, select').forEach(field => {
+    if (!validateField(field)) valid = false;
+  });
+  return valid;
+}
+// Real-time validation
+form.querySelectorAll('input, select').forEach(field => {
+  field.addEventListener('input', () => validateField(field));
+  field.addEventListener('blur', () => validateField(field));
+});
+// Submit handler
+form.addEventListener('submit', function(e) {
+  e.preventDefault();
+  clearErrors();
+  if (validateForm()) {
+    // Simulate save (localStorage or API)
+    showToast('Profile updated successfully!', 'success');
+    closeProfileEditModal();
+    // Optionally update profile page data here
+  } else {
+    showToast('Please fix errors before saving.', 'error');
+  }
+});
+// Exit/close handlers
+closeBtn.addEventListener('click', closeProfileEditModal);
+exitBtn.addEventListener('click', closeProfileEditModal);
+// Overlay click closes modal
+overlay.addEventListener('mousedown', function(e) {
+  if (e.target === overlay) closeProfileEditModal();
+});
+// Escape key closes modal
+document.addEventListener('keydown', function(e) {
+  if (overlay.classList.contains('profile-edit-overlay--active') && e.key === 'Escape') {
+    closeProfileEditModal();
+  }
+});
+// Security link handler
+securityLink.addEventListener('click', function(e) {
+  e.preventDefault();
+  showToast('Navigating to Security Settings...', 'success');
+  // window.location.href = '/security.html'; // Or show security section
+});
+
+// Remove this demo line so modal does NOT open automatically
+// setTimeout(openProfileEditModal, 500);
+
+// Make modal open when "Edit Profile" button is clicked
+document.querySelector('.profile-header__edit-btn').addEventListener('click', openProfileEditModal);
+
+// Also allow the orange "Edit Profile" button in the card to open modal
+const cardEditBtn = document.querySelector('.profile-card__action-btn--orange');
+if (cardEditBtn) {
+  cardEditBtn.addEventListener('click', openProfileEditModal);
+}
+</script>
+
+
+<!-- Add this JS after your main modal JS -->
+<script>
+// Security modal state
+const securityOverlay = document.querySelector('.profile-edit-security-overlay');
+const securityModal = document.querySelector('.profile-edit-security-modal');
+const securityCloseBtn = document.querySelector('.profile-edit-security-close-btn');
+const securityBackBtn = document.querySelector('.profile-edit-security-btn--back');
+const securityForm = document.querySelector('.profile-edit-security-form');
+const securityPassword = document.getElementById('profile-edit-security-password');
+const securityConfirm = document.getElementById('profile-edit-security-confirm');
+const securityStrengthBar = document.querySelector('.profile-edit-security-strength-bar');
+const securityStrengthLabel = document.querySelector('.profile-edit-security-strength-label');
+const securityRules = document.querySelectorAll('.profile-edit-security-rule');
+const securityEyeBtn = document.querySelector('.profile-edit-security-eye-btn');
+const securityHelpTexts = document.querySelectorAll('.profile-edit-security-help-text--error');
+
+// Open security modal
+document.querySelector('.profile-edit-security-link').addEventListener('click', function(e) {
+  e.preventDefault();
+  document.querySelector('.profile-edit-overlay').style.display = 'none';
+  securityOverlay.classList.add('profile-edit-security-overlay--active');
+  securityOverlay.style.display = 'flex';
+  setTimeout(() => securityOverlay.focus(), 10);
+  if (securityPassword) securityPassword.focus();
+});
+
+// Close security modal
+function closeSecurityModal() {
+  securityOverlay.classList.remove('profile-edit-security-overlay--active');
+  setTimeout(() => { securityOverlay.style.display = 'none'; }, 200);
+  securityForm.reset();
+  clearSecurityErrors();
+  document.querySelector('.profile-edit-overlay').style.display = 'flex';
+}
+securityCloseBtn.addEventListener('click', closeSecurityModal);
+securityBackBtn.addEventListener('click', closeSecurityModal);
+securityOverlay.addEventListener('mousedown', function(e) {
+  if (e.target === securityOverlay) closeSecurityModal();
+});
+document.addEventListener('keydown', function(e) {
+  if (securityOverlay.classList.contains('profile-edit-security-overlay--active') && e.key === 'Escape') {
+    closeSecurityModal();
+  }
+});
+
+// Password show/hide
+securityEyeBtn.addEventListener('click', function() {
+  if (securityPassword.type === 'password') {
+    securityPassword.type = 'text';
+    securityEyeBtn.textContent = '🙈';
+  } else {
+    securityPassword.type = 'password';
+    securityEyeBtn.textContent = '👁️';
+  }
+});
+
+// Password strength and rules
+function checkPasswordStrength(pw) {
+  let strength = 0;
+  if (pw.length >= 8) strength++;
+  if (/[A-Z]/.test(pw)) strength++;
+  if (/\d/.test(pw)) strength++;
+  if (/[^A-Za-z0-9]/.test(pw)) strength++;
+  return strength;
+}
+function updateStrengthUI() {
+  const pw = securityPassword.value;
+  const strength = checkPasswordStrength(pw);
+  securityStrengthBar.setAttribute('data-strength', strength);
+  let label = 'Weak';
+  if (strength === 2) label = 'Fair';
+  if (strength === 3) label = 'Good';
+  if (strength === 4) label = 'Strong';
+  securityStrengthLabel.textContent = label;
+  // Rules
+  securityRules[0].classList.toggle('profile-edit-security-rule--valid', pw.length >= 8);
+  securityRules[1].classList.toggle('profile-edit-security-rule--valid', /[A-Z]/.test(pw));
+  securityRules[2].classList.toggle('profile-edit-security-rule--valid', /\d/.test(pw));
+  securityRules[3].classList.toggle('profile-edit-security-rule--valid', /[^A-Za-z0-9]/.test(pw));
+}
+securityPassword.addEventListener('input', updateStrengthUI);
+
+// Validation
+function clearSecurityErrors() {
+  securityHelpTexts.forEach(e => { e.style.display = 'none'; });
+  [securityPassword, securityConfirm].forEach(e => {
+    e.classList.remove('profile-edit-security-input--error', 'profile-edit-security-input--success');
+  });
+}
+function validateSecurityField(field) {
+  let valid = true;
+  let errorMsg = '';
+  if (field.hasAttribute('required') && !field.value.trim()) {
+    valid = false;
+    errorMsg = 'This field is required';
+  }
+  if (field === securityPassword && field.value) {
+    if (checkPasswordStrength(field.value) < 4) {
+      valid = false;
+      errorMsg = 'Password is not strong enough';
+    }
+  }
+  if (field === securityConfirm && field.value) {
+    if (field.value !== securityPassword.value) {
+      valid = false;
+      errorMsg = 'Passwords do not match';
+    }
+  }
+  const helpText = field.closest('.profile-edit-security-field').querySelector('.profile-edit-security-help-text--error');
+  if (helpText) {
+    if (!valid) {
+      helpText.textContent = errorMsg;
+      helpText.style.display = 'block';
+      field.classList.add('profile-edit-security-input--error');
+      field.classList.remove('profile-edit-security-input--success');
+    } else {
+      helpText.style.display = 'none';
+      field.classList.remove('profile-edit-security-input--error');
+      field.classList.add('profile-edit-security-input--success');
+    }
+  }
+  return valid;
+}
+function validateSecurityForm() {
+  let valid = true;
+  [securityPassword, securityConfirm].forEach(field => {
+    if (!validateSecurityField(field)) valid = false;
+  });
+  return valid;
+}
+[securityPassword, securityConfirm].forEach(field => {
+  field.addEventListener('input', () => validateSecurityField(field));
+  field.addEventListener('blur', () => validateSecurityField(field));
+});
+securityForm.addEventListener('submit', function(e) {
+  e.preventDefault();
+  clearSecurityErrors();
+  if (validateSecurityForm()) {
+    // Simulate save
+    showToast('Password updated successfully!', 'success');
+    closeSecurityModal();
+  } else {
+    showToast('Please fix errors before confirming.', 'error');
+  }
+});
+</script>
+
+</html>

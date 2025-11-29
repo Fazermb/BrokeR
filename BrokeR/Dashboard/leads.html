@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Leads | BrokeR</title>
+  <meta name="viewport" content="width=1280, initial-scale=1.0" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet"/>
+   <link rel="stylesheet" href="style.css" />
+  
+</head>
+<body>
+  <div class="leads__layout">
+    <!-- SIDEBAR -->
+    <aside class="leads__sidebar">
+      <div>
+        <div class="leads__sidebar-logo">Broke<span class="leads__sidebar-logo-highlight">R</span></div>
+        <nav>
+          <ul class="leads__sidebar-navlist">
+  <li class="leads__sidebar-navitem">
+    <span class="leads__sidebar-icon">🏠</span>
+    <a href="dashboard.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Dashboard</a>
+  </li>
+  <li class="leads__sidebar-navitem">
+    <span class="leads__sidebar-icon">👤</span>
+    <a href="profile.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Profile</a>
+  </li>
+  <li class="leads__sidebar-navitem">
+    <span class="leads__sidebar-icon">🏢</span>
+    <a href="properties.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Properties</a>
+  </li>
+  <li class="leads__sidebar-navitem leads__sidebar-navitem--active">
+    <span class="leads__sidebar-icon">📊</span>
+    <a href="leads.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Leads</a>
+  </li>
+  <li class="leads__sidebar-navitem">
+    <span class="leads__sidebar-icon">📅</span>
+    <a href="calendar.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Calendar</a>
+  </li>
+  <li class="leads__sidebar-navitem">
+    <span class="leads__sidebar-icon">💬</span>
+    <a href="messages.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Messages</a>
+    <span class="leads__sidebar-badge">2</span>
+  </li>
+  <li class="leads__sidebar-navitem">
+    <span class="leads__sidebar-icon">📄</span>
+    <a href="documents.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Documents</a>
+  </li>
+  <li class="leads__sidebar-navitem">
+    <span class="leads__sidebar-icon">💰</span>
+    <a href="commission.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Commission</a>
+  </li>
+  <li class="leads__sidebar-navitem">
+    <span class="leads__sidebar-icon">📈</span>
+    <a href="analytics.html" style="color:inherit;text-decoration:none;display:flex;align-items:center;width:100%;">Analytics</a>
+  </li>
+</ul>
+        </nav>
+      </div>
+      <div class="leads__sidebar-profile">
+        <img class="leads__sidebar-avatar" src="https://randomuser.me/api/portraits/men/22.jpg" alt="Miguel Jacob"/>
+        <div class="leads__sidebar-profile-details">
+          <span class="leads__sidebar-profile-name">Miguel Jacob</span>
+          <span class="leads__sidebar-profile-role">Licensed Agent</span>
+        </div>
+        <span class="leads__sidebar-profile-settings" title="Settings">⚙️</span>
+      </div>
+    </aside>
+    <!-- MAIN CONTENT -->
+    <main class="leads__main">
+      <div class="leads__main-inner">
+        <!-- Alert -->
+        <div class="leads__alert">
+          <span>⚠️ You have 3 overdue follow-ups</span>
+          <span>
+            <button class="leads__alert-btn" onclick="alert('Viewing overdue follow-ups!')">View</button>
+            <button class="leads__alert-btn" onclick="this.parentElement.parentElement.style.display='none'">Dismiss</button>
+          </span>
+        </div>
+        <!-- Header -->
+        <div class="leads__header">
+          <div>
+            <div class="leads__header-title">Leads</div>
+            <div class="leads__header-subtitle">Manage your client leads and opportunities</div>
+          </div>
+          <div class="leads__header-actions">
+            <button class="leads__header-add-btn" onclick="addLead()">＋ Add Lead</button>
+          </div>
+        </div>
+        <!-- Stats -->
+        <div class="leads__stats-row">
+          <div class="leads__stat-card">
+            <div class="leads__stat-label">Total Leads</div>
+            <div class="leads__stat-value" id="leadsTotal">47</div>
+            <div class="leads__stat-desc">+6 new this week</div>
+          </div>
+          <div class="leads__stat-card">
+            <div class="leads__stat-label">Response Rate</div>
+            <div class="leads__stat-value">89%</div>
+            <div class="leads__stat-desc">⚡ Fast response</div>
+          </div>
+          <div class="leads__stat-card">
+            <div class="leads__stat-label">Avg Response Time</div>
+            <div class="leads__stat-value">Under 2 hours</div>
+            <div class="leads__stat-desc">⏱️</div>
+          </div>
+          <div class="leads__stat-card">
+            <div class="leads__stat-label">Conversion Rate</div>
+            <div class="leads__stat-value">23%</div>
+            <div class="leads__stat-desc">+3% from last month</div>
+          </div>
+        </div>
+        <!-- Search Bar -->
+        <div class="leads__searchbar-wrap">
+          <span class="leads__searchbar-icon">🔍</span>
+          <input class="leads__searchbar" type="text" id="leadsSearchInput" placeholder="Search leads by name, phone, email, property interest..." oninput="filterLeads()" />
+        </div>
+        <!-- Filter Bar -->
+        <div class="leads__filterbar">
+          <button class="leads__filterbar-dropdown">Status <span class="leads__filterbar-dropdown-arrow">▼</span></button>
+          <button class="leads__filterbar-dropdown">Source <span class="leads__filterbar-dropdown-arrow">▼</span></button>
+          <button class="leads__filterbar-dropdown">Property Type <span class="leads__filterbar-dropdown-arrow">▼</span></button>
+          <button class="leads__filterbar-dropdown">Date Added <span class="leads__filterbar-dropdown-arrow">▼</span></button>
+          <button class="leads__filterbar-dropdown">More Filters <span class="leads__filterbar-dropdown-arrow">▼</span></button>
+        </div>
+        <!-- Tabs -->
+        <div class="leads__tabs">
+          <div class="leads__tabs-tab leads__tabs-tab--active" onclick="showTab('all')">All <span class="leads__tabs-count">47</span></div>
+          <div class="leads__tabs-tab" onclick="showTab('new')">New <span class="leads__tabs-count">12</span></div>
+          <div class="leads__tabs-tab" onclick="showTab('contacted')">Contacted <span class="leads__tabs-count">18</span></div>
+          <div class="leads__tabs-tab" onclick="showTab('qualified')">Qualified <span class="leads__tabs-count">8</span></div>
+          <div class="leads__tabs-tab" onclick="showTab('viewing')">Viewing <span class="leads__tabs-count">6</span></div>
+          <div class="leads__tabs-tab" onclick="showTab('lost')">Lost <span class="leads__tabs-count">3</span></div>
+        </div>
+        <!-- Leads List -->
+        <div class="leads__list" id="leadsList">
+          <!-- Example Lead Card 1 -->
+          <div class="leads__card" data-status="hot" data-name="Maria Cruz" data-email="maria.cruz@email.com" data-property="3BR Condo in BGC">
+            <img class="leads__card-avatar" src="https://randomuser.me/api/portraits/women/29.jpg" alt="Maria Cruz" />
+            <div class="leads__card-body">
+              <div class="leads__card-header">
+                <span class="leads__card-name">Maria Cruz</span>
+                <span class="leads__card-contact">+63 917 123 4567 · maria.cruz@email.com</span>
+              </div>
+              <div class="leads__card-actions">
+                <button class="leads__card-action-btn">SMS</button>
+                <button class="leads__card-action-btn">Email</button>
+                <button class="leads__card-action-btn">Call</button>
+                <button class="leads__card-action-btn">Schedule</button>
+              </div>
+              <div class="leads__card-property">3BR Condo in BGC</div>
+              <div class="leads__card-budget">Budget: ₱12M</div>
+              <div class="leads__card-notes">Very interested. Wants to view this weekend. Has pre-approval.</div>
+            </div>
+            <span class="leads__card-status leads__card-status--hot">Hot</span>
+          </div>
+          <!-- Example Lead Card 2 -->
+          <div class="leads__card" data-status="warm" data-name="Carlos Reyes" data-email="carlos.reyes@email.com" data-property="House & Lot in Alabang">
+            <img class="leads__card-avatar" src="https://randomuser.me/api/portraits/men/31.jpg" alt="Carlos Reyes" />
+            <div class="leads__card-body">
+              <div class="leads__card-header">
+                <span class="leads__card-name">Carlos Reyes</span>
+                <span class="leads__card-contact">+63 916 234 5678 · carlos.reyes@email.com</span>
+              </div>
+              <div class="leads__card-actions">
+                <button class="leads__card-action-btn">SMS</button>
+                <button class="leads__card-action-btn">Email</button>
+                <button class="leads__card-action-btn">Call</button>
+                <button class="leads__card-action-btn">Schedule</button>
+              </div>
+              <div class="leads__card-property">House &amp; Lot in Alabang</div>
+              <div class="leads__card-budget">Budget: ₱15M - ₱20M</div>
+              <div class="leads__card-notes">Looking for family home. Prefers gated community.</div>
+            </div>
+            <span class="leads__card-status leads__card-status--warm">Warm</span>
+          </div>
+          <!-- Example Lead Card 3 -->
+          <div class="leads__card" data-status="new" data-name="Ana Mendoza" data-email="ana.mendoza@email.com" data-property="Commercial Space in QC">
+            <img class="leads__card-avatar" src="https://randomuser.me/api/portraits/women/65.jpg" alt="Ana Mendoza" />
+            <div class="leads__card-body">
+              <div class="leads__card-header">
+                <span class="leads__card-name">Ana Mendoza</span>
+                <span class="leads__card-contact">+63 918 345 6789 · ana.mendoza@email.com</span>
+              </div>
+              <div class="leads__card-actions">
+                <button class="leads__card-action-btn">SMS</button>
+                <button class="leads__card-action-btn">Email</button>
+                <button class="leads__card-action-btn">Call</button>
+                <button class="leads__card-action-btn">Schedule</button>
+              </div>
+              <div class="leads__card-property">Commercial Space in QC</div>
+              <div class="leads__card-budget">Budget: ₱25M</div>
+              <div class="leads__card-notes">Referred by John Santos. Expanding business.</div>
+            </div>
+            <span class="leads__card-status leads__card-status--new">New</span>
+          </div>
+          <!-- Example Lead Card 4 -->
+          <div class="leads__card" data-status="qualified" data-name="Jose Tan" data-email="jose.tan@email.com" data-property="Townhouse in Marikina">
+            <img class="leads__card-avatar" src="https://randomuser.me/api/portraits/men/36.jpg" alt="Jose Tan" />
+            <div class="leads__card-body">
+              <div class="leads__card-header">
+                <span class="leads__card-name">Jose Tan</span>
+                <span class="leads__card-contact">+63 919 456 7890 · jose.tan@email.com</span>
+              </div>
+              <div class="leads__card-actions">
+                <button class="leads__card-action-btn">SMS</button>
+                <button class="leads__card-action-btn">Email</button>
+                <button class="leads__card-action-btn">Call</button>
+                <button class="leads__card-action-btn">Schedule</button>
+              </div>
+              <div class="leads__card-property">Townhouse in Marikina</div>
+              <div class="leads__card-budget">Budget: ₱8M</div>
+              <div class="leads__card-notes">Qualified and ready to buy. Wants to view ASAP.</div>
+            </div>
+            <span class="leads__card-status leads__card-status--qualified">Qualified</span>
+          </div>
+        </div>
+        <!-- Pagination -->
+        <div class="leads__pagination">
+          <button class="leads__pagination-btn">&lt;</button>
+          <button class="leads__pagination-btn leads__pagination-btn--active">1</button>
+          <button class="leads__pagination-btn">2</button>
+          <button class="leads__pagination-btn">3</button>
+          <span style="color:#718096;">...</span>
+          <button class="leads__pagination-btn">5</button>
+          <button class="leads__pagination-btn">&gt;</button>
+        </div>
+      </div>
+    </main>
+  </div>
+
+
+
+
+
+  <div class="add-lead-overlay" id="addLeadOverlay">
+  <div class="add-lead-modal">
+    <button class="add-lead-close-btn" id="addLeadCloseBtn">&times;</button>
+    <form class="add-lead-form">
+      <div class="add-lead-header">Add New Lead</div>
+      <div class="add-lead-section">
+        <div class="add-lead-section-title"><span style="color:#ff6b47;margin-right:7px;">🧑‍💼</span>Personal Information</div>
+        <div class="add-lead-row">
+          <div class="add-lead-field">
+            <label class="add-lead-label">Full Name<span class="add-lead-required">*</span></label>
+            <input type="text" class="add-lead-input" placeholder="Enter lead's full name" required />
+          </div>
+          <div class="add-lead-field">
+            <label class="add-lead-label">Phone Number<span class="add-lead-required">*</span></label>
+            <input type="text" class="add-lead-input" placeholder="+63 XXX XXX XXXX" required />
+          </div>
+        </div>
+        <div class="add-lead-row">
+          <div class="add-lead-field">
+            <label class="add-lead-label">Email Address<span class="add-lead-required">*</span></label>
+            <input type="email" class="add-lead-input" placeholder="email@example.com" required />
+          </div>
+          <div class="add-lead-field">
+            <label class="add-lead-label">Budget Range</label>
+            <input type="text" class="add-lead-input" placeholder="₱ e.g., ₱5M - ₱10M" />
+          </div>
+        </div>
+      </div>
+      <div class="add-lead-section">
+        <div class="add-lead-section-title"><span style="color:#ff6b47;margin-right:7px;">🏠</span>Lead Details</div>
+        <div class="add-lead-row">
+          <div class="add-lead-field">
+            <label class="add-lead-label">Property Interest</label>
+            <select class="add-lead-input">
+              <option>Select property</option>
+              <option>Condo</option>
+              <option>House & Lot</option>
+              <option>Townhouse</option>
+              <option>Commercial</option>
+            </select>
+          </div>
+          <div class="add-lead-field">
+            <label class="add-lead-label">Source<span class="add-lead-required">*</span></label>
+            <select class="add-lead-input" required>
+              <option>Select source</option>
+              <option>Website</option>
+              <option>Referral</option>
+              <option>Social Media</option>
+              <option>Walk-in</option>
+            </select>
+          </div>
+        </div>
+        <div class="add-lead-row">
+          <div class="add-lead-field">
+            <label class="add-lead-label">Status</label>
+            <select class="add-lead-input">
+              <option>Select status</option>
+              <option>New</option>
+              <option>Contacted</option>
+              <option>Qualified</option>
+              <option>Viewing</option>
+              <option>Lost</option>
+            </select>
+          </div>
+          <div class="add-lead-field">
+            <label class="add-lead-label">Agent Assigned</label>
+            <select class="add-lead-input">
+              <option>Assign to me</option>
+              <option>Other agent</option>
+            </select>
+          </div>
+        </div>
+      </div>
+      <div class="add-lead-section">
+        <div class="add-lead-section-title"><span style="color:#ff6b47;margin-right:7px;">⚙️</span>Preferences & Priority</div>
+        <div class="add-lead-row">
+          <div class="add-lead-field">
+            <label class="add-lead-label">Lead Priority</label>
+            <div class="add-lead-priority-row">
+              <label><input type="radio" name="priority" /> <span style="color:#ff6b47;">🔥</span> Hot</label>
+              <label><input type="radio" name="priority" /> <span style="color:#f59e0b;">❄️</span> Warm</label>
+              <label><input type="radio" name="priority" /> <span style="color:#3b82f6;">🧊</span> Cold</label>
+            </div>
+          </div>
+          <div class="add-lead-field">
+            <label class="add-lead-label">Preferred Contact Method</label>
+            <div class="add-lead-contact-row">
+              <label><input type="checkbox" /> <span>📱</span> SMS</label>
+              <label><input type="checkbox" /> <span>✉️</span> Email</label>
+              <label><input type="checkbox" /> <span>📞</span> Call</label>
+              <label><input type="checkbox" /> <span>📅</span> Schedule</label>
+            </div>
+          </div>
+        </div>
+        <div class="add-lead-row">
+          <div class="add-lead-field">
+            <label class="add-lead-label">Follow-up Date</label>
+            <input type="date" class="add-lead-input" />
+          </div>
+          <div class="add-lead-field">
+            <label class="add-lead-label">Notes/Comments</label>
+            <textarea class="add-lead-input add-lead-input--textarea" rows="2" placeholder="Add any additional notes about this lead..."></textarea>
+          </div>
+        </div>
+      </div>
+      <div class="add-lead-modal-actions">
+        <button type="button" class="add-lead-cancel-btn">Cancel</button>
+        <button type="submit" class="add-lead-save-btn">Add Lead</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+
+  <script>
+    function addLead() {
+      alert('Add Lead functionality coming soon!');
+    }
+    function filterLeads() {
+      const input = document.getElementById('leadsSearchInput').value.toLowerCase();
+      const cards = document.querySelectorAll('.leads__card');
+      cards.forEach(card => {
+        const name = card.getAttribute('data-name').toLowerCase();
+        const email = card.getAttribute('data-email').toLowerCase();
+        const property = card.getAttribute('data-property').toLowerCase();
+        if (name.includes(input) || email.includes(input) || property.includes(input)) {
+          card.style.display = '';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+    function showTab(tab) {
+      const tabs = document.querySelectorAll('.leads__tabs-tab');
+      tabs.forEach(t => t.classList.remove('leads__tabs-tab--active'));
+      event.target.classList.add('leads__tabs-tab--active');
+      const cards = document.querySelectorAll('.leads__card');
+      cards.forEach(card => {
+        if (tab === 'all') {
+          card.style.display = '';
+        } else {
+          card.style.display = (card.getAttribute('data-status') === tab) ? '' : 'none';
+        }
+      });
+    }
+  </script>
+
+
+<script>
+  // Show overlay when Add Lead button is clicked
+  document.querySelector('.leads__header-add-btn').onclick = function(e) {
+    e.preventDefault();
+    document.getElementById('addLeadOverlay').classList.add('add-lead-overlay--active');
+  };
+
+  // Hide overlay when close or cancel is clicked
+  document.getElementById('addLeadCloseBtn').onclick = function() {
+    document.getElementById('addLeadOverlay').classList.remove('add-lead-overlay--active');
+  };
+  document.querySelector('.add-lead-cancel-btn').onclick = function() {
+    document.getElementById('addLeadOverlay').classList.remove('add-lead-overlay--active');
+  };
+
+  // Prevent form submit default
+  document.querySelector('.add-lead-form').onsubmit = function(e) {
+    e.preventDefault();
+    document.getElementById('addLeadOverlay').classList.remove('add-lead-overlay--active');
+    // Add save logic here
+  };
+</script>
+
+</body>
+</html>
